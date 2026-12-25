@@ -1,0 +1,46 @@
+{
+  "username": "sagarithm",
+  "exclude_owners": ["sagarithm"],
+  "featured": [
+    {
+      "repo": "calcom/cal.com",
+      "pr_url": "https://github.com/calcom/cal.diy/pull/30096",
+      "impact": "Fixed transaction boundary bug so tempOrgRedirect rewrites roll back atomically inside updateUser $transaction."
+    },
+    {
+      "repo": "twentyhq/twenty",
+      "pr_url": "https://github.com/twentyhq/twenty/pull/25448",
+      "impact": "Made getView sort priority deterministic across TypeORM/PostgreSQL queries."
+    },
+    {
+      "repo": "tinyhumansai/openhuman",
+      "pr_url": "https://github.com/tinyhumansai/openhuman/pull/5977",
+      "impact": "Stopped Exa search tool from failing silently on exhausted credits with clear error propagation."
+    },
+    {
+      "repo": "tinyhumansai/openhuman",
+      "pr_url": "https://github.com/tinyhumansai/openhuman/pull/6038",
+      "impact": "Exposed underlying SQLite root cause during Flows boot sweep."
+    },
+    {
+      "repo": "AryaBandhu/jiwa",
+      "pr_url": "https://github.com/AryaBandhu/jiwa/pull/8",
+      "impact": "Added Hindi and Hinglish sensitive-action safety keywords for hands-free voice agent guardrails."
+    },
+    {
+      "repo": "morluto/rea",
+      "pr_url": "https://github.com/morluto/rea/pull/3515",
+      "impact": "Enforced signed 32-bit timer bounds on browser scenario timeouts to prevent silent Node.js timer overflow."
+    },
+    {
+      "repo": "SeleniumHQ/selenium",
+      "pr_url": "https://github.com/SeleniumHQ/selenium/pull/18179",
+      "impact": "Fixed Unicode NBSP and newline/control-character locator edge cases in the TypeScript find_elements atom."
+    },
+    {
+      "repo": "sergebulaev/linkedin-skills",
+      "pr_url": "https://github.com/sergebulaev/linkedin-skills/pull/26",
+      "impact": "Auto-loaded .env credentials while preserving zero-dependency fallback and fixed voice-profile path."
+    }
+  ]
+}

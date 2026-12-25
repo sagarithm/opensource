@@ -1,0 +1,38 @@
+name: Sync Open Source Contributions
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # Runs daily at 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync live GitHub PR statuses
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/sync_contributions.py
+
+      - name: Commit updated stats and markdown
+        run: |
+          if git diff --quiet; then
+            echo "No contribution status changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/contributions.json README.md REPOS.md ALL_PRS.md ISSUES.md
+          git commit -m "chore(sync): update live OSS contribution status"
+          git push

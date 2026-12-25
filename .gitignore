@@ -1,0 +1,6 @@
+# Ignore unrelated existing files in C:\Projects\opensource
+Sagarithm/
+Sagarithm.zip
+sagario/
+__pycache__/
+*.pyc
