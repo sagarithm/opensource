@@ -1,6 +1,6 @@
 {
   "username": "sagarithm",
-  "updated_at": "2026-12-25 13:58 UTC",
+  "updated_at": "2026-12-25 14:01 UTC",
   "stats": {
     "total_external_prs": 48,
     "merged_prs": 12,
@@ -9,7 +9,7 @@
     "total_external_issues": 6,
     "unique_repos": 21,
     "merged_repos": 8,
-    "combined_repo_stars": 2482765,
+    "combined_repo_stars": 2482778,
     "languages": [
       "Go",
       "Java",
@@ -40,7 +40,7 @@
       "issues": 1
     },
     "morluto/rea": {
-      "stars": 510440,
+      "stars": 510442,
       "language": "TypeScript",
       "repo_url": "https://github.com/morluto/rea",
       "merged": 1,
@@ -94,7 +94,7 @@
       "issues": 0
     },
     "obra/superpowers": {
-      "stars": 343550,
+      "stars": 343552,
       "language": "Shell",
       "repo_url": "https://github.com/obra/superpowers",
       "merged": 0,
@@ -121,7 +121,7 @@
       "issues": 0
     },
     "paperclipai/paperclip": {
-      "stars": 124299,
+      "stars": 124301,
       "language": "TypeScript",
       "repo_url": "https://github.com/paperclipai/paperclip",
       "merged": 0,
@@ -148,7 +148,7 @@
       "issues": 0
     },
     "cheaper-inference/OmniRoute": {
-      "stars": 96303,
+      "stars": 96304,
       "language": "TypeScript",
       "repo_url": "https://github.com/cheaper-inference/OmniRoute",
       "merged": 0,
@@ -175,7 +175,7 @@
       "issues": 0
     },
     "gitroomhq/postiz-app": {
-      "stars": 44481,
+      "stars": 44482,
       "language": "TypeScript",
       "repo_url": "https://github.com/gitroomhq/postiz-app",
       "merged": 0,
@@ -184,7 +184,7 @@
       "issues": 0
     },
     "walidboulanouar/freefall": {
-      "stars": 43339,
+      "stars": 43343,
       "language": "Python",
       "repo_url": "https://github.com/walidboulanouar/freefall",
       "merged": 0,
@@ -193,7 +193,7 @@
       "issues": 1
     },
     "saadkamal/opensky": {
-      "stars": 8337,
+      "stars": 8338,
       "language": "JavaScript",
       "repo_url": "https://github.com/saadkamal/opensky",
       "merged": 0,
@@ -280,7 +280,7 @@
     {
       "repo": "saadkamal/opensky",
       "repo_url": "https://github.com/saadkamal/opensky",
-      "stars": 8337,
+      "stars": 8338,
       "language": "JavaScript",
       "number": 432,
       "title": "[BUG - GEN] Treat signal-killed native-build commands as failure",
@@ -293,7 +293,7 @@
     {
       "repo": "saadkamal/opensky",
       "repo_url": "https://github.com/saadkamal/opensky",
-      "stars": 8337,
+      "stars": 8338,
       "language": "JavaScript",
       "number": 454,
       "title": "[BUG - GEN] Allow switching back to detected environment key in Settings",
@@ -306,7 +306,7 @@
     {
       "repo": "saadkamal/opensky",
       "repo_url": "https://github.com/saadkamal/opensky",
-      "stars": 8337,
+      "stars": 8338,
       "language": "JavaScript",
       "number": 455,
       "title": "[BUG - GEN] Settle pending update notice when sheet is closed or replaced",
@@ -319,7 +319,7 @@
     {
       "repo": "saadkamal/opensky",
       "repo_url": "https://github.com/saadkamal/opensky",
-      "stars": 8337,
+      "stars": 8338,
       "language": "JavaScript",
       "number": 434,
       "title": "[BUG - GEN] Reset autoListen when switching AI providers",
@@ -332,7 +332,7 @@
     {
       "repo": "saadkamal/opensky",
       "repo_url": "https://github.com/saadkamal/opensky",
-      "stars": 8337,
+      "stars": 8338,
       "language": "JavaScript",
       "number": 433,
       "title": "[BUG - GEN] Reject 400/403/422 and other non-2xx responses in checkKey",
@@ -345,7 +345,7 @@
     {
       "repo": "saadkamal/opensky",
       "repo_url": "https://github.com/saadkamal/opensky",
-      "stars": 8337,
+      "stars": 8338,
       "language": "JavaScript",
       "number": 436,
       "title": "[BUG - GEN] Guard connect handler against stale checkKey completions",
@@ -358,7 +358,7 @@
     {
       "repo": "saadkamal/opensky",
       "repo_url": "https://github.com/saadkamal/opensky",
-      "stars": 8337,
+      "stars": 8338,
       "language": "JavaScript",
       "number": 437,
       "title": "[BUG - GEN] Deduplicate concurrent ChatGPT connector downloads",
@@ -371,7 +371,7 @@
     {
       "repo": "saadkamal/opensky",
       "repo_url": "https://github.com/saadkamal/opensky",
-      "stars": 8337,
+      "stars": 8338,
       "language": "JavaScript",
       "number": 435,
       "title": "[BUG - LINUX] Pass --clearmodifiers to xdotool click, scroll, and type",
@@ -397,7 +397,7 @@
     {
       "repo": "walidboulanouar/freefall",
       "repo_url": "https://github.com/walidboulanouar/freefall",
-      "stars": 43339,
+      "stars": 43343,
       "language": "Python",
       "number": 975,
       "title": "fix(bench): preserve custom timing options in bench_report command",
@@ -410,7 +410,7 @@
     {
       "repo": "walidboulanouar/freefall",
       "repo_url": "https://github.com/walidboulanouar/freefall",
-      "stars": 43339,
+      "stars": 43343,
       "language": "Python",
       "number": 970,
       "title": "fix(config): strip whitespace when coercing list[str] env vars",
@@ -423,7 +423,7 @@
     {
       "repo": "walidboulanouar/freefall",
       "repo_url": "https://github.com/walidboulanouar/freefall",
-      "stars": 43339,
+      "stars": 43343,
       "language": "Python",
       "number": 983,
       "title": "fix(dispatch): exempt inspect from stale_target check",
@@ -436,7 +436,7 @@
     {
       "repo": "walidboulanouar/freefall",
       "repo_url": "https://github.com/walidboulanouar/freefall",
-      "stars": 43339,
+      "stars": 43343,
       "language": "Python",
       "number": 964,
       "title": "fix(safety): enforce brain-side provider and decider allowlists",
@@ -462,7 +462,7 @@
     {
       "repo": "obra/superpowers",
       "repo_url": "https://github.com/obra/superpowers",
-      "stars": 343550,
+      "stars": 343552,
       "language": "Shell",
       "number": 2550,
       "title": "fix(writing-plans): enforce spec immutability and define gap resolution (#2522)",
@@ -475,7 +475,7 @@
     {
       "repo": "obra/superpowers",
       "repo_url": "https://github.com/obra/superpowers",
-      "stars": 343550,
+      "stars": 343552,
       "language": "Shell",
       "number": 2518,
       "title": "fix(using-git-worktrees): check ignore status on selected directory specifically (#2515)",
@@ -488,7 +488,7 @@
     {
       "repo": "obra/superpowers",
       "repo_url": "https://github.com/obra/superpowers",
-      "stars": 343550,
+      "stars": 343552,
       "language": "Shell",
       "number": 2517,
       "title": "fix(manifest): declare hooks file in .claude-plugin/plugin.json (#2505)",
@@ -501,7 +501,7 @@
     {
       "repo": "obra/superpowers",
       "repo_url": "https://github.com/obra/superpowers",
-      "stars": 343550,
+      "stars": 343552,
       "language": "Shell",
       "number": 2516,
       "title": "fix(skills): defer main/master consent to partner instructions in executing-plans and SDD (#2455)",
@@ -514,7 +514,7 @@
     {
       "repo": "morluto/rea",
       "repo_url": "https://github.com/morluto/rea",
-      "stars": 510440,
+      "stars": 510442,
       "language": "TypeScript",
       "number": 3515,
       "title": "fix(browser): reject overflowing scenario timers",
@@ -540,7 +540,7 @@
     {
       "repo": "morluto/rea",
       "repo_url": "https://github.com/morluto/rea",
-      "stars": 510440,
+      "stars": 510442,
       "language": "TypeScript",
       "number": 3530,
       "title": "fix(electron): isolate hook module resolution from ancestor electron packages (#3473)",
@@ -566,7 +566,7 @@
     {
       "repo": "paperclipai/paperclip",
       "repo_url": "https://github.com/paperclipai/paperclip",
-      "stars": 124299,
+      "stars": 124301,
       "language": "TypeScript",
       "number": 14352,
       "title": "fix(ui): prevent querying task email thread with synthetic chat ids (#14331)",
@@ -592,7 +592,7 @@
     {
       "repo": "gitroomhq/postiz-app",
       "repo_url": "https://github.com/gitroomhq/postiz-app",
-      "stars": 44481,
+      "stars": 44482,
       "language": "TypeScript",
       "number": 2010,
       "title": "fix(public-api): guard undefined posts in getPost and return 404 on missing post in deletePost",
@@ -605,7 +605,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "repo_url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": 96303,
+      "stars": 96304,
       "language": "TypeScript",
       "number": 16669,
       "title": "fix(providers): sanitize bare-key fallback and seed generic-adapter labels (#14966)",
@@ -644,7 +644,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "repo_url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": 96303,
+      "stars": 96304,
       "language": "TypeScript",
       "number": 13394,
       "title": "feat(cli): make startup readiness budget configurable (#13369)",
@@ -841,7 +841,7 @@
     {
       "repo": "walidboulanouar/freefall",
       "repo_url": "https://github.com/walidboulanouar/freefall",
-      "stars": 43339,
+      "stars": 43343,
       "language": "Python",
       "number": 965,
       "title": "config: _coerce(list[str]) preserves leading/trailing whitespace around commas",
@@ -865,7 +865,7 @@
     {
       "repo": "obra/superpowers",
       "repo_url": "https://github.com/obra/superpowers",
-      "stars": 343550,
+      "stars": 343552,
       "language": "Shell",
       "number": 2711,
       "title": "test-skill-registration emits MODULE_TYPELESS_PACKAGE_JSON warning in synthetic fixture root",

@@ -4,11 +4,11 @@
 ![Merged PRs](https://img.shields.io/badge/Merged%20PRs-12-8957e5)
 ![Open PRs](https://img.shields.io/badge/Open%20PRs-12-d29922)
 ![External Repos](https://img.shields.io/badge/Repos-21-1f6feb)
-![Combined Stars](https://img.shields.io/badge/Combined%20Stars-2%2C482%2C765-2ea043)
+![Combined Stars](https://img.shields.io/badge/Combined%20Stars-2%2C482%2C778-2ea043)
 
 Live, auto-synced portfolio and **proof-of-contribution** record across external open source repositories.
 
-> **Last synced:** `2026-12-25 13:58 UTC` · Refreshed daily by GitHub Actions (`.github/workflows/sync.yml`)
+> **Last synced:** `2026-12-25 14:01 UTC` · Refreshed daily by GitHub Actions (`.github/workflows/sync.yml`)
 
 ---
 
@@ -16,7 +16,7 @@ Live, auto-synced portfolio and **proof-of-contribution** record across external
 
 | External PRs | Merged PRs | Open PRs | Issues Opened | Repos | Merged Repos | Combined Stars |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **48** | **12** | **12** | **6** | **21** | **8** | **2,482,765** |
+| **48** | **12** | **12** | **6** | **21** | **8** | **2,482,778** |
 
 **Languages:** `Go`, `Java`, `JavaScript`, `Python`, `Rust`, `Shell`, `TypeScript`
 
@@ -52,7 +52,7 @@ Live, auto-synced portfolio and **proof-of-contribution** record across external
 | Repository | Stars | PR | Title | Merged |
 |---|---:|---|---|---|
 | [`AryaBandhu/jiwa`](https://github.com/AryaBandhu/jiwa) | 486 | [#8](https://github.com/AryaBandhu/jiwa/pull/8) | fix(safety): add Hindi and Hinglish sensitive-action keywords | 2026-12-23 |
-| [`morluto/rea`](https://github.com/morluto/rea) | 510,440 | [#3515](https://github.com/morluto/rea/pull/3515) | fix(browser): reject overflowing scenario timers | 2026-10-20 |
+| [`morluto/rea`](https://github.com/morluto/rea) | 510,442 | [#3515](https://github.com/morluto/rea/pull/3515) | fix(browser): reject overflowing scenario timers | 2026-10-20 |
 | [`SeleniumHQ/selenium`](https://github.com/SeleniumHQ/selenium) | 34,676 | [#18179](https://github.com/SeleniumHQ/selenium/pull/18179) | [js] fix locator edge cases in find_elements atom (#18177) | 2026-10-20 |
 | [`twentyhq/twenty`](https://github.com/twentyhq/twenty) | 62,702 | [#25448](https://github.com/twentyhq/twenty/pull/25448) | fix(view): keep view sorts in creation order in the flat view cache | 2026-09-24 |
 | [`tinyhumansai/openhuman`](https://github.com/tinyhumansai/openhuman) | 43,331 | [#6038](https://github.com/tinyhumansai/openhuman/pull/6038) | fix(flows): log full error chain in boot and TTL sweeps | 2026-09-12 |
