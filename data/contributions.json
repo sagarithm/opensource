@@ -2,12 +2,12 @@
   "username": "sagarithm",
   "updated_at": "2026-12-25 14:01 UTC",
   "stats": {
-    "total_external_prs": 48,
+    "total_external_prs": 49,
     "merged_prs": 12,
-    "open_prs": 12,
+    "open_prs": 13,
     "closed_prs": 24,
     "total_external_issues": 6,
-    "unique_repos": 21,
+    "unique_repos": 22,
     "merged_repos": 8,
     "combined_repo_stars": 2482778,
     "languages": [
@@ -22,7 +22,7 @@
   },
   "repos": {
     "freeCodeCamp/freeCodeCamp": {
-      "stars": 460563,
+      "stars": 460565,
       "language": "TypeScript",
       "repo_url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "merged": 4,
@@ -49,7 +49,7 @@
       "issues": 0
     },
     "twentyhq/twenty": {
-      "stars": 62702,
+      "stars": 62703,
       "language": "TypeScript",
       "repo_url": "https://github.com/twentyhq/twenty",
       "merged": 1,
@@ -103,7 +103,7 @@
       "issues": 1
     },
     "vercel/next.js": {
-      "stars": 144040,
+      "stars": 144041,
       "language": "JavaScript",
       "repo_url": "https://github.com/vercel/next.js",
       "merged": 0,
@@ -112,7 +112,7 @@
       "issues": 0
     },
     "shadcn-ui/ui": {
-      "stars": 131585,
+      "stars": 131586,
       "language": "TypeScript",
       "repo_url": "https://github.com/shadcn-ui/ui",
       "merged": 0,
@@ -130,7 +130,7 @@
       "issues": 0
     },
     "supabase/supabase": {
-      "stars": 116349,
+      "stars": 116351,
       "language": "TypeScript",
       "repo_url": "https://github.com/supabase/supabase",
       "merged": 0,
@@ -160,6 +160,15 @@
       "stars": 93805,
       "language": "Rust",
       "repo_url": "https://github.com/astral-sh/uv",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "issues": 0
+    },
+    "remotion-dev/remotion": {
+      "stars": 81457,
+      "language": "TypeScript",
+      "repo_url": "https://github.com/remotion-dev/remotion",
       "merged": 0,
       "open": 1,
       "closed": 0,
@@ -212,6 +221,19 @@
     }
   },
   "prs": [
+    {
+      "repo": "remotion-dev/remotion",
+      "repo_url": "https://github.com/remotion-dev/remotion",
+      "stars": 81457,
+      "language": "TypeScript",
+      "number": 14886,
+      "title": "fix(renderer): recover ensureBrowser() queue after a rejected call",
+      "url": "https://github.com/remotion-dev/remotion/pull/14886",
+      "status": "OPEN",
+      "created_at": "2026-12-25",
+      "updated_at": "2026-12-25",
+      "merged_at": "\u2014"
+    },
     {
       "repo": "AryaBandhu/jiwa",
       "repo_url": "https://github.com/AryaBandhu/jiwa",
@@ -449,7 +471,7 @@
     {
       "repo": "supabase/supabase",
       "repo_url": "https://github.com/supabase/supabase",
-      "stars": 116349,
+      "stars": 116351,
       "language": "TypeScript",
       "number": 50035,
       "title": "docs(auth): make hashedNonce reachable in Google nonce example",
@@ -553,7 +575,7 @@
     {
       "repo": "twentyhq/twenty",
       "repo_url": "https://github.com/twentyhq/twenty",
-      "stars": 62702,
+      "stars": 62703,
       "language": "TypeScript",
       "number": 30534,
       "title": "fix(tool): skip unmatched wildcard children in extract_json_paths (#30514)",
@@ -618,7 +640,7 @@
     {
       "repo": "shadcn-ui/ui",
       "repo_url": "https://github.com/shadcn-ui/ui",
-      "stars": 131585,
+      "stars": 131586,
       "language": "TypeScript",
       "number": 11744,
       "title": "fix(sidebar): expose aria-expanded state on SidebarTrigger",
@@ -631,7 +653,7 @@
     {
       "repo": "twentyhq/twenty",
       "repo_url": "https://github.com/twentyhq/twenty",
-      "stars": 62702,
+      "stars": 62703,
       "language": "TypeScript",
       "number": 25448,
       "title": "fix(view): keep view sorts in creation order in the flat view cache",
@@ -696,7 +718,7 @@
     {
       "repo": "vercel/next.js",
       "repo_url": "https://github.com/vercel/next.js",
-      "stars": 144040,
+      "stars": 144041,
       "language": "JavaScript",
       "number": 98315,
       "title": "fix(types): apply AppType generic parameters to App props instead of only pageProps (#42846)",
@@ -761,7 +783,7 @@
     {
       "repo": "vercel/next.js",
       "repo_url": "https://github.com/vercel/next.js",
-      "stars": 144040,
+      "stars": 144041,
       "language": "JavaScript",
       "number": 98284,
       "title": "docs(contributing): recommend running pnpm build before pnpm dev on fresh clone",
@@ -774,7 +796,7 @@
     {
       "repo": "shadcn-ui/ui",
       "repo_url": "https://github.com/shadcn-ui/ui",
-      "stars": 131585,
+      "stars": 131586,
       "language": "TypeScript",
       "number": 11800,
       "title": "fix(separator): use data-[orientation=...] attribute selectors",
@@ -787,7 +809,7 @@
     {
       "repo": "freeCodeCamp/freeCodeCamp",
       "repo_url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "stars": 460563,
+      "stars": 460565,
       "language": "TypeScript",
       "number": 69888,
       "title": "fix(curriculum): remove obsolete back-end-development-and-apis-v9 module intros",
@@ -800,7 +822,7 @@
     {
       "repo": "freeCodeCamp/freeCodeCamp",
       "repo_url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "stars": 460563,
+      "stars": 460565,
       "language": "TypeScript",
       "number": 69887,
       "title": "fix(curriculum): remove obsolete javascript-v9 module intros",
@@ -813,7 +835,7 @@
     {
       "repo": "freeCodeCamp/freeCodeCamp",
       "repo_url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "stars": 460563,
+      "stars": 460565,
       "language": "TypeScript",
       "number": 69884,
       "title": "fix(curriculum): remove obsolete python-v9 module intros",
@@ -826,7 +848,7 @@
     {
       "repo": "freeCodeCamp/freeCodeCamp",
       "repo_url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "stars": 460563,
+      "stars": 460565,
       "language": "TypeScript",
       "number": 69885,
       "title": "fix(curriculum): remove obsolete front-end-development-libraries-v9 module intros",
@@ -889,7 +911,7 @@
     {
       "repo": "twentyhq/twenty",
       "repo_url": "https://github.com/twentyhq/twenty",
-      "stars": 62702,
+      "stars": 62703,
       "language": "TypeScript",
       "number": 30539,
       "title": "Add control character validation to i18n catalog normalizer to prevent corrupted msgstr entries",

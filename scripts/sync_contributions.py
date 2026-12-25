@@ -292,6 +292,13 @@ def main() -> None:
         "└── CONTRIBUTIONS.md              # Detailed historical engineering log",
         "```",
         "",
+        "---",
+        "",
+        "## Support & Sponsorship",
+        "- **Ko-fi:** [ko-fi.com/sagarithm](https://ko-fi.com/sagarithm)",
+        "- **PayPal:** [paypal.me/thesagarithm](https://paypal.me/thesagarithm)",
+        "- **PhonePe / UPI (India):** `sagarithm@ybl`",
+        "",
     ]
     OUT_README.write_text("\n".join(readme), encoding="utf-8")
 
