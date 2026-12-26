@@ -23,6 +23,11 @@
       "impact": "Exposed underlying SQLite root cause during Flows boot sweep."
     },
     {
+      "repo": "BaaRai/ARTEX",
+      "pr_url": "https://github.com/BaaRai/ARTEX/pull/2245",
+      "impact": "Closed a deny/ask argv security bypass in flockMatchesArgv() by failing closed on unknown options, tracking --fd, and adding missing util-linux flags."
+    },
+    {
       "repo": "AryaBandhu/jiwa",
       "pr_url": "https://github.com/AryaBandhu/jiwa/pull/8",
       "impact": "Added Hindi and Hinglish sensitive-action safety keywords for hands-free voice agent guardrails."
