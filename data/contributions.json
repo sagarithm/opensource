@@ -219,6 +219,15 @@
       "closed": 4,
       "issues": 1
     },
+    "gitroomhq/postiz-app": {
+      "stars": 44579,
+      "language": "TypeScript",
+      "repo_url": "https://github.com/gitroomhq/postiz-app",
+      "merged": 0,
+      "open": 0,
+      "closed": 1,
+      "issues": 0
+    },
     "pydantic/pydantic-ai": {
       "stars": 21952,
       "language": "Python",
