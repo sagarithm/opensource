@@ -262,6 +262,8 @@ def main() -> None:
 
     readme += [
         "",
+        "---",
+        "",
         f"## Open Pull Requests ({len(opened)})",
         "",
         "| Repository | Stars | PR | Title | Updated |",
@@ -271,6 +273,35 @@ def main() -> None:
         readme.append(
             f"| [`{r['repo']}`]({r['repo_url']}) | {r['stars']:,} | [#{r['number']}]({r['url']}) | {r['title']} | {r['updated_at']} |"
         )
+
+    for sprint in curated.get("review_sprints", []):
+        readme += [
+            "",
+            "---",
+            "",
+            f"## {sprint['title']}",
+            "",
+            sprint["summary"],
+            "",
+        ]
+        metrics = sprint.get("metrics", [])
+        if metrics:
+            readme.append("| " + " | ".join(m["label"] for m in metrics) + " |")
+            readme.append("| " + " | ".join(":---:" for _ in metrics) + " |")
+            readme.append("| " + " | ".join(f"**{m['value']}**" for m in metrics) + " |")
+            readme.append("")
+        categories = sprint.get("categories", [])
+        if categories:
+            readme += ["| Domain | Repositories |", "|---|---|"]
+            for cat in categories:
+                readme.append(f"| **{cat['name']}** | {cat['repos']} |")
+            readme.append("")
+        follow_ups = sprint.get("follow_up_prs", [])
+        if follow_ups:
+            readme += ["**Follow-up Fix PRs:**"]
+            for pr in follow_ups:
+                readme.append(f"- [`{pr['repo']}#{pr['number']}`]({pr['url']}) — {pr['note']}")
+            readme.append("")
 
     readme += [
         "",
