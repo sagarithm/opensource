@@ -74,6 +74,30 @@
         { "repo": "topoteretes/cognee", "number": 7460, "url": "https://github.com/topoteretes/cognee/pull/7460", "note": "Handle missing `DocumentChunk_text` collection in `lesson_distances()` (#7458)" },
         { "repo": "OpenHands/OpenHands", "number": 21136, "url": "https://github.com/OpenHands/OpenHands/pull/21136", "note": "Reuse `parseEventTimestamp()` in transcript export to preserve UTC on offset-free timestamps (#21135)" }
       ]
+    },
+    {
+      "title": "GSoC 2027 Top-5 Orgs Sprint (Dec 2026)",
+      "summary": "20 code-grounded PR reviews and 5 targeted fix PRs across five GSoC 2027 organizations: OWASP, Rocket.Chat, Kubeflow, Jenkins, and API Dash.",
+      "metrics": [
+        { "label": "PR Reviews (Rounds 8–9)", "value": "20" },
+        { "label": "Fix PRs Opened (Rounds 7–8)", "value": "5" },
+        { "label": "Organizations", "value": "5" },
+        { "label": "OWASP/DockSec#436", "value": "APPROVED (12/12 CI)" }
+      ],
+      "categories": [
+        { "name": "OWASP (3 reviews)", "repos": "`OWASP/Nest`, `OWASP/DockSec`, `OWASP/Agent-Security-Regression-Harness`" },
+        { "name": "Rocket.Chat (5 reviews)", "repos": "`RocketChat/Rocket.Chat`" },
+        { "name": "Kubeflow (5 reviews)", "repos": "`kubeflow/sdk`" },
+        { "name": "Jenkins (5 reviews)", "repos": "`jenkinsci/jenkins`, `jenkinsci/pipeline-dora-metrics-plugin`, `jenkinsci/workflow-cps-plugin`" },
+        { "name": "API Dash (2 reviews)", "repos": "`foss42/apidash`" }
+      ],
+      "follow_up_prs": [
+        { "repo": "OWASP/DockSec", "number": 436, "url": "https://github.com/OWASP/DockSec/pull/436", "note": "Detect literal passwords in connection URLs such as `DATABASE_URL` (#435) — APPROVED, 12/12 CI green" },
+        { "repo": "OWASP/DockSec", "number": 437, "url": "https://github.com/OWASP/DockSec/pull/437", "note": "Reuse `_final_user()` and `find_base_images()` in Dockerfile configuration score (#429)" },
+        { "repo": "OWASP/Agent-Security-Regression-Harness", "number": 248, "url": "https://github.com/OWASP/Agent-Security-Regression-Harness/pull/248", "note": "Enforce dict/string memory-isolation scope boundaries (#212) — 199 passed" },
+        { "repo": "OWASP/Nest", "number": 6445, "url": "https://github.com/OWASP/Nest/pull/6445", "note": "Pass `limit`/`offset` into `useIssueMutations` `refetchQueries` (#6441) — 65/65 Jest passed" },
+        { "repo": "foss42/apidash", "number": 2099, "url": "https://github.com/foss42/apidash/pull/2099", "note": "Use `http` scheme for scheme-less localhost/IPv4 URLs in codegen (#2095) — 5/5 Flutter tests passed" }
+      ]
     }
   ]
 }

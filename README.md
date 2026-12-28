@@ -2,13 +2,13 @@
 
 [![Sync Status](https://github.com/sagarithm/opensource/actions/workflows/sync.yml/badge.svg)](https://github.com/sagarithm/opensource/actions/workflows/sync.yml)
 ![Merged PRs](https://img.shields.io/badge/Merged%20PRs-14-8957e5)
-![Open PRs](https://img.shields.io/badge/Open%20PRs-16-d29922)
-![External Repos](https://img.shields.io/badge/Repos-28-1f6feb)
-![Combined Stars](https://img.shields.io/badge/Combined%20Stars-2%2C871%2C925-2ea043)
+![Open PRs](https://img.shields.io/badge/Open%20PRs-20-d29922)
+![External Repos](https://img.shields.io/badge/Repos-32-1f6feb)
+![Combined Stars](https://img.shields.io/badge/Combined%20Stars-2%2C876%2C269-2ea043)
 
 Live, auto-synced portfolio and **proof-of-contribution** record across external open source repositories.
 
-> **Last synced:** `2026-12-28 07:03 UTC` · Refreshed daily by GitHub Actions (`.github/workflows/sync.yml`)
+> **Last synced:** `2026-12-28 07:35 UTC` · Refreshed daily by GitHub Actions (`.github/workflows/sync.yml`)
 
 ---
 
@@ -16,9 +16,9 @@ Live, auto-synced portfolio and **proof-of-contribution** record across external
 
 | External PRs | Merged PRs | Open PRs | Issues Opened | Repos | Merged Repos | Combined Stars |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **55** | **14** | **16** | **6** | **28** | **10** | **2,871,925** |
+| **60** | **14** | **20** | **6** | **32** | **10** | **2,876,269** |
 
-**Languages:** `Go`, `Java`, `JavaScript`, `Python`, `Rust`, `Shell`, `TypeScript`
+**Languages:** `Dart`, `Go`, `Java`, `JavaScript`, `Python`, `Rust`, `Shell`, `TypeScript`
 
 ---
 
@@ -53,43 +53,47 @@ Live, auto-synced portfolio and **proof-of-contribution** record across external
 
 | Repository | Stars | PR | Title | Merged |
 |---|---:|---|---|---|
-| [`Gathin23/cleanyourtv`](https://github.com/Gathin23/cleanyourtv) | 67,148 | [#5214](https://github.com/Gathin23/cleanyourtv/pull/5214) | examples(sony): keep com.mediatek.agent enabled for Live TV clock sync (#5208) | 2026-12-27 |
-| [`BaaRai/ARTEX`](https://github.com/BaaRai/ARTEX) | 55,436 | [#2245](https://github.com/BaaRai/ARTEX/pull/2245) | fix(intercept): fail closed on unknown flock options and add missing flags (#2243) | 2026-12-25 |
+| [`Gathin23/cleanyourtv`](https://github.com/Gathin23/cleanyourtv) | 67,151 | [#5214](https://github.com/Gathin23/cleanyourtv/pull/5214) | examples(sony): keep com.mediatek.agent enabled for Live TV clock sync (#5208) | 2026-12-27 |
+| [`BaaRai/ARTEX`](https://github.com/BaaRai/ARTEX) | 55,471 | [#2245](https://github.com/BaaRai/ARTEX/pull/2245) | fix(intercept): fail closed on unknown flock options and add missing flags (#2243) | 2026-12-25 |
 | [`AryaBandhu/jiwa`](https://github.com/AryaBandhu/jiwa) | 516 | [#8](https://github.com/AryaBandhu/jiwa/pull/8) | fix(safety): add Hindi and Hinglish sensitive-action keywords | 2026-12-23 |
-| [`morluto/rea`](https://github.com/morluto/rea) | 513,092 | [#3515](https://github.com/morluto/rea/pull/3515) | fix(browser): reject overflowing scenario timers | 2026-10-20 |
+| [`morluto/rea`](https://github.com/morluto/rea) | 513,134 | [#3515](https://github.com/morluto/rea/pull/3515) | fix(browser): reject overflowing scenario timers | 2026-10-20 |
 | [`SeleniumHQ/selenium`](https://github.com/SeleniumHQ/selenium) | 34,683 | [#18179](https://github.com/SeleniumHQ/selenium/pull/18179) | [js] fix locator edge cases in find_elements atom (#18177) | 2026-10-20 |
-| [`twentyhq/twenty`](https://github.com/twentyhq/twenty) | 62,849 | [#25448](https://github.com/twentyhq/twenty/pull/25448) | fix(view): keep view sorts in creation order in the flat view cache | 2026-09-24 |
-| [`tinyhumansai/openhuman`](https://github.com/tinyhumansai/openhuman) | 43,354 | [#6038](https://github.com/tinyhumansai/openhuman/pull/6038) | fix(flows): log full error chain in boot and TTL sweeps | 2026-09-12 |
-| [`tinyhumansai/openhuman`](https://github.com/tinyhumansai/openhuman) | 43,354 | [#5977](https://github.com/tinyhumansai/openhuman/pull/5977) | fix(search): surface actionable error on Exa 402 credits exhausted and 429 rate limit | 2026-09-11 |
+| [`twentyhq/twenty`](https://github.com/twentyhq/twenty) | 62,850 | [#25448](https://github.com/twentyhq/twenty/pull/25448) | fix(view): keep view sorts in creation order in the flat view cache | 2026-09-24 |
+| [`tinyhumansai/openhuman`](https://github.com/tinyhumansai/openhuman) | 43,355 | [#6038](https://github.com/tinyhumansai/openhuman/pull/6038) | fix(flows): log full error chain in boot and TTL sweeps | 2026-09-12 |
+| [`tinyhumansai/openhuman`](https://github.com/tinyhumansai/openhuman) | 43,355 | [#5977](https://github.com/tinyhumansai/openhuman/pull/5977) | fix(search): surface actionable error on Exa 402 credits exhausted and 429 rate limit | 2026-09-11 |
 | [`calcom/cal.diy`](https://github.com/calcom/cal.diy) | 51,151 | [#30096](https://github.com/calcom/cal.diy/pull/30096) | fix(trpc): execute tempOrgRedirect rewrite on tx inside updateUser transaction | 2026-09-06 |
-| [`sergebulaev/linkedin-skills`](https://github.com/sergebulaev/linkedin-skills) | 8,314 | [#26](https://github.com/sergebulaev/linkedin-skills/pull/26) | fix(lib): auto-load .env for credentials and fix voice-profile reference path | 2026-09-05 |
-| [`freeCodeCamp/freeCodeCamp`](https://github.com/freeCodeCamp/freeCodeCamp) | 460,650 | [#69888](https://github.com/freeCodeCamp/freeCodeCamp/pull/69888) | fix(curriculum): remove obsolete back-end-development-and-apis-v9 module intros | 2026-09-04 |
-| [`freeCodeCamp/freeCodeCamp`](https://github.com/freeCodeCamp/freeCodeCamp) | 460,650 | [#69887](https://github.com/freeCodeCamp/freeCodeCamp/pull/69887) | fix(curriculum): remove obsolete javascript-v9 module intros | 2026-09-04 |
-| [`freeCodeCamp/freeCodeCamp`](https://github.com/freeCodeCamp/freeCodeCamp) | 460,650 | [#69884](https://github.com/freeCodeCamp/freeCodeCamp/pull/69884) | fix(curriculum): remove obsolete python-v9 module intros | 2026-09-04 |
-| [`freeCodeCamp/freeCodeCamp`](https://github.com/freeCodeCamp/freeCodeCamp) | 460,650 | [#69885](https://github.com/freeCodeCamp/freeCodeCamp/pull/69885) | fix(curriculum): remove obsolete front-end-development-libraries-v9 module intros | 2026-09-04 |
+| [`sergebulaev/linkedin-skills`](https://github.com/sergebulaev/linkedin-skills) | 8,328 | [#26](https://github.com/sergebulaev/linkedin-skills/pull/26) | fix(lib): auto-load .env for credentials and fix voice-profile reference path | 2026-09-05 |
+| [`freeCodeCamp/freeCodeCamp`](https://github.com/freeCodeCamp/freeCodeCamp) | 460,651 | [#69888](https://github.com/freeCodeCamp/freeCodeCamp/pull/69888) | fix(curriculum): remove obsolete back-end-development-and-apis-v9 module intros | 2026-09-04 |
+| [`freeCodeCamp/freeCodeCamp`](https://github.com/freeCodeCamp/freeCodeCamp) | 460,651 | [#69887](https://github.com/freeCodeCamp/freeCodeCamp/pull/69887) | fix(curriculum): remove obsolete javascript-v9 module intros | 2026-09-04 |
+| [`freeCodeCamp/freeCodeCamp`](https://github.com/freeCodeCamp/freeCodeCamp) | 460,651 | [#69884](https://github.com/freeCodeCamp/freeCodeCamp/pull/69884) | fix(curriculum): remove obsolete python-v9 module intros | 2026-09-04 |
+| [`freeCodeCamp/freeCodeCamp`](https://github.com/freeCodeCamp/freeCodeCamp) | 460,651 | [#69885](https://github.com/freeCodeCamp/freeCodeCamp/pull/69885) | fix(curriculum): remove obsolete front-end-development-libraries-v9 module intros | 2026-09-04 |
 
 ---
 
-## Open Pull Requests (16)
+## Open Pull Requests (20)
 
 | Repository | Stars | PR | Title | Updated |
 |---|---:|---|---|---|
-| [`tinyhumansai/openhuman`](https://github.com/tinyhumansai/openhuman) | 43,354 | [#8887](https://github.com/tinyhumansai/openhuman/pull/8887) | fix(update): ask user in prose instead of referencing ask_user_clarification | 2026-12-28 |
-| [`OpenHands/OpenHands`](https://github.com/OpenHands/OpenHands) | 96,547 | [#21136](https://github.com/OpenHands/OpenHands/pull/21136) | fix(transcript-export): treat offset-free event timestamps as UTC | 2026-12-28 |
-| [`confident-ai/deepeval`](https://github.com/confident-ai/deepeval) | 20,518 | [#4414](https://github.com/confident-ai/deepeval/pull/4414) | fix(optimizer): compare prompt type to PromptType.LIST in COPRO async history proposal | 2026-12-28 |
+| [`foss42/apidash`](https://github.com/foss42/apidash) | 3,058 | [#2099](https://github.com/foss42/apidash/pull/2099) | fix(codegen): default localhost and IPv4 URLs without scheme to http | 2026-12-28 |
+| [`OWASP/DockSec`](https://github.com/OWASP/DockSec) | 533 | [#437](https://github.com/OWASP/DockSec/pull/437) | fix(score): check final stage USER and parsed external base images | 2026-12-28 |
+| [`OWASP/DockSec`](https://github.com/OWASP/DockSec) | 533 | [#436](https://github.com/OWASP/DockSec/pull/436) | fix(compose): detect literal passwords in connection URLs | 2026-12-28 |
+| [`OWASP/Agent-Security-Regression-Harness`](https://github.com/OWASP/Agent-Security-Regression-Harness) | 62 | [#248](https://github.com/OWASP/Agent-Security-Regression-Harness/pull/248) | fix(assertions): enforce memory_isolation scope boundaries | 2026-12-28 |
+| [`remotion-dev/remotion`](https://github.com/remotion-dev/remotion) | 81,982 | [#14886](https://github.com/remotion-dev/remotion/pull/14886) | fix(renderer): recover ensureBrowser() queue after a rejected call | 2026-12-28 |
+| [`supabase/supabase`](https://github.com/supabase/supabase) | 116,516 | [#50035](https://github.com/supabase/supabase/pull/50035) | docs(auth): make hashedNonce reachable in Google nonce example | 2026-12-28 |
+| [`calcom/cal.diy`](https://github.com/calcom/cal.diy) | 51,151 | [#30575](https://github.com/calcom/cal.diy/pull/30575) | fix: restore .nvmrc and declare node engine version (#30550) | 2026-12-28 |
+| [`confident-ai/deepeval`](https://github.com/confident-ai/deepeval) | 20,519 | [#4414](https://github.com/confident-ai/deepeval/pull/4414) | fix(optimizer): compare prompt type to PromptType.LIST in COPRO async history proposal | 2026-12-28 |
+| [`tinyhumansai/openhuman`](https://github.com/tinyhumansai/openhuman) | 43,355 | [#8887](https://github.com/tinyhumansai/openhuman/pull/8887) | fix(update): ask user in prose instead of referencing ask_user_clarification | 2026-12-28 |
+| [`OpenHands/OpenHands`](https://github.com/OpenHands/OpenHands) | 96,548 | [#21136](https://github.com/OpenHands/OpenHands/pull/21136) | fix(transcript-export): treat offset-free event timestamps as UTC | 2026-12-28 |
 | [`topoteretes/cognee`](https://github.com/topoteretes/cognee) | 34,237 | [#7460](https://github.com/topoteretes/cognee/pull/7460) | fix(lessons): return empty distances when DocumentChunk_text collection is missing | 2026-12-28 |
-| [`remotion-dev/remotion`](https://github.com/remotion-dev/remotion) | 81,978 | [#14886](https://github.com/remotion-dev/remotion/pull/14886) | fix(renderer): recover ensureBrowser() queue after a rejected call | 2026-12-25 |
 | [`AryaBandhu/jiwa`](https://github.com/AryaBandhu/jiwa) | 516 | [#11](https://github.com/AryaBandhu/jiwa/pull/11) | ci: run npm test on push and pull requests | 2026-12-25 |
 | [`AryaBandhu/jiwa`](https://github.com/AryaBandhu/jiwa) | 516 | [#9](https://github.com/AryaBandhu/jiwa/pull/9) | fix(pointing): support Unicode/Hindi labels and proximity disambiguation in matchLabel | 2026-12-25 |
 | [`AryaBandhu/jiwa`](https://github.com/AryaBandhu/jiwa) | 516 | [#10](https://github.com/AryaBandhu/jiwa/pull/10) | fix(windows): add speech recognizer fallback and mic error reporting | 2026-12-23 |
-| [`tauri-apps/tauri`](https://github.com/tauri-apps/tauri) | 114,311 | [#15994](https://github.com/tauri-apps/tauri/pull/15994) | fix(cli): associate Windows beforeDevCommand with kill-on-close job object (fix #15930) | 2026-12-22 |
-| [`supabase/supabase`](https://github.com/supabase/supabase) | 116,513 | [#50035](https://github.com/supabase/supabase/pull/50035) | docs(auth): make hashedNonce reachable in Google nonce example | 2026-12-11 |
-| [`calcom/cal.diy`](https://github.com/calcom/cal.diy) | 51,151 | [#30575](https://github.com/calcom/cal.diy/pull/30575) | fix: restore .nvmrc and declare node engine version (#30550) | 2026-11-24 |
-| [`shadcn-ui/ui`](https://github.com/shadcn-ui/ui) | 131,812 | [#11744](https://github.com/shadcn-ui/ui/pull/11744) | fix(sidebar): expose aria-expanded state on SidebarTrigger | 2026-10-14 |
-| [`vercel/next.js`](https://github.com/vercel/next.js) | 144,136 | [#98315](https://github.com/vercel/next.js/pull/98315) | fix(types): apply AppType generic parameters to App props instead of only pageProps (#42846) | 2026-09-07 |
-| [`astral-sh/uv`](https://github.com/astral-sh/uv) | 93,966 | [#21495](https://github.com/astral-sh/uv/pull/21495) | fix(uv-fs): loop on EINTR during file lock acquisition (#15996) | 2026-09-06 |
-| [`vercel/next.js`](https://github.com/vercel/next.js) | 144,136 | [#98284](https://github.com/vercel/next.js/pull/98284) | docs(contributing): recommend running pnpm build before pnpm dev on fresh clone | 2026-09-05 |
-| [`shadcn-ui/ui`](https://github.com/shadcn-ui/ui) | 131,812 | [#11800](https://github.com/shadcn-ui/ui/pull/11800) | fix(separator): use data-[orientation=...] attribute selectors | 2026-09-05 |
+| [`tauri-apps/tauri`](https://github.com/tauri-apps/tauri) | 114,312 | [#15994](https://github.com/tauri-apps/tauri/pull/15994) | fix(cli): associate Windows beforeDevCommand with kill-on-close job object (fix #15930) | 2026-12-22 |
+| [`shadcn-ui/ui`](https://github.com/shadcn-ui/ui) | 131,813 | [#11744](https://github.com/shadcn-ui/ui/pull/11744) | fix(sidebar): expose aria-expanded state on SidebarTrigger | 2026-10-14 |
+| [`vercel/next.js`](https://github.com/vercel/next.js) | 144,137 | [#98315](https://github.com/vercel/next.js/pull/98315) | fix(types): apply AppType generic parameters to App props instead of only pageProps (#42846) | 2026-09-07 |
+| [`astral-sh/uv`](https://github.com/astral-sh/uv) | 93,965 | [#21495](https://github.com/astral-sh/uv/pull/21495) | fix(uv-fs): loop on EINTR during file lock acquisition (#15996) | 2026-09-06 |
+| [`vercel/next.js`](https://github.com/vercel/next.js) | 144,137 | [#98284](https://github.com/vercel/next.js/pull/98284) | docs(contributing): recommend running pnpm build before pnpm dev on fresh clone | 2026-09-05 |
+| [`shadcn-ui/ui`](https://github.com/shadcn-ui/ui) | 131,813 | [#11800](https://github.com/shadcn-ui/ui/pull/11800) | fix(separator): use data-[orientation=...] attribute selectors | 2026-09-05 |
 
 ---
 
@@ -112,6 +116,32 @@ Live, auto-synced portfolio and **proof-of-contribution** record across external
 - [`confident-ai/deepeval#4414`](https://github.com/confident-ai/deepeval/pull/4414) — Fix lowercase `"list"` prompt-type check in `COPROProposer.a_propose_from_history` (#4410)
 - [`topoteretes/cognee#7460`](https://github.com/topoteretes/cognee/pull/7460) — Handle missing `DocumentChunk_text` collection in `lesson_distances()` (#7458)
 - [`OpenHands/OpenHands#21136`](https://github.com/OpenHands/OpenHands/pull/21136) — Reuse `parseEventTimestamp()` in transcript export to preserve UTC on offset-free timestamps (#21135)
+
+
+---
+
+## GSoC 2027 Top-5 Orgs Sprint (Dec 2026)
+
+20 code-grounded PR reviews and 5 targeted fix PRs across five GSoC 2027 organizations: OWASP, Rocket.Chat, Kubeflow, Jenkins, and API Dash.
+
+| PR Reviews (Rounds 8–9) | Fix PRs Opened (Rounds 7–8) | Organizations | OWASP/DockSec#436 |
+| :---: | :---: | :---: | :---: |
+| **20** | **5** | **5** | **APPROVED (12/12 CI)** |
+
+| Domain | Repositories |
+|---|---|
+| **OWASP (3 reviews)** | `OWASP/Nest`, `OWASP/DockSec`, `OWASP/Agent-Security-Regression-Harness` |
+| **Rocket.Chat (5 reviews)** | `RocketChat/Rocket.Chat` |
+| **Kubeflow (5 reviews)** | `kubeflow/sdk` |
+| **Jenkins (5 reviews)** | `jenkinsci/jenkins`, `jenkinsci/pipeline-dora-metrics-plugin`, `jenkinsci/workflow-cps-plugin` |
+| **API Dash (2 reviews)** | `foss42/apidash` |
+
+**Follow-up Fix PRs:**
+- [`OWASP/DockSec#436`](https://github.com/OWASP/DockSec/pull/436) — Detect literal passwords in connection URLs such as `DATABASE_URL` (#435) — APPROVED, 12/12 CI green
+- [`OWASP/DockSec#437`](https://github.com/OWASP/DockSec/pull/437) — Reuse `_final_user()` and `find_base_images()` in Dockerfile configuration score (#429)
+- [`OWASP/Agent-Security-Regression-Harness#248`](https://github.com/OWASP/Agent-Security-Regression-Harness/pull/248) — Enforce dict/string memory-isolation scope boundaries (#212) — 199 passed
+- [`OWASP/Nest#6445`](https://github.com/OWASP/Nest/pull/6445) — Pass `limit`/`offset` into `useIssueMutations` `refetchQueries` (#6441) — 65/65 Jest passed
+- [`foss42/apidash#2099`](https://github.com/foss42/apidash/pull/2099) — Use `http` scheme for scheme-less localhost/IPv4 URLs in codegen (#2095) — 5/5 Flutter tests passed
 
 
 ---
