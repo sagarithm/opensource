@@ -27,6 +27,7 @@ Live, auto-synced portfolio and **proof-of-contribution** record across external
 - [ALL_PRS.md](ALL_PRS.md) — Complete archive of all external pull requests
 - [ISSUES.md](ISSUES.md) — External bug reports & issues opened
 - [CONTRIBUTIONS.md](CONTRIBUTIONS.md) — Detailed historical engineering log & verification notes
+- [COLLABORATE.md](COLLABORATE.md) — Open to OSS, private & closed-source collaborations (contact info)
 - [case-studies/](case-studies/) — Technical deep dives on standout merged PRs
 - [data/contributions.json](data/contributions.json) — Machine-readable live snapshot
 
@@ -156,7 +157,8 @@ opensource/
 ├── REPOS.md                      # Repository-by-repository contribution matrix
 ├── ALL_PRS.md                    # Complete PR archive (merged/open/closed)
 ├── ISSUES.md                     # External issues archive
-└── CONTRIBUTIONS.md              # Detailed historical engineering log
+├── CONTRIBUTIONS.md              # Detailed historical engineering log
+└── COLLABORATE.md                # Open-source, private & closed-source collaboration CTA
 ```
 
 ---
