@@ -2,13 +2,13 @@
 
 [![Sync Status](https://github.com/sagarithm/opensource/actions/workflows/sync.yml/badge.svg)](https://github.com/sagarithm/opensource/actions/workflows/sync.yml)
 ![Merged PRs](https://img.shields.io/badge/Merged%20PRs-15-8957e5)
-![Open PRs](https://img.shields.io/badge/Open%20PRs-15-d29922)
-![External Repos](https://img.shields.io/badge/Repos-32-1f6feb)
-![Combined Stars](https://img.shields.io/badge/Combined%20Stars-2%2C882%2C823-2ea043)
+![Open PRs](https://img.shields.io/badge/Open%20PRs-17-d29922)
+![External Repos](https://img.shields.io/badge/Repos-35-1f6feb)
+![Combined Stars](https://img.shields.io/badge/Combined%20Stars-2%2C956%2C153-2ea043)
 
 Live, auto-synced portfolio and **proof-of-contribution** record across external open source repositories.
 
-> **Last synced:** `2026-12-29 05:50 UTC` · Refreshed daily by GitHub Actions (`.github/workflows/sync.yml`)
+> **Last synced:** `2026-12-29 07:17 UTC` · Refreshed daily by GitHub Actions (`.github/workflows/sync.yml`)
 
 ---
 
@@ -16,7 +16,7 @@ Live, auto-synced portfolio and **proof-of-contribution** record across external
 
 | External PRs | Merged PRs | Open PRs | Issues Opened | Repos | Merged Repos | Combined Stars |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **60** | **15** | **15** | **6** | **32** | **11** | **2,882,823** |
+| **62** | **15** | **17** | **11** | **35** | **11** | **2,956,153** |
 
 **Languages:** `Dart`, `Go`, `Java`, `JavaScript`, `Python`, `Rust`, `Shell`, `TypeScript`
 
@@ -56,42 +56,44 @@ Live, auto-synced portfolio and **proof-of-contribution** record across external
 | Repository | Stars | PR | Title | Merged |
 |---|---:|---|---|---|
 | [`OWASP/DockSec`](https://github.com/OWASP/DockSec) | 538 | [#436](https://github.com/OWASP/DockSec/pull/436) | fix(compose): detect literal passwords in connection URLs | 2026-12-28 |
-| [`Gathin23/cleanyourtv`](https://github.com/Gathin23/cleanyourtv) | 67,365 | [#5214](https://github.com/Gathin23/cleanyourtv/pull/5214) | examples(sony): keep com.mediatek.agent enabled for Live TV clock sync (#5208) | 2026-12-27 |
-| [`BaaRai/ARTEX`](https://github.com/BaaRai/ARTEX) | 56,779 | [#2245](https://github.com/BaaRai/ARTEX/pull/2245) | fix(intercept): fail closed on unknown flock options and add missing flags (#2243) | 2026-12-25 |
-| [`AryaBandhu/jiwa`](https://github.com/AryaBandhu/jiwa) | 526 | [#8](https://github.com/AryaBandhu/jiwa/pull/8) | fix(safety): add Hindi and Hinglish sensitive-action keywords | 2026-12-23 |
-| [`morluto/rea`](https://github.com/morluto/rea) | 514,455 | [#3515](https://github.com/morluto/rea/pull/3515) | fix(browser): reject overflowing scenario timers | 2026-10-20 |
+| [`Gathin23/cleanyourtv`](https://github.com/Gathin23/cleanyourtv) | 67,380 | [#5214](https://github.com/Gathin23/cleanyourtv/pull/5214) | examples(sony): keep com.mediatek.agent enabled for Live TV clock sync (#5208) | 2026-12-27 |
+| [`BaaRai/ARTEX`](https://github.com/BaaRai/ARTEX) | 56,895 | [#2245](https://github.com/BaaRai/ARTEX/pull/2245) | fix(intercept): fail closed on unknown flock options and add missing flags (#2243) | 2026-12-25 |
+| [`AryaBandhu/jiwa`](https://github.com/AryaBandhu/jiwa) | 528 | [#8](https://github.com/AryaBandhu/jiwa/pull/8) | fix(safety): add Hindi and Hinglish sensitive-action keywords | 2026-12-23 |
+| [`morluto/rea`](https://github.com/morluto/rea) | 514,587 | [#3515](https://github.com/morluto/rea/pull/3515) | fix(browser): reject overflowing scenario timers | 2026-10-20 |
 | [`SeleniumHQ/selenium`](https://github.com/SeleniumHQ/selenium) | 34,687 | [#18179](https://github.com/SeleniumHQ/selenium/pull/18179) | [js] fix locator edge cases in find_elements atom (#18177) | 2026-10-20 |
-| [`twentyhq/twenty`](https://github.com/twentyhq/twenty) | 62,909 | [#25448](https://github.com/twentyhq/twenty/pull/25448) | fix(view): keep view sorts in creation order in the flat view cache | 2026-09-24 |
-| [`tinyhumansai/openhuman`](https://github.com/tinyhumansai/openhuman) | 43,369 | [#6038](https://github.com/tinyhumansai/openhuman/pull/6038) | fix(flows): log full error chain in boot and TTL sweeps | 2026-09-12 |
-| [`tinyhumansai/openhuman`](https://github.com/tinyhumansai/openhuman) | 43,369 | [#5977](https://github.com/tinyhumansai/openhuman/pull/5977) | fix(search): surface actionable error on Exa 402 credits exhausted and 429 rate limit | 2026-09-11 |
-| [`calcom/cal.diy`](https://github.com/calcom/cal.diy) | 51,175 | [#30096](https://github.com/calcom/cal.diy/pull/30096) | fix(trpc): execute tempOrgRedirect rewrite on tx inside updateUser transaction | 2026-09-06 |
-| [`sergebulaev/linkedin-skills`](https://github.com/sergebulaev/linkedin-skills) | 9,103 | [#26](https://github.com/sergebulaev/linkedin-skills/pull/26) | fix(lib): auto-load .env for credentials and fix voice-profile reference path | 2026-09-05 |
-| [`freeCodeCamp/freeCodeCamp`](https://github.com/freeCodeCamp/freeCodeCamp) | 460,687 | [#69888](https://github.com/freeCodeCamp/freeCodeCamp/pull/69888) | fix(curriculum): remove obsolete back-end-development-and-apis-v9 module intros | 2026-09-04 |
-| [`freeCodeCamp/freeCodeCamp`](https://github.com/freeCodeCamp/freeCodeCamp) | 460,687 | [#69887](https://github.com/freeCodeCamp/freeCodeCamp/pull/69887) | fix(curriculum): remove obsolete javascript-v9 module intros | 2026-09-04 |
-| [`freeCodeCamp/freeCodeCamp`](https://github.com/freeCodeCamp/freeCodeCamp) | 460,687 | [#69884](https://github.com/freeCodeCamp/freeCodeCamp/pull/69884) | fix(curriculum): remove obsolete python-v9 module intros | 2026-09-04 |
-| [`freeCodeCamp/freeCodeCamp`](https://github.com/freeCodeCamp/freeCodeCamp) | 460,687 | [#69885](https://github.com/freeCodeCamp/freeCodeCamp/pull/69885) | fix(curriculum): remove obsolete front-end-development-libraries-v9 module intros | 2026-09-04 |
+| [`twentyhq/twenty`](https://github.com/twentyhq/twenty) | 62,912 | [#25448](https://github.com/twentyhq/twenty/pull/25448) | fix(view): keep view sorts in creation order in the flat view cache | 2026-09-24 |
+| [`tinyhumansai/openhuman`](https://github.com/tinyhumansai/openhuman) | 43,370 | [#6038](https://github.com/tinyhumansai/openhuman/pull/6038) | fix(flows): log full error chain in boot and TTL sweeps | 2026-09-12 |
+| [`tinyhumansai/openhuman`](https://github.com/tinyhumansai/openhuman) | 43,370 | [#5977](https://github.com/tinyhumansai/openhuman/pull/5977) | fix(search): surface actionable error on Exa 402 credits exhausted and 429 rate limit | 2026-09-11 |
+| [`calcom/cal.diy`](https://github.com/calcom/cal.diy) | 51,177 | [#30096](https://github.com/calcom/cal.diy/pull/30096) | fix(trpc): execute tempOrgRedirect rewrite on tx inside updateUser transaction | 2026-09-06 |
+| [`sergebulaev/linkedin-skills`](https://github.com/sergebulaev/linkedin-skills) | 9,159 | [#26](https://github.com/sergebulaev/linkedin-skills/pull/26) | fix(lib): auto-load .env for credentials and fix voice-profile reference path | 2026-09-05 |
+| [`freeCodeCamp/freeCodeCamp`](https://github.com/freeCodeCamp/freeCodeCamp) | 460,688 | [#69888](https://github.com/freeCodeCamp/freeCodeCamp/pull/69888) | fix(curriculum): remove obsolete back-end-development-and-apis-v9 module intros | 2026-09-04 |
+| [`freeCodeCamp/freeCodeCamp`](https://github.com/freeCodeCamp/freeCodeCamp) | 460,688 | [#69887](https://github.com/freeCodeCamp/freeCodeCamp/pull/69887) | fix(curriculum): remove obsolete javascript-v9 module intros | 2026-09-04 |
+| [`freeCodeCamp/freeCodeCamp`](https://github.com/freeCodeCamp/freeCodeCamp) | 460,688 | [#69884](https://github.com/freeCodeCamp/freeCodeCamp/pull/69884) | fix(curriculum): remove obsolete python-v9 module intros | 2026-09-04 |
+| [`freeCodeCamp/freeCodeCamp`](https://github.com/freeCodeCamp/freeCodeCamp) | 460,688 | [#69885](https://github.com/freeCodeCamp/freeCodeCamp/pull/69885) | fix(curriculum): remove obsolete front-end-development-libraries-v9 module intros | 2026-09-04 |
 
 ---
 
-## Open Pull Requests (15)
+## Open Pull Requests (17)
 
 | Repository | Stars | PR | Title | Updated |
 |---|---:|---|---|---|
-| [`confident-ai/deepeval`](https://github.com/confident-ai/deepeval) | 20,534 | [#4414](https://github.com/confident-ai/deepeval/pull/4414) | fix(optimizer): compare prompt type to PromptType.LIST in COPRO async history proposal | 2026-12-29 |
-| [`OpenHands/OpenHands`](https://github.com/OpenHands/OpenHands) | 96,628 | [#21136](https://github.com/OpenHands/OpenHands/pull/21136) | fix(transcript-export): treat offset-free event timestamps as UTC | 2026-12-28 |
+| [`OWASP/DockSec`](https://github.com/OWASP/DockSec) | 538 | [#507](https://github.com/OWASP/DockSec/pull/507) | fix(score): inspect all ports on multi-port EXPOSE lines | 2026-12-29 |
+| [`OWASP/DockSec`](https://github.com/OWASP/DockSec) | 538 | [#506](https://github.com/OWASP/DockSec/pull/506) | fix(vex): emit spec-compliant OCI and Docker product purls | 2026-12-29 |
+| [`confident-ai/deepeval`](https://github.com/confident-ai/deepeval) | 20,535 | [#4414](https://github.com/confident-ai/deepeval/pull/4414) | fix(optimizer): compare prompt type to PromptType.LIST in COPRO async history proposal | 2026-12-29 |
+| [`OpenHands/OpenHands`](https://github.com/OpenHands/OpenHands) | 96,634 | [#21136](https://github.com/OpenHands/OpenHands/pull/21136) | fix(transcript-export): treat offset-free event timestamps as UTC | 2026-12-28 |
 | [`OWASP/Agent-Security-Regression-Harness`](https://github.com/OWASP/Agent-Security-Regression-Harness) | 62 | [#248](https://github.com/OWASP/Agent-Security-Regression-Harness/pull/248) | fix(assertions): enforce memory_isolation scope boundaries | 2026-12-28 |
 | [`supabase/supabase`](https://github.com/supabase/supabase) | 116,576 | [#50035](https://github.com/supabase/supabase/pull/50035) | docs(auth): make hashedNonce reachable in Google nonce example | 2026-12-28 |
-| [`calcom/cal.diy`](https://github.com/calcom/cal.diy) | 51,175 | [#30575](https://github.com/calcom/cal.diy/pull/30575) | fix: restore .nvmrc and declare node engine version (#30550) | 2026-12-28 |
-| [`tinyhumansai/openhuman`](https://github.com/tinyhumansai/openhuman) | 43,369 | [#8887](https://github.com/tinyhumansai/openhuman/pull/8887) | fix(update): ask user in prose instead of referencing ask_user_clarification | 2026-12-28 |
-| [`AryaBandhu/jiwa`](https://github.com/AryaBandhu/jiwa) | 526 | [#11](https://github.com/AryaBandhu/jiwa/pull/11) | ci: run npm test on push and pull requests | 2026-12-25 |
-| [`AryaBandhu/jiwa`](https://github.com/AryaBandhu/jiwa) | 526 | [#9](https://github.com/AryaBandhu/jiwa/pull/9) | fix(pointing): support Unicode/Hindi labels and proximity disambiguation in matchLabel | 2026-12-25 |
-| [`AryaBandhu/jiwa`](https://github.com/AryaBandhu/jiwa) | 526 | [#10](https://github.com/AryaBandhu/jiwa/pull/10) | fix(windows): add speech recognizer fallback and mic error reporting | 2026-12-23 |
-| [`tauri-apps/tauri`](https://github.com/tauri-apps/tauri) | 114,339 | [#15994](https://github.com/tauri-apps/tauri/pull/15994) | fix(cli): associate Windows beforeDevCommand with kill-on-close job object (fix #15930) | 2026-12-22 |
-| [`shadcn-ui/ui`](https://github.com/shadcn-ui/ui) | 131,893 | [#11744](https://github.com/shadcn-ui/ui/pull/11744) | fix(sidebar): expose aria-expanded state on SidebarTrigger | 2026-10-14 |
-| [`vercel/next.js`](https://github.com/vercel/next.js) | 144,170 | [#98315](https://github.com/vercel/next.js/pull/98315) | fix(types): apply AppType generic parameters to App props instead of only pageProps (#42846) | 2026-09-07 |
-| [`astral-sh/uv`](https://github.com/astral-sh/uv) | 94,016 | [#21495](https://github.com/astral-sh/uv/pull/21495) | fix(uv-fs): loop on EINTR during file lock acquisition (#15996) | 2026-09-06 |
-| [`vercel/next.js`](https://github.com/vercel/next.js) | 144,170 | [#98284](https://github.com/vercel/next.js/pull/98284) | docs(contributing): recommend running pnpm build before pnpm dev on fresh clone | 2026-09-05 |
-| [`shadcn-ui/ui`](https://github.com/shadcn-ui/ui) | 131,893 | [#11800](https://github.com/shadcn-ui/ui/pull/11800) | fix(separator): use data-[orientation=...] attribute selectors | 2026-09-05 |
+| [`calcom/cal.diy`](https://github.com/calcom/cal.diy) | 51,177 | [#30575](https://github.com/calcom/cal.diy/pull/30575) | fix: restore .nvmrc and declare node engine version (#30550) | 2026-12-28 |
+| [`tinyhumansai/openhuman`](https://github.com/tinyhumansai/openhuman) | 43,370 | [#8887](https://github.com/tinyhumansai/openhuman/pull/8887) | fix(update): ask user in prose instead of referencing ask_user_clarification | 2026-12-28 |
+| [`AryaBandhu/jiwa`](https://github.com/AryaBandhu/jiwa) | 528 | [#11](https://github.com/AryaBandhu/jiwa/pull/11) | ci: run npm test on push and pull requests | 2026-12-25 |
+| [`AryaBandhu/jiwa`](https://github.com/AryaBandhu/jiwa) | 528 | [#9](https://github.com/AryaBandhu/jiwa/pull/9) | fix(pointing): support Unicode/Hindi labels and proximity disambiguation in matchLabel | 2026-12-25 |
+| [`AryaBandhu/jiwa`](https://github.com/AryaBandhu/jiwa) | 528 | [#10](https://github.com/AryaBandhu/jiwa/pull/10) | fix(windows): add speech recognizer fallback and mic error reporting | 2026-12-23 |
+| [`tauri-apps/tauri`](https://github.com/tauri-apps/tauri) | 114,342 | [#15994](https://github.com/tauri-apps/tauri/pull/15994) | fix(cli): associate Windows beforeDevCommand with kill-on-close job object (fix #15930) | 2026-12-22 |
+| [`shadcn-ui/ui`](https://github.com/shadcn-ui/ui) | 131,898 | [#11744](https://github.com/shadcn-ui/ui/pull/11744) | fix(sidebar): expose aria-expanded state on SidebarTrigger | 2026-10-14 |
+| [`vercel/next.js`](https://github.com/vercel/next.js) | 144,174 | [#98315](https://github.com/vercel/next.js/pull/98315) | fix(types): apply AppType generic parameters to App props instead of only pageProps (#42846) | 2026-09-07 |
+| [`astral-sh/uv`](https://github.com/astral-sh/uv) | 94,018 | [#21495](https://github.com/astral-sh/uv/pull/21495) | fix(uv-fs): loop on EINTR during file lock acquisition (#15996) | 2026-09-06 |
+| [`vercel/next.js`](https://github.com/vercel/next.js) | 144,174 | [#98284](https://github.com/vercel/next.js/pull/98284) | docs(contributing): recommend running pnpm build before pnpm dev on fresh clone | 2026-09-05 |
+| [`shadcn-ui/ui`](https://github.com/shadcn-ui/ui) | 131,898 | [#11800](https://github.com/shadcn-ui/ui/pull/11800) | fix(separator): use data-[orientation=...] attribute selectors | 2026-09-05 |
 
 ---
 
@@ -140,6 +142,27 @@ Live, auto-synced portfolio and **proof-of-contribution** record across external
 - [`OWASP/Agent-Security-Regression-Harness#248`](https://github.com/OWASP/Agent-Security-Regression-Harness/pull/248) — Enforce dict/string memory-isolation scope boundaries (#212) — 199 passed
 - [`OWASP/Nest#6445`](https://github.com/OWASP/Nest/pull/6445) — Pass `limit`/`offset` into `useIssueMutations` `refetchQueries` (#6441) — auto-closed pending assignment & DCO (`65/65` Jest passed)
 - [`foss42/apidash#2099`](https://github.com/foss42/apidash/pull/2099) — Use `http` scheme for scheme-less localhost/IPv4 URLs in codegen (#2095) — closed (`5/5` Flutter tests passed)
+
+
+---
+
+## Profile Balance & GSoC 2027 Deepening Sprint (Rounds 10–12, Dec 29)
+
+Balanced across all GitHub axes: 2 new OWASP/DockSec PRs, 5 locally reproduced non-duplicate bug reports, 16 code-grounded PR reviews (including AOSSIE-Org, 21 GSoC seats), and 8 source-verified Q&A Discussion answers.
+
+| PR Reviews (Rounds 10–12) | Bug Reports Filed | Discussions Answered | New OWASP PRs |
+| :---: | :---: | :---: | :---: |
+| **16** | **5** | **8** | **2 (#506, #507)** |
+
+| Domain | Repositories |
+|---|---|
+| **Bug Reports (Issues)** | `OWASP/DockSec#505`, `kubeflow/sdk#1242`, `OWASP/Agent-Security-Regression-Harness#258`, `agno-agi/agno#12733`, `promptfoo/promptfoo#13649` |
+| **Discussions Q&A** | `BerriAI/litellm` (#9489, #9407, #9674, #8848, #9017), `confident-ai/deepeval` (#1562, #1548), `vercel/next.js` (#82785) |
+| **PR Reviews (GSoC + AI)** | `AOSSIE-Org/Gitcord-GithubDiscordBot` (#461, #460, #456, #453), `RocketChat/Rocket.Chat`, `kubeflow/sdk`, `jenkinsci/jenkins`, `foss42/apidash`, `langgenius/dify`, `n8n-io/n8n`, `langfuse/langfuse`, `promptfoo/promptfoo`, `OpenHands/OpenHands`, `cline/cline` |
+
+**Follow-up Fix PRs:**
+- [`OWASP/DockSec#506`](https://github.com/OWASP/DockSec/pull/506) — VEX product identifier PURL encoding & tag+digest handling (#501) — review fixes pushed (`cf732fd`)
+- [`OWASP/DockSec#507`](https://github.com/OWASP/DockSec/pull/507) — Multi-port & port-range `EXPOSE` scoring (`#505`) — review fixes pushed (`366adb6`)
 
 
 ---

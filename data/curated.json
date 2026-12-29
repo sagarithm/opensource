@@ -103,6 +103,25 @@
         { "repo": "OWASP/Nest", "number": 6445, "url": "https://github.com/OWASP/Nest/pull/6445", "note": "Pass `limit`/`offset` into `useIssueMutations` `refetchQueries` (#6441) — auto-closed pending assignment & DCO (`65/65` Jest passed)" },
         { "repo": "foss42/apidash", "number": 2099, "url": "https://github.com/foss42/apidash/pull/2099", "note": "Use `http` scheme for scheme-less localhost/IPv4 URLs in codegen (#2095) — closed (`5/5` Flutter tests passed)" }
       ]
+    },
+    {
+      "title": "Profile Balance & GSoC 2027 Deepening Sprint (Rounds 10–12, Dec 29)",
+      "summary": "Balanced across all GitHub axes: 2 new OWASP/DockSec PRs, 5 locally reproduced non-duplicate bug reports, 16 code-grounded PR reviews (including AOSSIE-Org, 21 GSoC seats), and 8 source-verified Q&A Discussion answers.",
+      "metrics": [
+        { "label": "PR Reviews (Rounds 10–12)", "value": "16" },
+        { "label": "Bug Reports Filed", "value": "5" },
+        { "label": "Discussions Answered", "value": "8" },
+        { "label": "New OWASP PRs", "value": "2 (#506, #507)" }
+      ],
+      "categories": [
+        { "name": "Bug Reports (Issues)", "repos": "`OWASP/DockSec#505`, `kubeflow/sdk#1242`, `OWASP/Agent-Security-Regression-Harness#258`, `agno-agi/agno#12733`, `promptfoo/promptfoo#13649`" },
+        { "name": "Discussions Q&A", "repos": "`BerriAI/litellm` (#9489, #9407, #9674, #8848, #9017), `confident-ai/deepeval` (#1562, #1548), `vercel/next.js` (#82785)" },
+        { "name": "PR Reviews (GSoC + AI)", "repos": "`AOSSIE-Org/Gitcord-GithubDiscordBot` (#461, #460, #456, #453), `RocketChat/Rocket.Chat`, `kubeflow/sdk`, `jenkinsci/jenkins`, `foss42/apidash`, `langgenius/dify`, `n8n-io/n8n`, `langfuse/langfuse`, `promptfoo/promptfoo`, `OpenHands/OpenHands`, `cline/cline`" }
+      ],
+      "follow_up_prs": [
+        { "repo": "OWASP/DockSec", "number": 506, "url": "https://github.com/OWASP/DockSec/pull/506", "note": "VEX product identifier PURL encoding & tag+digest handling (#501) — review fixes pushed (`cf732fd`)" },
+        { "repo": "OWASP/DockSec", "number": 507, "url": "https://github.com/OWASP/DockSec/pull/507", "note": "Multi-port & port-range `EXPOSE` scoring (`#505`) — review fixes pushed (`366adb6`)" }
+      ]
     }
   ]
 }
