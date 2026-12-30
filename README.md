@@ -46,6 +46,7 @@ Live, auto-synced portfolio and **proof-of-contribution** record across external
 | [`morluto/rea`](https://github.com/morluto/rea) | [PR](https://github.com/morluto/rea/pull/3515) | Enforced signed 32-bit timer bounds on browser scenario timeouts to prevent silent Node.js timer overflow. |
 | [`SeleniumHQ/selenium`](https://github.com/SeleniumHQ/selenium) | [PR](https://github.com/SeleniumHQ/selenium/pull/18179) | Fixed Unicode NBSP and newline/control-character locator edge cases in the TypeScript find_elements atom. |
 | [`Gathin23/cleanyourtv`](https://github.com/Gathin23/cleanyourtv) | [PR](https://github.com/Gathin23/cleanyourtv/pull/5214) | Kept com.mediatek.agent enabled in the Sony debloat example so Live TV clock sync keeps working (#5208). |
+| [`OWASP/DockSec`](https://github.com/OWASP/DockSec) | [PR](https://github.com/OWASP/DockSec/pull/507) | Added _exposed_ports() to catch multi-port EXPOSE lines, /tcp /udp suffixes, line continuations, and port ranges (clamped with interval overlap) — fixed self-reported #505. |
 | [`OWASP/DockSec`](https://github.com/OWASP/DockSec) | [PR](https://github.com/OWASP/DockSec/pull/436) | Added shared has_url_password() helper reusing _URL_CREDENTIALS and _is_placeholder() to catch literal passwords in connection URLs (e.g., DATABASE_URL) without leaking secrets (#435). |
 | [`sergebulaev/linkedin-skills`](https://github.com/sergebulaev/linkedin-skills) | [PR](https://github.com/sergebulaev/linkedin-skills/pull/26) | Auto-loaded .env credentials while preserving zero-dependency fallback and fixed voice-profile path. |
 
@@ -161,8 +162,8 @@ Balanced across all GitHub axes: 2 new OWASP/DockSec PRs, 5 locally reproduced n
 | **PR Reviews (GSoC + AI)** | `AOSSIE-Org/Gitcord-GithubDiscordBot` (#461, #460, #456, #453), `RocketChat/Rocket.Chat`, `kubeflow/sdk`, `jenkinsci/jenkins`, `foss42/apidash`, `langgenius/dify`, `n8n-io/n8n`, `langfuse/langfuse`, `promptfoo/promptfoo`, `OpenHands/OpenHands`, `cline/cline` |
 
 **Follow-up Fix PRs:**
-- [`OWASP/DockSec#506`](https://github.com/OWASP/DockSec/pull/506) — VEX product identifier PURL encoding & tag+digest handling (#501) — review fixes pushed (`cf732fd`)
-- [`OWASP/DockSec#507`](https://github.com/OWASP/DockSec/pull/507) — Multi-port & port-range `EXPOSE` scoring (`#505`) — review fixes pushed (`366adb6`)
+- [`OWASP/DockSec#506`](https://github.com/OWASP/DockSec/pull/506) — VEX product identifier PURL encoding, omitting `library/` in `pkg:docker`, port-tag test & CHANGELOG (#501) — updated in `d9971a5`
+- [`OWASP/DockSec#507`](https://github.com/OWASP/DockSec/pull/507) — Multi-port & port-range `EXPOSE` scoring (`#505`) — **MERGED**, 11/11 CI green
 
 
 ---

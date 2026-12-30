@@ -49,6 +49,11 @@
     },
     {
       "repo": "OWASP/DockSec",
+      "pr_url": "https://github.com/OWASP/DockSec/pull/507",
+      "impact": "Added _exposed_ports() to catch multi-port EXPOSE lines, /tcp /udp suffixes, line continuations, and port ranges (clamped with interval overlap) — fixed self-reported #505."
+    },
+    {
+      "repo": "OWASP/DockSec",
       "pr_url": "https://github.com/OWASP/DockSec/pull/436",
       "impact": "Added shared has_url_password() helper reusing _URL_CREDENTIALS and _is_placeholder() to catch literal passwords in connection URLs (e.g., DATABASE_URL) without leaking secrets (#435)."
     },
@@ -119,8 +124,8 @@
         { "name": "PR Reviews (GSoC + AI)", "repos": "`AOSSIE-Org/Gitcord-GithubDiscordBot` (#461, #460, #456, #453), `RocketChat/Rocket.Chat`, `kubeflow/sdk`, `jenkinsci/jenkins`, `foss42/apidash`, `langgenius/dify`, `n8n-io/n8n`, `langfuse/langfuse`, `promptfoo/promptfoo`, `OpenHands/OpenHands`, `cline/cline`" }
       ],
       "follow_up_prs": [
-        { "repo": "OWASP/DockSec", "number": 506, "url": "https://github.com/OWASP/DockSec/pull/506", "note": "VEX product identifier PURL encoding & tag+digest handling (#501) — review fixes pushed (`cf732fd`)" },
-        { "repo": "OWASP/DockSec", "number": 507, "url": "https://github.com/OWASP/DockSec/pull/507", "note": "Multi-port & port-range `EXPOSE` scoring (`#505`) — review fixes pushed (`366adb6`)" }
+        { "repo": "OWASP/DockSec", "number": 506, "url": "https://github.com/OWASP/DockSec/pull/506", "note": "VEX product identifier PURL encoding, omitting `library/` in `pkg:docker`, port-tag test & CHANGELOG (#501) — updated in `d9971a5`" },
+        { "repo": "OWASP/DockSec", "number": 507, "url": "https://github.com/OWASP/DockSec/pull/507", "note": "Multi-port & port-range `EXPOSE` scoring (`#505`) — **MERGED**, 11/11 CI green" }
       ]
     }
   ]

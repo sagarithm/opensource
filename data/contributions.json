@@ -320,7 +320,7 @@
       "issues": 0
     },
     "kubeflow/sdk": {
-      "stars": 177,
+      "stars": 178,
       "language": "Python",
       "repo_url": "https://github.com/kubeflow/sdk",
       "merged": 0,
@@ -362,8 +362,21 @@
       "url": "https://github.com/OWASP/DockSec/pull/506",
       "status": "OPEN",
       "created_at": "2026-12-29",
-      "updated_at": "2026-12-29",
+      "updated_at": "2026-12-30",
       "merged_at": "\u2014"
+    },
+    {
+      "repo": "OWASP/DockSec",
+      "repo_url": "https://github.com/OWASP/DockSec",
+      "stars": 540,
+      "language": "Python",
+      "number": 507,
+      "title": "fix(score): inspect all ports on multi-port EXPOSE lines",
+      "url": "https://github.com/OWASP/DockSec/pull/507",
+      "status": "MERGED",
+      "created_at": "2026-12-29",
+      "updated_at": "2026-12-29",
+      "merged_at": "2026-12-29"
     },
     {
       "repo": "topoteretes/cognee",
