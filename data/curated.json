@@ -166,6 +166,23 @@
         { "repo": "AOSSIE-Org/PullRequestDashboard", "number": 88, "url": "https://github.com/AOSSIE-Org/PullRequestDashboard/pull/88", "note": "Fix `extract_linked_issue()` word boundary, keywords & optional colon (`#87`) — DCO-signed, `17/17` pytest passed" },
         { "repo": "52North/pygeoapi_k8s-manager", "number": 90, "url": "https://github.com/52North/pygeoapi_k8s-manager/pull/90", "note": "Guard `pod.status.start_time is None` in `get_job_name_from()` (`#89`) — `py_compile` & 5/5 assertions passed" }
       ]
+    },
+    {
+      "title": "PRs & Verified Bug Reports Sprint (Round 17, Dec 30)",
+      "summary": "2 DCO-signed fix PRs opened on self-reported bugs and 4 locally reproduced, zero-duplicate bug reports filed across OpenTelemetry, AboutCode/ScanCode, OWASP/DockSec, AOSSIE-Org, and 52°North.",
+      "metrics": [
+        { "label": "Fix PRs Opened", "value": "2" },
+        { "label": "Bug Reports Filed", "value": "4" },
+        { "label": "OWASP/DockSec#590", "value": "FIXED & CLOSED" },
+        { "label": "AOSSIE#88 CI", "value": "3/3 GREEN" }
+      ],
+      "categories": [
+        { "name": "Bug Reports (Issues)", "repos": "`OWASP/DockSec#590` (fixed/closed), `AOSSIE-Org/Gitcord-GithubDiscordBot#494`, `52North/pygeoapi_k8s-manager#91`, `52North/pygeoapi_k8s-manager#92`" }
+      ],
+      "follow_up_prs": [
+        { "repo": "open-telemetry/opentelemetry-python", "number": 6201, "url": "https://github.com/open-telemetry/opentelemetry-python/pull/6201", "note": "Validate Jaeger `flags_str` strictly as hex in `_parse_trace_id_header()` (`#6200`) — DCO-signed, `33 passed, 25 subtests passed`" },
+        { "repo": "aboutcode-org/scancode-toolkit", "number": 5752, "url": "https://github.com/aboutcode-org/scancode-toolkit/pull/5752", "note": "Parse default filename from `urlparse(url).path` & guard path traversal in `download_url()` (`#5751`) — DCO-signed, `9/9` pytest passed" }
+      ]
     }
   ]
 }
