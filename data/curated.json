@@ -124,7 +124,7 @@
         { "name": "PR Reviews (GSoC + AI)", "repos": "`AOSSIE-Org/Gitcord-GithubDiscordBot` (#461, #460, #456, #453), `RocketChat/Rocket.Chat`, `kubeflow/sdk`, `jenkinsci/jenkins`, `foss42/apidash`, `langgenius/dify`, `n8n-io/n8n`, `langfuse/langfuse`, `promptfoo/promptfoo`, `OpenHands/OpenHands`, `cline/cline`" }
       ],
       "follow_up_prs": [
-        { "repo": "OWASP/DockSec", "number": 506, "url": "https://github.com/OWASP/DockSec/pull/506", "note": "VEX product identifier PURL encoding, omitting `library/` in `pkg:docker`, port-tag test & CHANGELOG (#501) — rebased to `MERGEABLE` at `1cb98da`" },
+        { "repo": "OWASP/DockSec", "number": 506, "url": "https://github.com/OWASP/DockSec/pull/506", "note": "VEX product identifier PURL encoding, omitting `library/` in `pkg:docker`, port-tag test & CHANGELOG (#501) — rebased onto `main` incl. `#589` (`12f6e96`)" },
         { "repo": "OWASP/DockSec", "number": 507, "url": "https://github.com/OWASP/DockSec/pull/507", "note": "Multi-port & port-range `EXPOSE` scoring (`#505`) — **MERGED**, 11/11 CI green" }
       ]
     },
@@ -144,7 +144,7 @@
         { "name": "Bug Reports (Issues)", "repos": "`AOSSIE-Org/PullRequestDashboard#87`, `52North/pygeoapi_k8s-manager#89`" }
       ],
       "follow_up_prs": [
-        { "repo": "OWASP/DockSec", "number": 506, "url": "https://github.com/OWASP/DockSec/pull/506", "note": "Rebased `CHANGELOG.md` conflict on `origin/main` → **`MERGEABLE`** (`1cb98da`, `1/1` pytest passed)" }
+        { "repo": "OWASP/DockSec", "number": 506, "url": "https://github.com/OWASP/DockSec/pull/506", "note": "Rebased onto `main` (`4e64273`, unblocked by merged `#589`) → **`MERGEABLE`** (`12f6e96`)" }
       ]
     },
     {
@@ -163,7 +163,7 @@
         { "name": "PR Reviews", "repos": "`OWASP/DockSec` (#589, #588), `OWASP/Nest` (#6412), `OWASP/ASRH` (#252), `RocketChat/Rocket.Chat` (#44995, #44994), `kubeflow/sdk` (#1246, #1243), `jenkinsci/jenkins` (#28376, #28367), `zulip/zulip` (#41160, #41159), `aboutcode-org/scancode-toolkit` (#5746), `honeynet/ochi` (#256), `open-telemetry/opentelemetry-python` (#6199), `oppia/oppia` (#29045)" }
       ],
       "follow_up_prs": [
-        { "repo": "AOSSIE-Org/PullRequestDashboard", "number": 88, "url": "https://github.com/AOSSIE-Org/PullRequestDashboard/pull/88", "note": "Fix `extract_linked_issue()` word boundary, keywords & optional colon (`#87`) — DCO-signed, `17/17` pytest passed" },
+        { "repo": "AOSSIE-Org/PullRequestDashboard", "number": 88, "url": "https://github.com/AOSSIE-Org/PullRequestDashboard/pull/88", "note": "Fix `extract_linked_issue()` word boundary, keywords & optional colon (`#87`) — DCO-signed, CodeRabbit fixes in `371ffdb`, `17/17` pytest passed" },
         { "repo": "52North/pygeoapi_k8s-manager", "number": 90, "url": "https://github.com/52North/pygeoapi_k8s-manager/pull/90", "note": "Guard `pod.status.start_time is None` in `get_job_name_from()` (`#89`) — `py_compile` & 5/5 assertions passed" }
       ]
     },
@@ -180,9 +180,9 @@
         { "name": "Bug Reports (Issues)", "repos": "`OWASP/DockSec#590` (fixed/closed), `AOSSIE-Org/Gitcord-GithubDiscordBot#494`, `52North/pygeoapi_k8s-manager#91`, `52North/pygeoapi_k8s-manager#92`" }
       ],
       "follow_up_prs": [
-        { "repo": "open-telemetry/opentelemetry-python", "number": 6201, "url": "https://github.com/open-telemetry/opentelemetry-python/pull/6201", "note": "Validate Jaeger `flags_str` strictly as hex in `_parse_trace_id_header()` (`#6200`) — DCO-signed, `33 passed, 25 subtests passed`" },
+        { "repo": "open-telemetry/opentelemetry-python", "number": 6201, "url": "https://github.com/open-telemetry/opentelemetry-python/pull/6201", "note": "Validate Jaeger `flags_str` strictly as hex in `_parse_trace_id_header()` (`#6200`) — `33 passed, 25 subtests`; closed pending EasyCLA signature" },
         { "repo": "aboutcode-org/scancode-toolkit", "number": 5752, "url": "https://github.com/aboutcode-org/scancode-toolkit/pull/5752", "note": "Parse default filename from `urlparse(url).path` & guard path traversal in `download_url()` (`#5751`) — DCO-signed, `9/9` pytest passed" },
-        { "repo": "AOSSIE-Org/Gitcord-GithubDiscordBot", "number": 495, "url": "https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/pull/495", "note": "Accept lowercase trailing `z` RFC 3339 timestamps in `_try_parse_timestamp()` (`#494`) — DCO-signed, `py_compile` & 5/5 assertions passed" },
+        { "repo": "AOSSIE-Org/Gitcord-GithubDiscordBot", "number": 495, "url": "https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/pull/495", "note": "Accept lowercase trailing `z` RFC 3339 timestamps & reject internal `Z`/`z` (`#494`) — DCO-signed, CodeRabbit fix in `53b4a80`, `5/5` assertions passed" },
         { "repo": "52North/pygeoapi_k8s-manager", "number": 93, "url": "https://github.com/52North/pygeoapi_k8s-manager/pull/93", "note": "Use `removeprefix()` instead of `replace()` in `job_id_from_job_name()` (`#91`) — DCO-signed, `py_compile` & 4/4 assertions passed" },
         { "repo": "52North/pygeoapi_k8s-manager", "number": 94, "url": "https://github.com/52North/pygeoapi_k8s-manager/pull/94", "note": "Enforce `minOccurs` for empty list inputs in `validate_process_inputs()` (`#92`) — DCO-signed, `py_compile` & 3/3 assertions passed" }
       ]
