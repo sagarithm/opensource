@@ -124,8 +124,27 @@
         { "name": "PR Reviews (GSoC + AI)", "repos": "`AOSSIE-Org/Gitcord-GithubDiscordBot` (#461, #460, #456, #453), `RocketChat/Rocket.Chat`, `kubeflow/sdk`, `jenkinsci/jenkins`, `foss42/apidash`, `langgenius/dify`, `n8n-io/n8n`, `langfuse/langfuse`, `promptfoo/promptfoo`, `OpenHands/OpenHands`, `cline/cline`" }
       ],
       "follow_up_prs": [
-        { "repo": "OWASP/DockSec", "number": 506, "url": "https://github.com/OWASP/DockSec/pull/506", "note": "VEX product identifier PURL encoding, omitting `library/` in `pkg:docker`, port-tag test & CHANGELOG (#501) — updated in `d9971a5`" },
+        { "repo": "OWASP/DockSec", "number": 506, "url": "https://github.com/OWASP/DockSec/pull/506", "note": "VEX product identifier PURL encoding, omitting `library/` in `pkg:docker`, port-tag test & CHANGELOG (#501) — rebased to `MERGEABLE` at `1cb98da`" },
         { "repo": "OWASP/DockSec", "number": 507, "url": "https://github.com/OWASP/DockSec/pull/507", "note": "Multi-port & port-range `EXPOSE` scoring (`#505`) — **MERGED**, 11/11 CI green" }
+      ]
+    },
+    {
+      "title": "Top-Seat GSoC 2027 Orgs Expansion Sprint (Rounds 13–14, Dec 30)",
+      "summary": "32 source-verified contributions across 12 repeat GSoC 2027 organizations: 25 code-grounded PR reviews, 5 zero-comment Q&A Discussion answers, and 2 locally reproduced non-duplicate bug reports.",
+      "metrics": [
+        { "label": "PR Reviews (Rounds 13–14)", "value": "25" },
+        { "label": "Discussions Answered", "value": "5" },
+        { "label": "Bug Reports Filed", "value": "2" },
+        { "label": "Total Contributions", "value": "32" }
+      ],
+      "categories": [
+        { "name": "PR Reviews (Round 13)", "repos": "`apache/airflow`, `pandas-dev/pandas`, `aboutcode-org/scancode-toolkit`, `aboutcode-org/purldb`, `honeynet/ochi`, `honeynet/DICOMHawk`, `zulip/zulip`, `python/cpython`, `python/mypy`, `django/django`, `AOSSIE-Org/PullRequestDashboard`, `AOSSIE-Org/OpenVerifiableLLM`, `52North/OGITO`, `52North/pygeoapi_k8s-manager`" },
+        { "name": "PR Reviews (Round 14)", "repos": "`open-telemetry/opentelemetry-python`, `oppia/oppia`, `openvinotoolkit/openvino`, `aboutcode-org/scancode-toolkit`, `honeynet/DICOMHawk`" },
+        { "name": "Discussions Q&A", "repos": "`scikit-learn/scikit-learn` (#27015, #27123, #26790), `apache/airflow` (#61715, #61259)" },
+        { "name": "Bug Reports (Issues)", "repos": "`AOSSIE-Org/PullRequestDashboard#87`, `52North/pygeoapi_k8s-manager#89`" }
+      ],
+      "follow_up_prs": [
+        { "repo": "OWASP/DockSec", "number": 506, "url": "https://github.com/OWASP/DockSec/pull/506", "note": "Rebased `CHANGELOG.md` conflict on `origin/main` → **`MERGEABLE`** (`1cb98da`, `1/1` pytest passed)" }
       ]
     }
   ]
