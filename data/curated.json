@@ -146,6 +146,26 @@
       "follow_up_prs": [
         { "repo": "OWASP/DockSec", "number": 506, "url": "https://github.com/OWASP/DockSec/pull/506", "note": "Rebased `CHANGELOG.md` conflict on `origin/main` → **`MERGEABLE`** (`1cb98da`, `1/1` pytest passed)" }
       ]
+    },
+    {
+      "title": "GSoC 2027 Deepening Sprint (Rounds 15–16, Dec 30)",
+      "summary": "2 new fix PRs from self-reported bugs (AOSSIE-Org & 52°North), 16 code-grounded PR reviews, 4 zero-comment Q&A Discussions, 2 root-cause Issue Triage QA comments, and 2 locally reproduced bug reports.",
+      "metrics": [
+        { "label": "PR Reviews (Round 16)", "value": "16" },
+        { "label": "Fix PRs Opened (Round 15)", "value": "2" },
+        { "label": "Bug Reports + Triage QA", "value": "4" },
+        { "label": "Discussions Answered", "value": "4" }
+      ],
+      "categories": [
+        { "name": "Bug Reports (Issues)", "repos": "`open-telemetry/opentelemetry-python#6200`, `aboutcode-org/scancode-toolkit#5751`" },
+        { "name": "Issue Triage QA", "repos": "`AOSSIE-Org/Gitcord-GithubDiscordBot` (#474, #482)" },
+        { "name": "Discussions Q&A", "repos": "`scikit-learn/scikit-learn` (#26531, #26749), `apache/airflow` (#59398, #59583)" },
+        { "name": "PR Reviews", "repos": "`OWASP/DockSec` (#589, #588), `OWASP/Nest` (#6412), `OWASP/ASRH` (#252), `RocketChat/Rocket.Chat` (#44995, #44994), `kubeflow/sdk` (#1246, #1243), `jenkinsci/jenkins` (#28376, #28367), `zulip/zulip` (#41160, #41159), `aboutcode-org/scancode-toolkit` (#5746), `honeynet/ochi` (#256), `open-telemetry/opentelemetry-python` (#6199), `oppia/oppia` (#29045)" }
+      ],
+      "follow_up_prs": [
+        { "repo": "AOSSIE-Org/PullRequestDashboard", "number": 88, "url": "https://github.com/AOSSIE-Org/PullRequestDashboard/pull/88", "note": "Fix `extract_linked_issue()` word boundary, keywords & optional colon (`#87`) — DCO-signed, `17/17` pytest passed" },
+        { "repo": "52North/pygeoapi_k8s-manager", "number": 90, "url": "https://github.com/52North/pygeoapi_k8s-manager/pull/90", "note": "Guard `pod.status.start_time is None` in `get_job_name_from()` (`#89`) — `py_compile` & 5/5 assertions passed" }
+      ]
     }
   ]
 }
