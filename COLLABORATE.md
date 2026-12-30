@@ -12,7 +12,7 @@ I'm open to **all kinds of collaborations** — **open-source, private, or close
 - **Bug fixes & hardening** — Minimal, test-backed PRs, edge-case fixes, and CI repairs.
 - **Code reviews & issue triage** — Source-verified root-cause analysis, bug reproduction, and diff-grounded PR reviews.
 - **Feature development** — Scoped modules, integrations, SDK improvements, and documentation.
-- **GSoC 2027 & mentorship programs** — Actively contributing across **OWASP**, AI/agent security, Python/TypeScript, and developer tooling.
+- **GSoC 2027 & mentorship programs** — Actively contributing across **OWASP**, **AOSSIE**, **52°North**, **AboutCode**, **OpenTelemetry**, AI/agent security, Python/TypeScript, and developer tooling.
 
 ### Private, Closed-Source & Product Work
 - **AI & agentic engineering** — LLM APIs, tool calling, MCP servers, LangGraph orchestration, RAG pipelines, evaluations, and guardrails.
@@ -34,7 +34,7 @@ I'm open to **all kinds of collaborations** — **open-source, private, or close
 - **Live portfolio:** [`README.md`](./README.md) · [`ALL_PRS.md`](./ALL_PRS.md) · [`REPOS.md`](./REPOS.md) · [`CONTRIBUTIONS.md`](./CONTRIBUTIONS.md)
 - **GitHub:** [github.com/sagarithm](https://github.com/sagarithm)
 - **Case studies:** [`case-studies/`](./case-studies/)
-- **Standout merged PRs:** **`OWASP/DockSec#436`**, **`BaaRai/ARTEX#2245`**, **`calcom/cal.diy#30096`**, **`twentyhq/twenty#25448`**, **`tinyhumansai/openhuman#5977`**, **`SeleniumHQ/selenium#18179`**, **`Gathin23/cleanyourtv#5214`**, **`morluto/rea#3515`**
+- **Standout merged PRs:** **`OWASP/DockSec#507`**, **`OWASP/DockSec#436`**, **`BaaRai/ARTEX#2245`**, **`calcom/cal.diy#30096`**, **`twentyhq/twenty#25448`**, **`tinyhumansai/openhuman#5977`**, **`SeleniumHQ/selenium#18179`**, **`Gathin23/cleanyourtv#5214`**, **`morluto/rea#3515`**
 
 ---
 
