@@ -1,15 +1,15 @@
 {
   "username": "sagarithm",
-  "updated_at": "2026-12-30 05:17 UTC",
+  "updated_at": "2026-12-30 05:20 UTC",
   "stats": {
-    "total_external_prs": 66,
+    "total_external_prs": 69,
     "merged_prs": 16,
-    "open_prs": 19,
+    "open_prs": 22,
     "closed_prs": 31,
     "total_external_issues": 19,
     "unique_repos": 40,
     "merged_repos": 11,
-    "combined_repo_stars": 2967875,
+    "combined_repo_stars": 2967885,
     "languages": [
       "Dart",
       "Go",
@@ -50,7 +50,7 @@
       "issues": 2
     },
     "morluto/rea": {
-      "stars": 515970,
+      "stars": 515973,
       "language": "TypeScript",
       "repo_url": "https://github.com/morluto/rea",
       "merged": 1,
@@ -59,7 +59,7 @@
       "issues": 0
     },
     "Gathin23/cleanyourtv": {
-      "stars": 67572,
+      "stars": 67573,
       "language": "Python",
       "repo_url": "https://github.com/Gathin23/cleanyourtv",
       "merged": 1,
@@ -77,7 +77,7 @@
       "issues": 1
     },
     "BaaRai/ARTEX": {
-      "stars": 58533,
+      "stars": 58535,
       "language": "Go",
       "repo_url": "https://github.com/BaaRai/ARTEX",
       "merged": 1,
@@ -113,7 +113,7 @@
       "issues": 0
     },
     "AryaBandhu/jiwa": {
-      "stars": 533,
+      "stars": 534,
       "language": "JavaScript",
       "repo_url": "https://github.com/AryaBandhu/jiwa",
       "merged": 1,
@@ -140,7 +140,7 @@
       "issues": 0
     },
     "shadcn-ui/ui": {
-      "stars": 132009,
+      "stars": 132008,
       "language": "TypeScript",
       "repo_url": "https://github.com/shadcn-ui/ui",
       "merged": 0,
@@ -176,7 +176,7 @@
       "issues": 0
     },
     "cheaper-inference/OmniRoute": {
-      "stars": 97782,
+      "stars": 97784,
       "language": "TypeScript",
       "repo_url": "https://github.com/cheaper-inference/OmniRoute",
       "merged": 0,
@@ -221,7 +221,7 @@
       "issues": 0
     },
     "walidboulanouar/freefall": {
-      "stars": 47176,
+      "stars": 47177,
       "language": "Python",
       "repo_url": "https://github.com/walidboulanouar/freefall",
       "merged": 0,
@@ -284,7 +284,7 @@
       "issues": 0
     },
     "saadkamal/opensky": {
-      "stars": 9767,
+      "stars": 9768,
       "language": "JavaScript",
       "repo_url": "https://github.com/saadkamal/opensky",
       "merged": 0,
@@ -360,7 +360,7 @@
       "language": "Python",
       "repo_url": "https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot",
       "merged": 0,
-      "open": 0,
+      "open": 1,
       "closed": 0,
       "issues": 1
     },
@@ -378,12 +378,51 @@
       "language": "Python",
       "repo_url": "https://github.com/52North/pygeoapi_k8s-manager",
       "merged": 0,
-      "open": 1,
+      "open": 3,
       "closed": 0,
       "issues": 3
     }
   },
   "prs": [
+    {
+      "repo": "AOSSIE-Org/Gitcord-GithubDiscordBot",
+      "repo_url": "https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot",
+      "stars": 45,
+      "language": "Python",
+      "number": 495,
+      "title": "fix(audit-export): accept lowercase trailing 'z' in _parse_timestamp",
+      "url": "https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/pull/495",
+      "status": "OPEN",
+      "created_at": "2026-12-30",
+      "updated_at": "2026-12-30",
+      "merged_at": "\u2014"
+    },
+    {
+      "repo": "52North/pygeoapi_k8s-manager",
+      "repo_url": "https://github.com/52North/pygeoapi_k8s-manager",
+      "stars": 5,
+      "language": "Python",
+      "number": 94,
+      "title": "fix(util): enforce minOccurs on multi-value input lists",
+      "url": "https://github.com/52North/pygeoapi_k8s-manager/pull/94",
+      "status": "OPEN",
+      "created_at": "2026-12-30",
+      "updated_at": "2026-12-30",
+      "merged_at": "\u2014"
+    },
+    {
+      "repo": "52North/pygeoapi_k8s-manager",
+      "repo_url": "https://github.com/52North/pygeoapi_k8s-manager",
+      "stars": 5,
+      "language": "Python",
+      "number": 93,
+      "title": "fix(util): use removeprefix in job_id_from_job_name",
+      "url": "https://github.com/52North/pygeoapi_k8s-manager/pull/93",
+      "status": "OPEN",
+      "created_at": "2026-12-30",
+      "updated_at": "2026-12-30",
+      "merged_at": "\u2014"
+    },
     {
       "repo": "open-telemetry/opentelemetry-python",
       "repo_url": "https://github.com/open-telemetry/opentelemetry-python",
@@ -621,7 +660,7 @@
     {
       "repo": "Gathin23/cleanyourtv",
       "repo_url": "https://github.com/Gathin23/cleanyourtv",
-      "stars": 67572,
+      "stars": 67573,
       "language": "Python",
       "number": 5214,
       "title": "examples(sony): keep com.mediatek.agent enabled for Live TV clock sync (#5208)",
@@ -634,7 +673,7 @@
     {
       "repo": "BaaRai/ARTEX",
       "repo_url": "https://github.com/BaaRai/ARTEX",
-      "stars": 58533,
+      "stars": 58535,
       "language": "Go",
       "number": 2245,
       "title": "fix(intercept): fail closed on unknown flock options and add missing flags (#2243)",
@@ -660,7 +699,7 @@
     {
       "repo": "AryaBandhu/jiwa",
       "repo_url": "https://github.com/AryaBandhu/jiwa",
-      "stars": 533,
+      "stars": 534,
       "language": "JavaScript",
       "number": 11,
       "title": "ci: run npm test on push and pull requests",
@@ -673,7 +712,7 @@
     {
       "repo": "AryaBandhu/jiwa",
       "repo_url": "https://github.com/AryaBandhu/jiwa",
-      "stars": 533,
+      "stars": 534,
       "language": "JavaScript",
       "number": 9,
       "title": "fix(pointing): support Unicode/Hindi labels and proximity disambiguation in matchLabel",
@@ -686,7 +725,7 @@
     {
       "repo": "AryaBandhu/jiwa",
       "repo_url": "https://github.com/AryaBandhu/jiwa",
-      "stars": 533,
+      "stars": 534,
       "language": "JavaScript",
       "number": 10,
       "title": "fix(windows): add speech recognizer fallback and mic error reporting",
@@ -699,7 +738,7 @@
     {
       "repo": "AryaBandhu/jiwa",
       "repo_url": "https://github.com/AryaBandhu/jiwa",
-      "stars": 533,
+      "stars": 534,
       "language": "JavaScript",
       "number": 8,
       "title": "fix(safety): add Hindi and Hinglish sensitive-action keywords",
@@ -725,7 +764,7 @@
     {
       "repo": "saadkamal/opensky",
       "repo_url": "https://github.com/saadkamal/opensky",
-      "stars": 9767,
+      "stars": 9768,
       "language": "JavaScript",
       "number": 432,
       "title": "[BUG - GEN] Treat signal-killed native-build commands as failure",
@@ -738,7 +777,7 @@
     {
       "repo": "saadkamal/opensky",
       "repo_url": "https://github.com/saadkamal/opensky",
-      "stars": 9767,
+      "stars": 9768,
       "language": "JavaScript",
       "number": 454,
       "title": "[BUG - GEN] Allow switching back to detected environment key in Settings",
@@ -751,7 +790,7 @@
     {
       "repo": "saadkamal/opensky",
       "repo_url": "https://github.com/saadkamal/opensky",
-      "stars": 9767,
+      "stars": 9768,
       "language": "JavaScript",
       "number": 455,
       "title": "[BUG - GEN] Settle pending update notice when sheet is closed or replaced",
@@ -764,7 +803,7 @@
     {
       "repo": "saadkamal/opensky",
       "repo_url": "https://github.com/saadkamal/opensky",
-      "stars": 9767,
+      "stars": 9768,
       "language": "JavaScript",
       "number": 434,
       "title": "[BUG - GEN] Reset autoListen when switching AI providers",
@@ -777,7 +816,7 @@
     {
       "repo": "saadkamal/opensky",
       "repo_url": "https://github.com/saadkamal/opensky",
-      "stars": 9767,
+      "stars": 9768,
       "language": "JavaScript",
       "number": 433,
       "title": "[BUG - GEN] Reject 400/403/422 and other non-2xx responses in checkKey",
@@ -790,7 +829,7 @@
     {
       "repo": "saadkamal/opensky",
       "repo_url": "https://github.com/saadkamal/opensky",
-      "stars": 9767,
+      "stars": 9768,
       "language": "JavaScript",
       "number": 436,
       "title": "[BUG - GEN] Guard connect handler against stale checkKey completions",
@@ -803,7 +842,7 @@
     {
       "repo": "saadkamal/opensky",
       "repo_url": "https://github.com/saadkamal/opensky",
-      "stars": 9767,
+      "stars": 9768,
       "language": "JavaScript",
       "number": 437,
       "title": "[BUG - GEN] Deduplicate concurrent ChatGPT connector downloads",
@@ -816,7 +855,7 @@
     {
       "repo": "saadkamal/opensky",
       "repo_url": "https://github.com/saadkamal/opensky",
-      "stars": 9767,
+      "stars": 9768,
       "language": "JavaScript",
       "number": 435,
       "title": "[BUG - LINUX] Pass --clearmodifiers to xdotool click, scroll, and type",
@@ -829,7 +868,7 @@
     {
       "repo": "walidboulanouar/freefall",
       "repo_url": "https://github.com/walidboulanouar/freefall",
-      "stars": 47176,
+      "stars": 47177,
       "language": "Python",
       "number": 975,
       "title": "fix(bench): preserve custom timing options in bench_report command",
@@ -842,7 +881,7 @@
     {
       "repo": "walidboulanouar/freefall",
       "repo_url": "https://github.com/walidboulanouar/freefall",
-      "stars": 47176,
+      "stars": 47177,
       "language": "Python",
       "number": 970,
       "title": "fix(config): strip whitespace when coercing list[str] env vars",
@@ -855,7 +894,7 @@
     {
       "repo": "walidboulanouar/freefall",
       "repo_url": "https://github.com/walidboulanouar/freefall",
-      "stars": 47176,
+      "stars": 47177,
       "language": "Python",
       "number": 983,
       "title": "fix(dispatch): exempt inspect from stale_target check",
@@ -868,7 +907,7 @@
     {
       "repo": "walidboulanouar/freefall",
       "repo_url": "https://github.com/walidboulanouar/freefall",
-      "stars": 47176,
+      "stars": 47177,
       "language": "Python",
       "number": 964,
       "title": "fix(safety): enforce brain-side provider and decider allowlists",
@@ -933,7 +972,7 @@
     {
       "repo": "morluto/rea",
       "repo_url": "https://github.com/morluto/rea",
-      "stars": 515970,
+      "stars": 515973,
       "language": "TypeScript",
       "number": 3515,
       "title": "fix(browser): reject overflowing scenario timers",
@@ -946,7 +985,7 @@
     {
       "repo": "morluto/rea",
       "repo_url": "https://github.com/morluto/rea",
-      "stars": 515970,
+      "stars": 515973,
       "language": "TypeScript",
       "number": 3530,
       "title": "fix(electron): isolate hook module resolution from ancestor electron packages (#3473)",
@@ -1011,7 +1050,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "repo_url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": 97782,
+      "stars": 97784,
       "language": "TypeScript",
       "number": 16669,
       "title": "fix(providers): sanitize bare-key fallback and seed generic-adapter labels (#14966)",
@@ -1024,7 +1063,7 @@
     {
       "repo": "shadcn-ui/ui",
       "repo_url": "https://github.com/shadcn-ui/ui",
-      "stars": 132009,
+      "stars": 132008,
       "language": "TypeScript",
       "number": 11744,
       "title": "fix(sidebar): expose aria-expanded state on SidebarTrigger",
@@ -1050,7 +1089,7 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "repo_url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": 97782,
+      "stars": 97784,
       "language": "TypeScript",
       "number": 13394,
       "title": "feat(cli): make startup readiness budget configurable (#13369)",
@@ -1180,7 +1219,7 @@
     {
       "repo": "shadcn-ui/ui",
       "repo_url": "https://github.com/shadcn-ui/ui",
-      "stars": 132009,
+      "stars": 132008,
       "language": "TypeScript",
       "number": 11800,
       "title": "fix(separator): use data-[orientation=...] attribute selectors",
@@ -1415,7 +1454,7 @@
     {
       "repo": "walidboulanouar/freefall",
       "repo_url": "https://github.com/walidboulanouar/freefall",
-      "stars": 47176,
+      "stars": 47177,
       "language": "Python",
       "number": 965,
       "title": "config: _coerce(list[str]) preserves leading/trailing whitespace around commas",

@@ -1,6 +1,6 @@
 # External Issues Opened — `@sagarithm`
 
-Last synced: `2026-12-30 05:17 UTC` · Total: **19**
+Last synced: `2026-12-30 05:20 UTC` · Total: **19**
 
 | Status | Repository | Stars | Issue | Title | Updated |
 |---|---|---:|---|---|---|
@@ -20,6 +20,6 @@ Last synced: `2026-12-30 05:17 UTC` · Total: **19**
 | 🟡 OPEN | [`52North/pygeoapi_k8s-manager`](https://github.com/52North/pygeoapi_k8s-manager) | 5 | [#89](https://github.com/52North/pygeoapi_k8s-manager/issues/89) | get_job_name_from() raises AttributeError when pod.status.start_time is None | 2026-12-30 |
 | 🔴 CLOSED | [`twentyhq/twenty`](https://github.com/twentyhq/twenty) | 62,943 | [#30539](https://github.com/twentyhq/twenty/issues/30539) | Add control character validation to i18n catalog normalizer to prevent corrupted msgstr entries | 2026-11-16 |
 | 🔴 CLOSED | [`obra/superpowers`](https://github.com/obra/superpowers) | 345,670 | [#2711](https://github.com/obra/superpowers/issues/2711) | test-skill-registration emits MODULE_TYPELESS_PACKAGE_JSON warning in synthetic fixture root | 2026-12-09 |
-| 🔴 CLOSED | [`walidboulanouar/freefall`](https://github.com/walidboulanouar/freefall) | 47,176 | [#965](https://github.com/walidboulanouar/freefall/issues/965) | config: _coerce(list[str]) preserves leading/trailing whitespace around commas | 2026-12-23 |
+| 🔴 CLOSED | [`walidboulanouar/freefall`](https://github.com/walidboulanouar/freefall) | 47,177 | [#965](https://github.com/walidboulanouar/freefall/issues/965) | config: _coerce(list[str]) preserves leading/trailing whitespace around commas | 2026-12-23 |
 | 🔴 CLOSED | [`OWASP/DockSec`](https://github.com/OWASP/DockSec) | 540 | [#505](https://github.com/OWASP/DockSec/issues/505) | [BUG] Configuration score misses sensitive ports after the first port on multi-port EXPOSE lines | 2026-12-29 |
 | 🔴 CLOSED | [`OWASP/DockSec`](https://github.com/OWASP/DockSec) | 540 | [#590](https://github.com/OWASP/DockSec/issues/590) | [BUG] _split_security_opt misses whitespace around ':' or '=' (e.g. 'seccomp: unconfined') | 2026-12-30 |

@@ -181,7 +181,10 @@
       ],
       "follow_up_prs": [
         { "repo": "open-telemetry/opentelemetry-python", "number": 6201, "url": "https://github.com/open-telemetry/opentelemetry-python/pull/6201", "note": "Validate Jaeger `flags_str` strictly as hex in `_parse_trace_id_header()` (`#6200`) — DCO-signed, `33 passed, 25 subtests passed`" },
-        { "repo": "aboutcode-org/scancode-toolkit", "number": 5752, "url": "https://github.com/aboutcode-org/scancode-toolkit/pull/5752", "note": "Parse default filename from `urlparse(url).path` & guard path traversal in `download_url()` (`#5751`) — DCO-signed, `9/9` pytest passed" }
+        { "repo": "aboutcode-org/scancode-toolkit", "number": 5752, "url": "https://github.com/aboutcode-org/scancode-toolkit/pull/5752", "note": "Parse default filename from `urlparse(url).path` & guard path traversal in `download_url()` (`#5751`) — DCO-signed, `9/9` pytest passed" },
+        { "repo": "AOSSIE-Org/Gitcord-GithubDiscordBot", "number": 495, "url": "https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/pull/495", "note": "Accept lowercase trailing `z` RFC 3339 timestamps in `_try_parse_timestamp()` (`#494`) — DCO-signed, `py_compile` & 5/5 assertions passed" },
+        { "repo": "52North/pygeoapi_k8s-manager", "number": 93, "url": "https://github.com/52North/pygeoapi_k8s-manager/pull/93", "note": "Use `removeprefix()` instead of `replace()` in `job_id_from_job_name()` (`#91`) — DCO-signed, `py_compile` & 4/4 assertions passed" },
+        { "repo": "52North/pygeoapi_k8s-manager", "number": 94, "url": "https://github.com/52North/pygeoapi_k8s-manager/pull/94", "note": "Enforce `minOccurs` for empty list inputs in `validate_process_inputs()` (`#92`) — DCO-signed, `py_compile` & 3/3 assertions passed" }
       ]
     }
   ]

@@ -2,13 +2,13 @@
 
 [![Sync Status](https://github.com/sagarithm/opensource/actions/workflows/sync.yml/badge.svg)](https://github.com/sagarithm/opensource/actions/workflows/sync.yml)
 ![Merged PRs](https://img.shields.io/badge/Merged%20PRs-16-8957e5)
-![Open PRs](https://img.shields.io/badge/Open%20PRs-19-d29922)
+![Open PRs](https://img.shields.io/badge/Open%20PRs-22-d29922)
 ![External Repos](https://img.shields.io/badge/Repos-40-1f6feb)
-![Combined Stars](https://img.shields.io/badge/Combined%20Stars-2%2C967%2C875-2ea043)
+![Combined Stars](https://img.shields.io/badge/Combined%20Stars-2%2C967%2C885-2ea043)
 
 Live, auto-synced portfolio and **proof-of-contribution** record across external open source repositories.
 
-> **Last synced:** `2026-12-30 05:17 UTC` · Refreshed daily by GitHub Actions (`.github/workflows/sync.yml`)
+> **Last synced:** `2026-12-30 05:20 UTC` · Refreshed daily by GitHub Actions (`.github/workflows/sync.yml`)
 
 ---
 
@@ -16,7 +16,7 @@ Live, auto-synced portfolio and **proof-of-contribution** record across external
 
 | External PRs | Merged PRs | Open PRs | Issues Opened | Repos | Merged Repos | Combined Stars |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **66** | **16** | **19** | **19** | **40** | **11** | **2,967,875** |
+| **69** | **16** | **22** | **19** | **40** | **11** | **2,967,885** |
 
 **Languages:** `Dart`, `Go`, `Java`, `JavaScript`, `Python`, `Rust`, `Shell`, `TypeScript`
 
@@ -58,10 +58,10 @@ Live, auto-synced portfolio and **proof-of-contribution** record across external
 |---|---:|---|---|---|
 | [`OWASP/DockSec`](https://github.com/OWASP/DockSec) | 540 | [#507](https://github.com/OWASP/DockSec/pull/507) | fix(score): inspect all ports on multi-port EXPOSE lines | 2026-12-29 |
 | [`OWASP/DockSec`](https://github.com/OWASP/DockSec) | 540 | [#436](https://github.com/OWASP/DockSec/pull/436) | fix(compose): detect literal passwords in connection URLs | 2026-12-28 |
-| [`Gathin23/cleanyourtv`](https://github.com/Gathin23/cleanyourtv) | 67,572 | [#5214](https://github.com/Gathin23/cleanyourtv/pull/5214) | examples(sony): keep com.mediatek.agent enabled for Live TV clock sync (#5208) | 2026-12-27 |
-| [`BaaRai/ARTEX`](https://github.com/BaaRai/ARTEX) | 58,533 | [#2245](https://github.com/BaaRai/ARTEX/pull/2245) | fix(intercept): fail closed on unknown flock options and add missing flags (#2243) | 2026-12-25 |
-| [`AryaBandhu/jiwa`](https://github.com/AryaBandhu/jiwa) | 533 | [#8](https://github.com/AryaBandhu/jiwa/pull/8) | fix(safety): add Hindi and Hinglish sensitive-action keywords | 2026-12-23 |
-| [`morluto/rea`](https://github.com/morluto/rea) | 515,970 | [#3515](https://github.com/morluto/rea/pull/3515) | fix(browser): reject overflowing scenario timers | 2026-10-20 |
+| [`Gathin23/cleanyourtv`](https://github.com/Gathin23/cleanyourtv) | 67,573 | [#5214](https://github.com/Gathin23/cleanyourtv/pull/5214) | examples(sony): keep com.mediatek.agent enabled for Live TV clock sync (#5208) | 2026-12-27 |
+| [`BaaRai/ARTEX`](https://github.com/BaaRai/ARTEX) | 58,535 | [#2245](https://github.com/BaaRai/ARTEX/pull/2245) | fix(intercept): fail closed on unknown flock options and add missing flags (#2243) | 2026-12-25 |
+| [`AryaBandhu/jiwa`](https://github.com/AryaBandhu/jiwa) | 534 | [#8](https://github.com/AryaBandhu/jiwa/pull/8) | fix(safety): add Hindi and Hinglish sensitive-action keywords | 2026-12-23 |
+| [`morluto/rea`](https://github.com/morluto/rea) | 515,973 | [#3515](https://github.com/morluto/rea/pull/3515) | fix(browser): reject overflowing scenario timers | 2026-10-20 |
 | [`SeleniumHQ/selenium`](https://github.com/SeleniumHQ/selenium) | 34,689 | [#18179](https://github.com/SeleniumHQ/selenium/pull/18179) | [js] fix locator edge cases in find_elements atom (#18177) | 2026-10-20 |
 | [`twentyhq/twenty`](https://github.com/twentyhq/twenty) | 62,943 | [#25448](https://github.com/twentyhq/twenty/pull/25448) | fix(view): keep view sorts in creation order in the flat view cache | 2026-09-24 |
 | [`tinyhumansai/openhuman`](https://github.com/tinyhumansai/openhuman) | 43,388 | [#6038](https://github.com/tinyhumansai/openhuman/pull/6038) | fix(flows): log full error chain in boot and TTL sweeps | 2026-09-12 |
@@ -75,10 +75,13 @@ Live, auto-synced portfolio and **proof-of-contribution** record across external
 
 ---
 
-## Open Pull Requests (19)
+## Open Pull Requests (22)
 
 | Repository | Stars | PR | Title | Updated |
 |---|---:|---|---|---|
+| [`AOSSIE-Org/Gitcord-GithubDiscordBot`](https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot) | 45 | [#495](https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/pull/495) | fix(audit-export): accept lowercase trailing 'z' in _parse_timestamp | 2026-12-30 |
+| [`52North/pygeoapi_k8s-manager`](https://github.com/52North/pygeoapi_k8s-manager) | 5 | [#94](https://github.com/52North/pygeoapi_k8s-manager/pull/94) | fix(util): enforce minOccurs on multi-value input lists | 2026-12-30 |
+| [`52North/pygeoapi_k8s-manager`](https://github.com/52North/pygeoapi_k8s-manager) | 5 | [#93](https://github.com/52North/pygeoapi_k8s-manager/pull/93) | fix(util): use removeprefix in job_id_from_job_name | 2026-12-30 |
 | [`aboutcode-org/scancode-toolkit`](https://github.com/aboutcode-org/scancode-toolkit) | 2,717 | [#5752](https://github.com/aboutcode-org/scancode-toolkit/pull/5752) | Fix download_url handling of query, fragment, and trailing slash | 2026-12-30 |
 | [`AOSSIE-Org/PullRequestDashboard`](https://github.com/AOSSIE-Org/PullRequestDashboard) | 10 | [#88](https://github.com/AOSSIE-Org/PullRequestDashboard/pull/88) | fix: enforce word boundaries and support full closing keywords in extract_linked_issue | 2026-12-30 |
 | [`OWASP/DockSec`](https://github.com/OWASP/DockSec) | 540 | [#506](https://github.com/OWASP/DockSec/pull/506) | fix(vex): emit spec-compliant OCI and Docker product purls | 2026-12-30 |
@@ -89,15 +92,15 @@ Live, auto-synced portfolio and **proof-of-contribution** record across external
 | [`supabase/supabase`](https://github.com/supabase/supabase) | 116,612 | [#50035](https://github.com/supabase/supabase/pull/50035) | docs(auth): make hashedNonce reachable in Google nonce example | 2026-12-28 |
 | [`calcom/cal.diy`](https://github.com/calcom/cal.diy) | 51,181 | [#30575](https://github.com/calcom/cal.diy/pull/30575) | fix: restore .nvmrc and declare node engine version (#30550) | 2026-12-28 |
 | [`tinyhumansai/openhuman`](https://github.com/tinyhumansai/openhuman) | 43,388 | [#8887](https://github.com/tinyhumansai/openhuman/pull/8887) | fix(update): ask user in prose instead of referencing ask_user_clarification | 2026-12-28 |
-| [`AryaBandhu/jiwa`](https://github.com/AryaBandhu/jiwa) | 533 | [#11](https://github.com/AryaBandhu/jiwa/pull/11) | ci: run npm test on push and pull requests | 2026-12-25 |
-| [`AryaBandhu/jiwa`](https://github.com/AryaBandhu/jiwa) | 533 | [#9](https://github.com/AryaBandhu/jiwa/pull/9) | fix(pointing): support Unicode/Hindi labels and proximity disambiguation in matchLabel | 2026-12-25 |
-| [`AryaBandhu/jiwa`](https://github.com/AryaBandhu/jiwa) | 533 | [#10](https://github.com/AryaBandhu/jiwa/pull/10) | fix(windows): add speech recognizer fallback and mic error reporting | 2026-12-23 |
+| [`AryaBandhu/jiwa`](https://github.com/AryaBandhu/jiwa) | 534 | [#11](https://github.com/AryaBandhu/jiwa/pull/11) | ci: run npm test on push and pull requests | 2026-12-25 |
+| [`AryaBandhu/jiwa`](https://github.com/AryaBandhu/jiwa) | 534 | [#9](https://github.com/AryaBandhu/jiwa/pull/9) | fix(pointing): support Unicode/Hindi labels and proximity disambiguation in matchLabel | 2026-12-25 |
+| [`AryaBandhu/jiwa`](https://github.com/AryaBandhu/jiwa) | 534 | [#10](https://github.com/AryaBandhu/jiwa/pull/10) | fix(windows): add speech recognizer fallback and mic error reporting | 2026-12-23 |
 | [`tauri-apps/tauri`](https://github.com/tauri-apps/tauri) | 114,367 | [#15994](https://github.com/tauri-apps/tauri/pull/15994) | fix(cli): associate Windows beforeDevCommand with kill-on-close job object (fix #15930) | 2026-12-22 |
-| [`shadcn-ui/ui`](https://github.com/shadcn-ui/ui) | 132,009 | [#11744](https://github.com/shadcn-ui/ui/pull/11744) | fix(sidebar): expose aria-expanded state on SidebarTrigger | 2026-10-14 |
+| [`shadcn-ui/ui`](https://github.com/shadcn-ui/ui) | 132,008 | [#11744](https://github.com/shadcn-ui/ui/pull/11744) | fix(sidebar): expose aria-expanded state on SidebarTrigger | 2026-10-14 |
 | [`vercel/next.js`](https://github.com/vercel/next.js) | 144,193 | [#98315](https://github.com/vercel/next.js/pull/98315) | fix(types): apply AppType generic parameters to App props instead of only pageProps (#42846) | 2026-09-07 |
 | [`astral-sh/uv`](https://github.com/astral-sh/uv) | 94,052 | [#21495](https://github.com/astral-sh/uv/pull/21495) | fix(uv-fs): loop on EINTR during file lock acquisition (#15996) | 2026-09-06 |
 | [`vercel/next.js`](https://github.com/vercel/next.js) | 144,193 | [#98284](https://github.com/vercel/next.js/pull/98284) | docs(contributing): recommend running pnpm build before pnpm dev on fresh clone | 2026-09-05 |
-| [`shadcn-ui/ui`](https://github.com/shadcn-ui/ui) | 132,009 | [#11800](https://github.com/shadcn-ui/ui/pull/11800) | fix(separator): use data-[orientation=...] attribute selectors | 2026-09-05 |
+| [`shadcn-ui/ui`](https://github.com/shadcn-ui/ui) | 132,008 | [#11800](https://github.com/shadcn-ui/ui/pull/11800) | fix(separator): use data-[orientation=...] attribute selectors | 2026-09-05 |
 
 ---
 
@@ -229,6 +232,9 @@ Balanced across all GitHub axes: 2 new OWASP/DockSec PRs, 5 locally reproduced n
 **Follow-up Fix PRs:**
 - [`open-telemetry/opentelemetry-python#6201`](https://github.com/open-telemetry/opentelemetry-python/pull/6201) — Validate Jaeger `flags_str` strictly as hex in `_parse_trace_id_header()` (`#6200`) — DCO-signed, `33 passed, 25 subtests passed`
 - [`aboutcode-org/scancode-toolkit#5752`](https://github.com/aboutcode-org/scancode-toolkit/pull/5752) — Parse default filename from `urlparse(url).path` & guard path traversal in `download_url()` (`#5751`) — DCO-signed, `9/9` pytest passed
+- [`AOSSIE-Org/Gitcord-GithubDiscordBot#495`](https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/pull/495) — Accept lowercase trailing `z` RFC 3339 timestamps in `_try_parse_timestamp()` (`#494`) — DCO-signed, `py_compile` & 5/5 assertions passed
+- [`52North/pygeoapi_k8s-manager#93`](https://github.com/52North/pygeoapi_k8s-manager/pull/93) — Use `removeprefix()` instead of `replace()` in `job_id_from_job_name()` (`#91`) — DCO-signed, `py_compile` & 4/4 assertions passed
+- [`52North/pygeoapi_k8s-manager#94`](https://github.com/52North/pygeoapi_k8s-manager/pull/94) — Enforce `minOccurs` for empty list inputs in `validate_process_inputs()` (`#92`) — DCO-signed, `py_compile` & 3/3 assertions passed
 
 
 ---
