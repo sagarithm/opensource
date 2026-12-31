@@ -191,6 +191,25 @@
         { "repo": "52North/pygeoapi_k8s-manager", "number": 93, "url": "https://github.com/52North/pygeoapi_k8s-manager/pull/93", "note": "Use `removeprefix()` instead of `replace()` in `job_id_from_job_name()` (`#91`) — DCO-signed, `py_compile` & 4/4 assertions passed" },
         { "repo": "52North/pygeoapi_k8s-manager", "number": 94, "url": "https://github.com/52North/pygeoapi_k8s-manager/pull/94", "note": "Enforce `minOccurs` for empty list inputs in `validate_process_inputs()` (`#92`) — DCO-signed, `py_compile` & 3/3 assertions passed" }
       ]
+    },
+    {
+      "title": "Pull Shark & Galaxy Brain Sprint (Round 19, Dec 31)",
+      "summary": "2 DCO-signed fix PRs opened (OWASP/DockSec#689, aboutcode-org/univers#267) and 8 source-verified zero-comment Q&A Discussion answers across Next.js, LiteLLM, and scikit-learn.",
+      "metrics": [
+        { "label": "Fix PRs Opened", "value": "2" },
+        { "label": "Discussions Answered", "value": "8" },
+        { "label": "OWASP/DockSec#689", "value": "DCO-signed (9/9 AST)" },
+        { "label": "univers#267", "value": "DCO-signed (15/15 pytest)" }
+      ],
+      "categories": [
+        { "name": "Discussions Q&A (Next.js)", "repos": "`vercel/next.js` (#83466, #82455, #81492, #82442)" },
+        { "name": "Discussions Q&A (LiteLLM)", "repos": "`BerriAI/litellm` (#11390, #9130)" },
+        { "name": "Discussions Q&A (scikit-learn)", "repos": "`scikit-learn/scikit-learn` (#27298, #26578)" }
+      ],
+      "follow_up_prs": [
+        { "repo": "OWASP/DockSec", "number": 689, "url": "https://github.com/OWASP/DockSec/pull/689", "note": "Expand compose defaults after YAML load to handle indicator characters & preserve `ruamel.yaml` `.lc` line numbers (`#685`) — DCO-signed, `py_compile` & 9/9 AST assertions passed" },
+        { "repo": "aboutcode-org/univers", "number": 267, "url": "https://github.com/aboutcode-org/univers/pull/267", "note": "Fix `MavenVersionRange` and `NugetVersionRange` `from_native()` for bare versions and unbounded ranges (`#221`) — DCO-signed, `15/15` pytest passed" }
+      ]
     }
   ]
 }
