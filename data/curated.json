@@ -49,6 +49,11 @@
     },
     {
       "repo": "OWASP/DockSec",
+      "pr_url": "https://github.com/OWASP/DockSec/pull/506",
+      "impact": "Emitted spec-compliant percent-encoded pkg:oci and pkg:docker OpenVEX product identifiers (normalizing Docker Hub registries, omitting library/ on docker purls, preferring immutable digests) (#501)."
+    },
+    {
+      "repo": "OWASP/DockSec",
       "pr_url": "https://github.com/OWASP/DockSec/pull/507",
       "impact": "Added _exposed_ports() to catch multi-port EXPOSE lines, /tcp /udp suffixes, line continuations, and port ranges (clamped with interval overlap) — fixed self-reported #505."
     },
@@ -124,7 +129,7 @@
         { "name": "PR Reviews (GSoC + AI)", "repos": "`AOSSIE-Org/Gitcord-GithubDiscordBot` (#461, #460, #456, #453), `RocketChat/Rocket.Chat`, `kubeflow/sdk`, `jenkinsci/jenkins`, `foss42/apidash`, `langgenius/dify`, `n8n-io/n8n`, `langfuse/langfuse`, `promptfoo/promptfoo`, `OpenHands/OpenHands`, `cline/cline`" }
       ],
       "follow_up_prs": [
-        { "repo": "OWASP/DockSec", "number": 506, "url": "https://github.com/OWASP/DockSec/pull/506", "note": "VEX product identifier PURL encoding, omitting `library/` in `pkg:docker`, port-tag test & CHANGELOG (#501) — rebased onto `main` incl. `#589` (`12f6e96`)" },
+        { "repo": "OWASP/DockSec", "number": 506, "url": "https://github.com/OWASP/DockSec/pull/506", "note": "VEX product identifier PURL encoding, Docker Hub normalization, omitting `library/` in `pkg:docker`, port-tag test & CHANGELOG (#501) — **MERGED**, 11/11 CI green" },
         { "repo": "OWASP/DockSec", "number": 507, "url": "https://github.com/OWASP/DockSec/pull/507", "note": "Multi-port & port-range `EXPOSE` scoring (`#505`) — **MERGED**, 11/11 CI green" }
       ]
     },
@@ -144,7 +149,7 @@
         { "name": "Bug Reports (Issues)", "repos": "`AOSSIE-Org/PullRequestDashboard#87`, `52North/pygeoapi_k8s-manager#89`" }
       ],
       "follow_up_prs": [
-        { "repo": "OWASP/DockSec", "number": 506, "url": "https://github.com/OWASP/DockSec/pull/506", "note": "Rebased onto `main` (`4e64273`, unblocked by merged `#589`) → **`MERGEABLE`** (`12f6e96`)" }
+        { "repo": "OWASP/DockSec", "number": 506, "url": "https://github.com/OWASP/DockSec/pull/506", "note": "Normalized Docker Hub registries & added `library/` prefix (`263b552`) → **`MERGED`**, 11/11 CI green" }
       ]
     },
     {

@@ -34,7 +34,7 @@ I'm open to **all kinds of collaborations** — **open-source, private, or close
 - **Live portfolio:** [`README.md`](./README.md) · [`ALL_PRS.md`](./ALL_PRS.md) · [`REPOS.md`](./REPOS.md) · [`CONTRIBUTIONS.md`](./CONTRIBUTIONS.md)
 - **GitHub:** [github.com/sagarithm](https://github.com/sagarithm)
 - **Case studies:** [`case-studies/`](./case-studies/)
-- **Standout merged PRs:** **`OWASP/DockSec#507`**, **`OWASP/DockSec#436`**, **`BaaRai/ARTEX#2245`**, **`calcom/cal.diy#30096`**, **`twentyhq/twenty#25448`**, **`tinyhumansai/openhuman#5977`**, **`SeleniumHQ/selenium#18179`**, **`Gathin23/cleanyourtv#5214`**, **`morluto/rea#3515`**
+- **Standout merged PRs:** **`OWASP/DockSec#506`**, **`OWASP/DockSec#507`**, **`OWASP/DockSec#436`**, **`BaaRai/ARTEX#2245`**, **`calcom/cal.diy#30096`**, **`twentyhq/twenty#25448`**, **`tinyhumansai/openhuman#5977`**, **`SeleniumHQ/selenium#18179`**, **`Gathin23/cleanyourtv#5214`**, **`morluto/rea#3515`**
 
 ---
 

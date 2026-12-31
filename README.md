@@ -1,8 +1,8 @@
 # Open Source Contributions — `@sagarithm`
 
 [![Sync Status](https://github.com/sagarithm/opensource/actions/workflows/sync.yml/badge.svg)](https://github.com/sagarithm/opensource/actions/workflows/sync.yml)
-![Merged PRs](https://img.shields.io/badge/Merged%20PRs-16-8957e5)
-![Open PRs](https://img.shields.io/badge/Open%20PRs-22-d29922)
+![Merged PRs](https://img.shields.io/badge/Merged%20PRs-17-8957e5)
+![Open PRs](https://img.shields.io/badge/Open%20PRs-21-d29922)
 ![External Repos](https://img.shields.io/badge/Repos-40-1f6feb)
 ![Combined Stars](https://img.shields.io/badge/Combined%20Stars-2%2C970%2C547-2ea043)
 
@@ -46,13 +46,14 @@ Live, auto-synced portfolio and **proof-of-contribution** record across external
 | [`morluto/rea`](https://github.com/morluto/rea) | [PR](https://github.com/morluto/rea/pull/3515) | Enforced signed 32-bit timer bounds on browser scenario timeouts to prevent silent Node.js timer overflow. |
 | [`SeleniumHQ/selenium`](https://github.com/SeleniumHQ/selenium) | [PR](https://github.com/SeleniumHQ/selenium/pull/18179) | Fixed Unicode NBSP and newline/control-character locator edge cases in the TypeScript find_elements atom. |
 | [`Gathin23/cleanyourtv`](https://github.com/Gathin23/cleanyourtv) | [PR](https://github.com/Gathin23/cleanyourtv/pull/5214) | Kept com.mediatek.agent enabled in the Sony debloat example so Live TV clock sync keeps working (#5208). |
+| [`OWASP/DockSec`](https://github.com/OWASP/DockSec) | [PR](https://github.com/OWASP/DockSec/pull/506) | Emitted spec-compliant percent-encoded pkg:oci and pkg:docker OpenVEX product identifiers (normalizing Docker Hub registries, omitting library/ on docker purls, preferring immutable digests) (#501). |
 | [`OWASP/DockSec`](https://github.com/OWASP/DockSec) | [PR](https://github.com/OWASP/DockSec/pull/507) | Added _exposed_ports() to catch multi-port EXPOSE lines, /tcp /udp suffixes, line continuations, and port ranges (clamped with interval overlap) — fixed self-reported #505. |
 | [`OWASP/DockSec`](https://github.com/OWASP/DockSec) | [PR](https://github.com/OWASP/DockSec/pull/436) | Added shared has_url_password() helper reusing _URL_CREDENTIALS and _is_placeholder() to catch literal passwords in connection URLs (e.g., DATABASE_URL) without leaking secrets (#435). |
 | [`sergebulaev/linkedin-skills`](https://github.com/sergebulaev/linkedin-skills) | [PR](https://github.com/sergebulaev/linkedin-skills/pull/26) | Auto-loaded .env credentials while preserving zero-dependency fallback and fixed voice-profile path. |
 
 ---
 
-## Merged Pull Requests (16)
+## Merged Pull Requests (17)
 
 | Repository | Stars | PR | Title | Merged |
 |---|---:|---|---|---|
@@ -75,7 +76,7 @@ Live, auto-synced portfolio and **proof-of-contribution** record across external
 
 ---
 
-## Open Pull Requests (22)
+## Open Pull Requests (21)
 
 | Repository | Stars | PR | Title | Updated |
 |---|---:|---|---|---|
@@ -168,7 +169,7 @@ Balanced across all GitHub axes: 2 new OWASP/DockSec PRs, 5 locally reproduced n
 | **PR Reviews (GSoC + AI)** | `AOSSIE-Org/Gitcord-GithubDiscordBot` (#461, #460, #456, #453), `RocketChat/Rocket.Chat`, `kubeflow/sdk`, `jenkinsci/jenkins`, `foss42/apidash`, `langgenius/dify`, `n8n-io/n8n`, `langfuse/langfuse`, `promptfoo/promptfoo`, `OpenHands/OpenHands`, `cline/cline` |
 
 **Follow-up Fix PRs:**
-- [`OWASP/DockSec#506`](https://github.com/OWASP/DockSec/pull/506) — VEX product identifier PURL encoding, omitting `library/` in `pkg:docker`, port-tag test & CHANGELOG (#501) — rebased onto `main` incl. `#589` (`12f6e96`)
+- [`OWASP/DockSec#506`](https://github.com/OWASP/DockSec/pull/506) — VEX product identifier PURL encoding, Docker Hub normalization, omitting `library/` in `pkg:docker`, port-tag test & CHANGELOG (#501) — **MERGED**, 11/11 CI green
 - [`OWASP/DockSec#507`](https://github.com/OWASP/DockSec/pull/507) — Multi-port & port-range `EXPOSE` scoring (`#505`) — **MERGED**, 11/11 CI green
 
 
@@ -190,7 +191,7 @@ Balanced across all GitHub axes: 2 new OWASP/DockSec PRs, 5 locally reproduced n
 | **Bug Reports (Issues)** | `AOSSIE-Org/PullRequestDashboard#87`, `52North/pygeoapi_k8s-manager#89` |
 
 **Follow-up Fix PRs:**
-- [`OWASP/DockSec#506`](https://github.com/OWASP/DockSec/pull/506) — Rebased onto `main` (`4e64273`, unblocked by merged `#589`) → **`MERGEABLE`** (`12f6e96`)
+- [`OWASP/DockSec#506`](https://github.com/OWASP/DockSec/pull/506) — Normalized Docker Hub registries & added `library/` prefix (`263b552`) → **`MERGED`**, 11/11 CI green
 
 
 ---
