@@ -257,7 +257,7 @@ Balanced across all GitHub axes: 2 new OWASP/DockSec PRs, 5 locally reproduced n
 | **Discussions Q&A (scikit-learn)** | `scikit-learn/scikit-learn` (#27298, #26578) |
 
 **Follow-up Fix PRs:**
-- [`OWASP/DockSec#689`](https://github.com/OWASP/DockSec/pull/689) — Expand compose defaults after YAML load to handle indicator characters & preserve `ruamel.yaml` `.lc` line numbers (`#685`) — DCO-signed, `py_compile` & 9/9 AST assertions passed; review follow-up `1163e94` pushed
+- [`OWASP/DockSec#689`](https://github.com/OWASP/DockSec/pull/689) — Expand compose defaults after YAML load to handle indicator characters & preserve `ruamel.yaml` `.lc` line numbers (`#685`) — DCO-signed, CI fix pushed in `0a41860`
 - [`aboutcode-org/univers#267`](https://github.com/aboutcode-org/univers/pull/267) — Fix `MavenVersionRange` and `NugetVersionRange` `from_native()` for bare versions and unbounded ranges (`#221`) — DCO-signed, `15/15` pytest passed
 
 
@@ -278,7 +278,7 @@ Posted 16 more source-verified zero-comment Q&A Discussion answers (41 total acr
 | **Top Reviewed & Merged Repos** | `tinyhumansai/openhuman` (7), `pydantic/pydantic-ai` (4), `BaaRai/ARTEX` (4), `NandhaKishorM/laya` (4), `OWASP/DockSec` (3), `openai/openai-agents-python` (3), `promptfoo/promptfoo` (2), `agno-agi/agno` (2), `langfuse/langfuse` (2), `bytedance/deer-flow` (2), `langflow-ai/langflow` (2), `Gathin23/cleanyourtv` (2) |
 
 **Follow-up Fix PRs:**
-- [`OWASP/DockSec#689`](https://github.com/OWASP/DockSec/pull/689) — Review fixes pushed in `1163e94` (preserve plain scalar types & expand dict keys in place); CI follow-up in progress
+- [`OWASP/DockSec#689`](https://github.com/OWASP/DockSec/pull/689) — Review fixes pushed (`1163e94`) + YAML 1.2 `"yes"` CI fix (`0a41860`, after 1,927/1,928 passed)
 
 
 ---
