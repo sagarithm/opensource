@@ -207,8 +207,26 @@
         { "name": "Discussions Q&A (scikit-learn)", "repos": "`scikit-learn/scikit-learn` (#27298, #26578)" }
       ],
       "follow_up_prs": [
-        { "repo": "OWASP/DockSec", "number": 689, "url": "https://github.com/OWASP/DockSec/pull/689", "note": "Expand compose defaults after YAML load to handle indicator characters & preserve `ruamel.yaml` `.lc` line numbers (`#685`) — DCO-signed, `py_compile` & 9/9 AST assertions passed" },
+        { "repo": "OWASP/DockSec", "number": 689, "url": "https://github.com/OWASP/DockSec/pull/689", "note": "Expand compose defaults after YAML load to handle indicator characters & preserve `ruamel.yaml` `.lc` line numbers (`#685`) — DCO-signed, `py_compile` & 9/9 AST assertions passed; review follow-up `1163e94` pushed" },
         { "repo": "aboutcode-org/univers", "number": 267, "url": "https://github.com/aboutcode-org/univers/pull/267", "note": "Fix `MavenVersionRange` and `NugetVersionRange` `from_native()` for bare versions and unbounded ranges (`#221`) — DCO-signed, `15/15` pytest passed" }
+      ]
+    },
+    {
+      "title": "6-Month Portfolio Audit & Galaxy Brain Sprint (Rounds 20–21, Dec 31)",
+      "summary": "Posted 16 more source-verified zero-comment Q&A Discussion answers (41 total across all rounds), audited all 23 open external PRs and authored/triaged issues, and tallied 17 merged external authored PRs and 49 merged reviewed external PRs across 24 unique repos (`>=2026-07-01`).",
+      "metrics": [
+        { "label": "Authored External Merged (6mo)", "value": "17" },
+        { "label": "Reviewed External Merged (6mo)", "value": "49 (24 repos)" },
+        { "label": "Q&A Discussions Answered (Total)", "value": "41 (+16)" },
+        { "label": "Open External PRs Audited", "value": "23 (0 conflicts)" }
+      ],
+      "categories": [
+        { "name": "Discussions Q&A (Round 20, 12)", "repos": "`vercel/next.js` (#80209, #80386, #80920, #79798, #80843), `langgenius/dify` (#30881), `BerriAI/litellm` (#8761, #8728, #8400), `scikit-learn/scikit-learn` (#25746, #25625), `apache/airflow` (#60198)" },
+        { "name": "Discussions Q&A (Round 21, 4)", "repos": "`BerriAI/litellm` (#9441, #8280, #8197, #8103)" },
+        { "name": "Top Reviewed & Merged Repos", "repos": "`tinyhumansai/openhuman` (7), `pydantic/pydantic-ai` (4), `BaaRai/ARTEX` (4), `NandhaKishorM/laya` (4), `OWASP/DockSec` (3), `openai/openai-agents-python` (3), `promptfoo/promptfoo` (2), `agno-agi/agno` (2), `langfuse/langfuse` (2), `bytedance/deer-flow` (2), `langflow-ai/langflow` (2), `Gathin23/cleanyourtv` (2)" }
+      ],
+      "follow_up_prs": [
+        { "repo": "OWASP/DockSec", "number": 689, "url": "https://github.com/OWASP/DockSec/pull/689", "note": "Review fixes pushed in `1163e94` (preserve plain scalar types & expand dict keys in place); CI follow-up in progress" }
       ]
     }
   ]

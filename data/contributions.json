@@ -1,6 +1,6 @@
 {
   "username": "sagarithm",
-  "updated_at": "2026-12-31 12:37 UTC",
+  "updated_at": "2026-12-31 12:44 UTC",
   "stats": {
     "total_external_prs": 71,
     "merged_prs": 17,
@@ -9,12 +9,8 @@
     "total_external_issues": 19,
     "unique_repos": 41,
     "merged_repos": 11,
-    "combined_repo_stars": 244121,
-    "languages": [
-      "Dart",
-      "Python",
-      "TypeScript"
-    ]
+    "combined_repo_stars": 0,
+    "languages": []
   },
   "repos": {
     "freeCodeCamp/freeCodeCamp": {
@@ -27,8 +23,8 @@
       "issues": 0
     },
     "OWASP/DockSec": {
-      "stars": 546,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "repo_url": "https://github.com/OWASP/DockSec",
       "merged": 3,
       "open": 1,
@@ -116,81 +112,9 @@
       "closed": 0,
       "issues": 0
     },
-    "OpenHands/OpenHands": {
-      "stars": 96758,
-      "language": "TypeScript",
-      "repo_url": "https://github.com/OpenHands/OpenHands",
-      "merged": 0,
-      "open": 1,
-      "closed": 0,
-      "issues": 0
-    },
-    "remotion-dev/remotion": {
-      "stars": 82700,
-      "language": "TypeScript",
-      "repo_url": "https://github.com/remotion-dev/remotion",
-      "merged": 0,
-      "open": 0,
-      "closed": 1,
-      "issues": 0
-    },
-    "topoteretes/cognee": {
-      "stars": 34345,
-      "language": "Python",
-      "repo_url": "https://github.com/topoteretes/cognee",
-      "merged": 0,
-      "open": 0,
-      "closed": 1,
-      "issues": 0
-    },
-    "confident-ai/deepeval": {
-      "stars": 20564,
-      "language": "Python",
-      "repo_url": "https://github.com/confident-ai/deepeval",
-      "merged": 0,
-      "open": 1,
-      "closed": 0,
-      "issues": 0
-    },
-    "foss42/apidash": {
-      "stars": 3064,
-      "language": "Dart",
-      "repo_url": "https://github.com/foss42/apidash",
-      "merged": 0,
-      "open": 0,
-      "closed": 1,
-      "issues": 0
-    },
-    "open-telemetry/opentelemetry-python": {
-      "stars": 2778,
-      "language": "Python",
-      "repo_url": "https://github.com/open-telemetry/opentelemetry-python",
-      "merged": 0,
-      "open": 0,
-      "closed": 1,
-      "issues": 1
-    },
-    "aboutcode-org/scancode-toolkit": {
-      "stars": 2717,
-      "language": "Python",
-      "repo_url": "https://github.com/aboutcode-org/scancode-toolkit",
-      "merged": 0,
-      "open": 1,
-      "closed": 0,
-      "issues": 1
-    },
-    "OWASP/Nest": {
-      "stars": 532,
-      "language": "Python",
-      "repo_url": "https://github.com/OWASP/Nest",
-      "merged": 0,
-      "open": 0,
-      "closed": 1,
-      "issues": 0
-    },
     "aboutcode-org/univers": {
-      "stars": 54,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "repo_url": "https://github.com/aboutcode-org/univers",
       "merged": 0,
       "open": 1,
@@ -198,8 +122,8 @@
       "issues": 0
     },
     "AOSSIE-Org/Gitcord-GithubDiscordBot": {
-      "stars": 48,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "repo_url": "https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot",
       "merged": 0,
       "open": 1,
@@ -207,8 +131,8 @@
       "issues": 1
     },
     "AOSSIE-Org/PullRequestDashboard": {
-      "stars": 10,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "repo_url": "https://github.com/AOSSIE-Org/PullRequestDashboard",
       "merged": 0,
       "open": 1,
@@ -216,13 +140,85 @@
       "issues": 1
     },
     "52North/pygeoapi_k8s-manager": {
-      "stars": 5,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "repo_url": "https://github.com/52North/pygeoapi_k8s-manager",
       "merged": 0,
       "open": 3,
       "closed": 0,
       "issues": 3
+    },
+    "open-telemetry/opentelemetry-python": {
+      "stars": 0,
+      "language": "Mixed",
+      "repo_url": "https://github.com/open-telemetry/opentelemetry-python",
+      "merged": 0,
+      "open": 0,
+      "closed": 1,
+      "issues": 1
+    },
+    "aboutcode-org/scancode-toolkit": {
+      "stars": 0,
+      "language": "Mixed",
+      "repo_url": "https://github.com/aboutcode-org/scancode-toolkit",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "issues": 1
+    },
+    "topoteretes/cognee": {
+      "stars": 0,
+      "language": "Mixed",
+      "repo_url": "https://github.com/topoteretes/cognee",
+      "merged": 0,
+      "open": 0,
+      "closed": 1,
+      "issues": 0
+    },
+    "confident-ai/deepeval": {
+      "stars": 0,
+      "language": "Mixed",
+      "repo_url": "https://github.com/confident-ai/deepeval",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "issues": 0
+    },
+    "foss42/apidash": {
+      "stars": 0,
+      "language": "Mixed",
+      "repo_url": "https://github.com/foss42/apidash",
+      "merged": 0,
+      "open": 0,
+      "closed": 1,
+      "issues": 0
+    },
+    "OpenHands/OpenHands": {
+      "stars": 0,
+      "language": "Mixed",
+      "repo_url": "https://github.com/OpenHands/OpenHands",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "issues": 0
+    },
+    "remotion-dev/remotion": {
+      "stars": 0,
+      "language": "Mixed",
+      "repo_url": "https://github.com/remotion-dev/remotion",
+      "merged": 0,
+      "open": 0,
+      "closed": 1,
+      "issues": 0
+    },
+    "OWASP/Nest": {
+      "stars": 0,
+      "language": "Mixed",
+      "repo_url": "https://github.com/OWASP/Nest",
+      "merged": 0,
+      "open": 0,
+      "closed": 1,
+      "issues": 0
     },
     "OWASP/Agent-Security-Regression-Harness": {
       "stars": 0,
@@ -391,8 +387,8 @@
     {
       "repo": "OWASP/DockSec",
       "repo_url": "https://github.com/OWASP/DockSec",
-      "stars": 546,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 689,
       "title": "fix(compose): expand variable defaults after YAML parsing",
       "url": "https://github.com/OWASP/DockSec/pull/689",
@@ -404,8 +400,8 @@
     {
       "repo": "aboutcode-org/univers",
       "repo_url": "https://github.com/aboutcode-org/univers",
-      "stars": 54,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 267,
       "title": "Fix Maven and NuGet VersionRange.from_native for bare versions and unbounded ranges",
       "url": "https://github.com/aboutcode-org/univers/pull/267",
@@ -417,8 +413,8 @@
     {
       "repo": "OWASP/DockSec",
       "repo_url": "https://github.com/OWASP/DockSec",
-      "stars": 546,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 506,
       "title": "fix(vex): emit spec-compliant OCI and Docker product purls",
       "url": "https://github.com/OWASP/DockSec/pull/506",
@@ -430,8 +426,8 @@
     {
       "repo": "AOSSIE-Org/Gitcord-GithubDiscordBot",
       "repo_url": "https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot",
-      "stars": 48,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 495,
       "title": "fix(audit-export): accept lowercase trailing 'z' in _parse_timestamp",
       "url": "https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/pull/495",
@@ -443,8 +439,8 @@
     {
       "repo": "AOSSIE-Org/PullRequestDashboard",
       "repo_url": "https://github.com/AOSSIE-Org/PullRequestDashboard",
-      "stars": 10,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 88,
       "title": "fix: enforce word boundaries and support full closing keywords in extract_linked_issue",
       "url": "https://github.com/AOSSIE-Org/PullRequestDashboard/pull/88",
@@ -456,8 +452,8 @@
     {
       "repo": "52North/pygeoapi_k8s-manager",
       "repo_url": "https://github.com/52North/pygeoapi_k8s-manager",
-      "stars": 5,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 94,
       "title": "fix(util): enforce minOccurs on multi-value input lists",
       "url": "https://github.com/52North/pygeoapi_k8s-manager/pull/94",
@@ -469,8 +465,8 @@
     {
       "repo": "52North/pygeoapi_k8s-manager",
       "repo_url": "https://github.com/52North/pygeoapi_k8s-manager",
-      "stars": 5,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 93,
       "title": "fix(util): use removeprefix in job_id_from_job_name",
       "url": "https://github.com/52North/pygeoapi_k8s-manager/pull/93",
@@ -482,8 +478,8 @@
     {
       "repo": "open-telemetry/opentelemetry-python",
       "repo_url": "https://github.com/open-telemetry/opentelemetry-python",
-      "stars": 2778,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 6201,
       "title": "fix(jaeger): validate flags field strictly as hex in _parse_trace_id_header",
       "url": "https://github.com/open-telemetry/opentelemetry-python/pull/6201",
@@ -495,8 +491,8 @@
     {
       "repo": "aboutcode-org/scancode-toolkit",
       "repo_url": "https://github.com/aboutcode-org/scancode-toolkit",
-      "stars": 2717,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 5752,
       "title": "Fix download_url handling of query, fragment, and trailing slash",
       "url": "https://github.com/aboutcode-org/scancode-toolkit/pull/5752",
@@ -508,8 +504,8 @@
     {
       "repo": "52North/pygeoapi_k8s-manager",
       "repo_url": "https://github.com/52North/pygeoapi_k8s-manager",
-      "stars": 5,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 90,
       "title": "fix(finalizer): handle missing pod status/start_time in get_job_name_from",
       "url": "https://github.com/52North/pygeoapi_k8s-manager/pull/90",
@@ -521,8 +517,8 @@
     {
       "repo": "OWASP/DockSec",
       "repo_url": "https://github.com/OWASP/DockSec",
-      "stars": 546,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 507,
       "title": "fix(score): inspect all ports on multi-port EXPOSE lines",
       "url": "https://github.com/OWASP/DockSec/pull/507",
@@ -534,8 +530,8 @@
     {
       "repo": "topoteretes/cognee",
       "repo_url": "https://github.com/topoteretes/cognee",
-      "stars": 34345,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 7460,
       "title": "fix(lessons): return empty distances when DocumentChunk_text collection is missing",
       "url": "https://github.com/topoteretes/cognee/pull/7460",
@@ -547,8 +543,8 @@
     {
       "repo": "OWASP/DockSec",
       "repo_url": "https://github.com/OWASP/DockSec",
-      "stars": 546,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 437,
       "title": "fix(score): check final stage USER and parsed external base images",
       "url": "https://github.com/OWASP/DockSec/pull/437",
@@ -560,8 +556,8 @@
     {
       "repo": "confident-ai/deepeval",
       "repo_url": "https://github.com/confident-ai/deepeval",
-      "stars": 20564,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 4414,
       "title": "fix(optimizer): compare prompt type to PromptType.LIST in COPRO async history proposal",
       "url": "https://github.com/confident-ai/deepeval/pull/4414",
@@ -573,8 +569,8 @@
     {
       "repo": "foss42/apidash",
       "repo_url": "https://github.com/foss42/apidash",
-      "stars": 3064,
-      "language": "Dart",
+      "stars": 0,
+      "language": "Mixed",
       "number": 2099,
       "title": "fix(codegen): default localhost and IPv4 URLs without scheme to http",
       "url": "https://github.com/foss42/apidash/pull/2099",
@@ -586,8 +582,8 @@
     {
       "repo": "OpenHands/OpenHands",
       "repo_url": "https://github.com/OpenHands/OpenHands",
-      "stars": 96758,
-      "language": "TypeScript",
+      "stars": 0,
+      "language": "Mixed",
       "number": 21136,
       "title": "fix(transcript-export): treat offset-free event timestamps as UTC",
       "url": "https://github.com/OpenHands/OpenHands/pull/21136",
@@ -599,8 +595,8 @@
     {
       "repo": "remotion-dev/remotion",
       "repo_url": "https://github.com/remotion-dev/remotion",
-      "stars": 82700,
-      "language": "TypeScript",
+      "stars": 0,
+      "language": "Mixed",
       "number": 14886,
       "title": "fix(renderer): recover ensureBrowser() queue after a rejected call",
       "url": "https://github.com/remotion-dev/remotion/pull/14886",
@@ -612,8 +608,8 @@
     {
       "repo": "OWASP/DockSec",
       "repo_url": "https://github.com/OWASP/DockSec",
-      "stars": 546,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 436,
       "title": "fix(compose): detect literal passwords in connection URLs",
       "url": "https://github.com/OWASP/DockSec/pull/436",
@@ -625,8 +621,8 @@
     {
       "repo": "OWASP/Nest",
       "repo_url": "https://github.com/OWASP/Nest",
-      "stars": 532,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 6445,
       "title": "fix(frontend): include limit and offset in useIssueMutations refetchQueries",
       "url": "https://github.com/OWASP/Nest/pull/6445",
@@ -1328,8 +1324,8 @@
     {
       "repo": "OWASP/DockSec",
       "repo_url": "https://github.com/OWASP/DockSec",
-      "stars": 546,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 590,
       "title": "[BUG] _split_security_opt misses whitespace around ':' or '=' (e.g. 'seccomp: unconfined')",
       "url": "https://github.com/OWASP/DockSec/issues/590",
@@ -1340,8 +1336,8 @@
     {
       "repo": "AOSSIE-Org/Gitcord-GithubDiscordBot",
       "repo_url": "https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot",
-      "stars": 48,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 494,
       "title": "[BUG]: audit_export._parse_timestamp drops valid RFC 3339 timestamps with lowercase 'z'",
       "url": "https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/issues/494",
@@ -1352,8 +1348,8 @@
     {
       "repo": "52North/pygeoapi_k8s-manager",
       "repo_url": "https://github.com/52North/pygeoapi_k8s-manager",
-      "stars": 5,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 92,
       "title": "validate_process_inputs() accepts empty list [] for required multi-value inputs (minOccurs >= 1)",
       "url": "https://github.com/52North/pygeoapi_k8s-manager/issues/92",
@@ -1364,8 +1360,8 @@
     {
       "repo": "52North/pygeoapi_k8s-manager",
       "repo_url": "https://github.com/52North/pygeoapi_k8s-manager",
-      "stars": 5,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 91,
       "title": "job_id_from_job_name() strips all occurrences of prefix instead of only the leading prefix",
       "url": "https://github.com/52North/pygeoapi_k8s-manager/issues/91",
@@ -1376,8 +1372,8 @@
     {
       "repo": "aboutcode-org/scancode-toolkit",
       "repo_url": "https://github.com/aboutcode-org/scancode-toolkit",
-      "stars": 2717,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 5751,
       "title": "commoncode.fetch.download_url fails on URLs with query strings, fragments, or trailing slashes",
       "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/5751",
@@ -1388,8 +1384,8 @@
     {
       "repo": "open-telemetry/opentelemetry-python",
       "repo_url": "https://github.com/open-telemetry/opentelemetry-python",
-      "stars": 2778,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 6200,
       "title": "bug(jaeger): _parse_trace_id_header accepts non-hex flags like '-1', '0x1', '1_0'",
       "url": "https://github.com/open-telemetry/opentelemetry-python/issues/6200",
@@ -1400,8 +1396,8 @@
     {
       "repo": "AOSSIE-Org/PullRequestDashboard",
       "repo_url": "https://github.com/AOSSIE-Org/PullRequestDashboard",
-      "stars": 10,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 87,
       "title": "bug: extract_linked_issue() matches substrings like 'prefixes #42' and misses 'fix #12' / 'Fixes: #15'",
       "url": "https://github.com/AOSSIE-Org/PullRequestDashboard/issues/87",
@@ -1412,8 +1408,8 @@
     {
       "repo": "52North/pygeoapi_k8s-manager",
       "repo_url": "https://github.com/52North/pygeoapi_k8s-manager",
-      "stars": 5,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 89,
       "title": "get_job_name_from() raises AttributeError when pod.status.start_time is None",
       "url": "https://github.com/52North/pygeoapi_k8s-manager/issues/89",
@@ -1436,8 +1432,8 @@
     {
       "repo": "OWASP/DockSec",
       "repo_url": "https://github.com/OWASP/DockSec",
-      "stars": 546,
-      "language": "Python",
+      "stars": 0,
+      "language": "Mixed",
       "number": 505,
       "title": "[BUG] Configuration score misses sensitive ports after the first port on multi-port EXPOSE lines",
       "url": "https://github.com/OWASP/DockSec/issues/505",
