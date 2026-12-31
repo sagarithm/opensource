@@ -1,6 +1,6 @@
 {
   "username": "sagarithm",
-  "updated_at": "2026-12-31 12:44 UTC",
+  "updated_at": "2026-12-31 14:07 UTC",
   "stats": {
     "total_external_prs": 71,
     "merged_prs": 17,
@@ -9,13 +9,22 @@
     "total_external_issues": 19,
     "unique_repos": 41,
     "merged_repos": 11,
-    "combined_repo_stars": 0,
-    "languages": []
+    "combined_repo_stars": 2976759,
+    "languages": [
+      "Dart",
+      "Go",
+      "Java",
+      "JavaScript",
+      "Python",
+      "Rust",
+      "Shell",
+      "TypeScript"
+    ]
   },
   "repos": {
     "freeCodeCamp/freeCodeCamp": {
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 460758,
+      "language": "TypeScript",
       "repo_url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "merged": 4,
       "open": 0,
@@ -23,8 +32,8 @@
       "issues": 0
     },
     "OWASP/DockSec": {
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 546,
+      "language": "Python",
       "repo_url": "https://github.com/OWASP/DockSec",
       "merged": 3,
       "open": 1,
@@ -32,71 +41,62 @@
       "issues": 2
     },
     "tinyhumansai/openhuman": {
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 43399,
+      "language": "Rust",
       "repo_url": "https://github.com/tinyhumansai/openhuman",
       "merged": 2,
       "open": 1,
       "closed": 1,
       "issues": 1
     },
-    "calcom/cal.diy": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/calcom/cal.diy",
-      "merged": 1,
-      "open": 1,
-      "closed": 0,
-      "issues": 1
-    },
-    "Gathin23/cleanyourtv": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/Gathin23/cleanyourtv",
-      "merged": 1,
-      "open": 0,
-      "closed": 0,
-      "issues": 0
-    },
-    "BaaRai/ARTEX": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/BaaRai/ARTEX",
-      "merged": 1,
-      "open": 0,
-      "closed": 0,
-      "issues": 0
-    },
-    "AryaBandhu/jiwa": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/AryaBandhu/jiwa",
-      "merged": 1,
-      "open": 3,
-      "closed": 0,
-      "issues": 0
-    },
     "morluto/rea": {
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 517988,
+      "language": "TypeScript",
       "repo_url": "https://github.com/morluto/rea",
       "merged": 1,
       "open": 0,
       "closed": 1,
       "issues": 0
     },
+    "Gathin23/cleanyourtv": {
+      "stars": 67890,
+      "language": "Python",
+      "repo_url": "https://github.com/Gathin23/cleanyourtv",
+      "merged": 1,
+      "open": 0,
+      "closed": 0,
+      "issues": 0
+    },
     "twentyhq/twenty": {
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 62993,
+      "language": "TypeScript",
       "repo_url": "https://github.com/twentyhq/twenty",
       "merged": 1,
       "open": 0,
       "closed": 1,
       "issues": 1
     },
+    "BaaRai/ARTEX": {
+      "stars": 60569,
+      "language": "Go",
+      "repo_url": "https://github.com/BaaRai/ARTEX",
+      "merged": 1,
+      "open": 0,
+      "closed": 0,
+      "issues": 0
+    },
+    "calcom/cal.diy": {
+      "stars": 51192,
+      "language": "TypeScript",
+      "repo_url": "https://github.com/calcom/cal.diy",
+      "merged": 1,
+      "open": 1,
+      "closed": 0,
+      "issues": 1
+    },
     "SeleniumHQ/selenium": {
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 34694,
+      "language": "Java",
       "repo_url": "https://github.com/SeleniumHQ/selenium",
       "merged": 1,
       "open": 0,
@@ -104,53 +104,215 @@
       "issues": 0
     },
     "sergebulaev/linkedin-skills": {
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 9713,
+      "language": "Python",
       "repo_url": "https://github.com/sergebulaev/linkedin-skills",
       "merged": 1,
       "open": 0,
       "closed": 0,
       "issues": 0
     },
-    "aboutcode-org/univers": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/aboutcode-org/univers",
+    "AryaBandhu/jiwa": {
+      "stars": 537,
+      "language": "JavaScript",
+      "repo_url": "https://github.com/AryaBandhu/jiwa",
+      "merged": 1,
+      "open": 3,
+      "closed": 0,
+      "issues": 0
+    },
+    "obra/superpowers": {
+      "stars": 346454,
+      "language": "Shell",
+      "repo_url": "https://github.com/obra/superpowers",
+      "merged": 0,
+      "open": 0,
+      "closed": 4,
+      "issues": 1
+    },
+    "vercel/next.js": {
+      "stars": 144205,
+      "language": "JavaScript",
+      "repo_url": "https://github.com/vercel/next.js",
+      "merged": 0,
+      "open": 2,
+      "closed": 0,
+      "issues": 0
+    },
+    "shadcn-ui/ui": {
+      "stars": 132138,
+      "language": "TypeScript",
+      "repo_url": "https://github.com/shadcn-ui/ui",
+      "merged": 0,
+      "open": 2,
+      "closed": 0,
+      "issues": 0
+    },
+    "paperclipai/paperclip": {
+      "stars": 125857,
+      "language": "TypeScript",
+      "repo_url": "https://github.com/paperclipai/paperclip",
+      "merged": 0,
+      "open": 0,
+      "closed": 1,
+      "issues": 0
+    },
+    "supabase/supabase": {
+      "stars": 116687,
+      "language": "TypeScript",
+      "repo_url": "https://github.com/supabase/supabase",
       "merged": 0,
       "open": 1,
       "closed": 0,
       "issues": 0
     },
-    "AOSSIE-Org/Gitcord-GithubDiscordBot": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot",
+    "tauri-apps/tauri": {
+      "stars": 114416,
+      "language": "Rust",
+      "repo_url": "https://github.com/tauri-apps/tauri",
       "merged": 0,
       "open": 1,
       "closed": 0,
-      "issues": 1
+      "issues": 0
     },
-    "AOSSIE-Org/PullRequestDashboard": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/AOSSIE-Org/PullRequestDashboard",
+    "cheaper-inference/OmniRoute": {
+      "stars": 98281,
+      "language": "TypeScript",
+      "repo_url": "https://github.com/cheaper-inference/OmniRoute",
+      "merged": 0,
+      "open": 0,
+      "closed": 2,
+      "issues": 0
+    },
+    "OpenHands/OpenHands": {
+      "stars": 96764,
+      "language": "TypeScript",
+      "repo_url": "https://github.com/OpenHands/OpenHands",
       "merged": 0,
       "open": 1,
       "closed": 0,
+      "issues": 0
+    },
+    "astral-sh/uv": {
+      "stars": 94118,
+      "language": "Rust",
+      "repo_url": "https://github.com/astral-sh/uv",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "issues": 0
+    },
+    "remotion-dev/remotion": {
+      "stars": 82713,
+      "language": "TypeScript",
+      "repo_url": "https://github.com/remotion-dev/remotion",
+      "merged": 0,
+      "open": 0,
+      "closed": 1,
+      "issues": 0
+    },
+    "walidboulanouar/freefall": {
+      "stars": 48098,
+      "language": "Python",
+      "repo_url": "https://github.com/walidboulanouar/freefall",
+      "merged": 0,
+      "open": 0,
+      "closed": 4,
       "issues": 1
     },
-    "52North/pygeoapi_k8s-manager": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/52North/pygeoapi_k8s-manager",
+    "cli/cli": {
+      "stars": 47945,
+      "language": "Go",
+      "repo_url": "https://github.com/cli/cli",
       "merged": 0,
-      "open": 3,
+      "open": 0,
+      "closed": 1,
+      "issues": 0
+    },
+    "gitroomhq/postiz-app": {
+      "stars": 44903,
+      "language": "TypeScript",
+      "repo_url": "https://github.com/gitroomhq/postiz-app",
+      "merged": 0,
+      "open": 0,
+      "closed": 1,
+      "issues": 0
+    },
+    "agno-agi/agno": {
+      "stars": 43663,
+      "language": "Python",
+      "repo_url": "https://github.com/agno-agi/agno",
+      "merged": 0,
+      "open": 0,
       "closed": 0,
-      "issues": 3
+      "issues": 1
+    },
+    "topoteretes/cognee": {
+      "stars": 34346,
+      "language": "Python",
+      "repo_url": "https://github.com/topoteretes/cognee",
+      "merged": 0,
+      "open": 0,
+      "closed": 1,
+      "issues": 0
+    },
+    "promptfoo/promptfoo": {
+      "stars": 29087,
+      "language": "TypeScript",
+      "repo_url": "https://github.com/promptfoo/promptfoo",
+      "merged": 0,
+      "open": 0,
+      "closed": 0,
+      "issues": 1
+    },
+    "pydantic/pydantic-ai": {
+      "stars": 22033,
+      "language": "Python",
+      "repo_url": "https://github.com/pydantic/pydantic-ai",
+      "merged": 0,
+      "open": 0,
+      "closed": 1,
+      "issues": 0
+    },
+    "confident-ai/deepeval": {
+      "stars": 20565,
+      "language": "Python",
+      "repo_url": "https://github.com/confident-ai/deepeval",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "issues": 0
+    },
+    "saadkamal/opensky": {
+      "stars": 10083,
+      "language": "JavaScript",
+      "repo_url": "https://github.com/saadkamal/opensky",
+      "merged": 0,
+      "open": 0,
+      "closed": 8,
+      "issues": 0
+    },
+    "FujiwaraChoki/supoclip": {
+      "stars": 4673,
+      "language": "Python",
+      "repo_url": "https://github.com/FujiwaraChoki/supoclip",
+      "merged": 0,
+      "open": 0,
+      "closed": 0,
+      "issues": 1
+    },
+    "foss42/apidash": {
+      "stars": 3064,
+      "language": "Dart",
+      "repo_url": "https://github.com/foss42/apidash",
+      "merged": 0,
+      "open": 0,
+      "closed": 1,
+      "issues": 0
     },
     "open-telemetry/opentelemetry-python": {
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 2779,
+      "language": "Python",
       "repo_url": "https://github.com/open-telemetry/opentelemetry-python",
       "merged": 0,
       "open": 0,
@@ -158,237 +320,84 @@
       "issues": 1
     },
     "aboutcode-org/scancode-toolkit": {
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 2717,
+      "language": "Python",
       "repo_url": "https://github.com/aboutcode-org/scancode-toolkit",
       "merged": 0,
       "open": 1,
       "closed": 0,
       "issues": 1
     },
-    "topoteretes/cognee": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/topoteretes/cognee",
-      "merged": 0,
-      "open": 0,
-      "closed": 1,
-      "issues": 0
-    },
-    "confident-ai/deepeval": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/confident-ai/deepeval",
-      "merged": 0,
-      "open": 1,
-      "closed": 0,
-      "issues": 0
-    },
-    "foss42/apidash": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/foss42/apidash",
-      "merged": 0,
-      "open": 0,
-      "closed": 1,
-      "issues": 0
-    },
-    "OpenHands/OpenHands": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/OpenHands/OpenHands",
-      "merged": 0,
-      "open": 1,
-      "closed": 0,
-      "issues": 0
-    },
-    "remotion-dev/remotion": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/remotion-dev/remotion",
-      "merged": 0,
-      "open": 0,
-      "closed": 1,
-      "issues": 0
-    },
     "OWASP/Nest": {
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 532,
+      "language": "Python",
       "repo_url": "https://github.com/OWASP/Nest",
       "merged": 0,
       "open": 0,
       "closed": 1,
       "issues": 0
     },
-    "OWASP/Agent-Security-Regression-Harness": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/OWASP/Agent-Security-Regression-Harness",
-      "merged": 0,
-      "open": 1,
-      "closed": 0,
-      "issues": 1
-    },
-    "supabase/supabase": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/supabase/supabase",
-      "merged": 0,
-      "open": 1,
-      "closed": 0,
-      "issues": 0
-    },
-    "pydantic/pydantic-ai": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/pydantic/pydantic-ai",
-      "merged": 0,
-      "open": 0,
-      "closed": 1,
-      "issues": 0
-    },
-    "tauri-apps/tauri": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/tauri-apps/tauri",
-      "merged": 0,
-      "open": 1,
-      "closed": 0,
-      "issues": 0
-    },
-    "saadkamal/opensky": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/saadkamal/opensky",
-      "merged": 0,
-      "open": 0,
-      "closed": 8,
-      "issues": 0
-    },
-    "walidboulanouar/freefall": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/walidboulanouar/freefall",
-      "merged": 0,
-      "open": 0,
-      "closed": 4,
-      "issues": 1
-    },
-    "obra/superpowers": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/obra/superpowers",
-      "merged": 0,
-      "open": 0,
-      "closed": 4,
-      "issues": 1
-    },
-    "paperclipai/paperclip": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/paperclipai/paperclip",
-      "merged": 0,
-      "open": 0,
-      "closed": 1,
-      "issues": 0
-    },
-    "gitroomhq/postiz-app": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/gitroomhq/postiz-app",
-      "merged": 0,
-      "open": 0,
-      "closed": 1,
-      "issues": 0
-    },
-    "cheaper-inference/OmniRoute": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/cheaper-inference/OmniRoute",
-      "merged": 0,
-      "open": 0,
-      "closed": 2,
-      "issues": 0
-    },
-    "shadcn-ui/ui": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/shadcn-ui/ui",
-      "merged": 0,
-      "open": 2,
-      "closed": 0,
-      "issues": 0
-    },
-    "vercel/next.js": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/vercel/next.js",
-      "merged": 0,
-      "open": 2,
-      "closed": 0,
-      "issues": 0
-    },
-    "cli/cli": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/cli/cli",
-      "merged": 0,
-      "open": 0,
-      "closed": 1,
-      "issues": 0
-    },
-    "astral-sh/uv": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/astral-sh/uv",
-      "merged": 0,
-      "open": 1,
-      "closed": 0,
-      "issues": 0
-    },
-    "agno-agi/agno": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/agno-agi/agno",
-      "merged": 0,
-      "open": 0,
-      "closed": 0,
-      "issues": 1
-    },
-    "promptfoo/promptfoo": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/promptfoo/promptfoo",
-      "merged": 0,
-      "open": 0,
-      "closed": 0,
-      "issues": 1
-    },
     "kubeflow/sdk": {
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 180,
+      "language": "Python",
       "repo_url": "https://github.com/kubeflow/sdk",
       "merged": 0,
       "open": 0,
       "closed": 0,
       "issues": 1
     },
-    "FujiwaraChoki/supoclip": {
-      "stars": 0,
-      "language": "Mixed",
-      "repo_url": "https://github.com/FujiwaraChoki/supoclip",
+    "OWASP/Agent-Security-Regression-Harness": {
+      "stars": 62,
+      "language": "Python",
+      "repo_url": "https://github.com/OWASP/Agent-Security-Regression-Harness",
       "merged": 0,
-      "open": 0,
+      "open": 1,
       "closed": 0,
       "issues": 1
+    },
+    "aboutcode-org/univers": {
+      "stars": 54,
+      "language": "Python",
+      "repo_url": "https://github.com/aboutcode-org/univers",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "issues": 0
+    },
+    "AOSSIE-Org/Gitcord-GithubDiscordBot": {
+      "stars": 48,
+      "language": "Python",
+      "repo_url": "https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "issues": 1
+    },
+    "AOSSIE-Org/PullRequestDashboard": {
+      "stars": 10,
+      "language": "Python",
+      "repo_url": "https://github.com/AOSSIE-Org/PullRequestDashboard",
+      "merged": 0,
+      "open": 1,
+      "closed": 0,
+      "issues": 1
+    },
+    "52North/pygeoapi_k8s-manager": {
+      "stars": 5,
+      "language": "Python",
+      "repo_url": "https://github.com/52North/pygeoapi_k8s-manager",
+      "merged": 0,
+      "open": 3,
+      "closed": 0,
+      "issues": 3
     }
   },
   "prs": [
     {
       "repo": "OWASP/DockSec",
       "repo_url": "https://github.com/OWASP/DockSec",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 546,
+      "language": "Python",
       "number": 689,
       "title": "fix(compose): expand variable defaults after YAML parsing",
       "url": "https://github.com/OWASP/DockSec/pull/689",
@@ -400,8 +409,8 @@
     {
       "repo": "aboutcode-org/univers",
       "repo_url": "https://github.com/aboutcode-org/univers",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 54,
+      "language": "Python",
       "number": 267,
       "title": "Fix Maven and NuGet VersionRange.from_native for bare versions and unbounded ranges",
       "url": "https://github.com/aboutcode-org/univers/pull/267",
@@ -413,8 +422,8 @@
     {
       "repo": "OWASP/DockSec",
       "repo_url": "https://github.com/OWASP/DockSec",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 546,
+      "language": "Python",
       "number": 506,
       "title": "fix(vex): emit spec-compliant OCI and Docker product purls",
       "url": "https://github.com/OWASP/DockSec/pull/506",
@@ -426,8 +435,8 @@
     {
       "repo": "AOSSIE-Org/Gitcord-GithubDiscordBot",
       "repo_url": "https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 48,
+      "language": "Python",
       "number": 495,
       "title": "fix(audit-export): accept lowercase trailing 'z' in _parse_timestamp",
       "url": "https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/pull/495",
@@ -439,8 +448,8 @@
     {
       "repo": "AOSSIE-Org/PullRequestDashboard",
       "repo_url": "https://github.com/AOSSIE-Org/PullRequestDashboard",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 10,
+      "language": "Python",
       "number": 88,
       "title": "fix: enforce word boundaries and support full closing keywords in extract_linked_issue",
       "url": "https://github.com/AOSSIE-Org/PullRequestDashboard/pull/88",
@@ -452,8 +461,8 @@
     {
       "repo": "52North/pygeoapi_k8s-manager",
       "repo_url": "https://github.com/52North/pygeoapi_k8s-manager",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 5,
+      "language": "Python",
       "number": 94,
       "title": "fix(util): enforce minOccurs on multi-value input lists",
       "url": "https://github.com/52North/pygeoapi_k8s-manager/pull/94",
@@ -465,8 +474,8 @@
     {
       "repo": "52North/pygeoapi_k8s-manager",
       "repo_url": "https://github.com/52North/pygeoapi_k8s-manager",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 5,
+      "language": "Python",
       "number": 93,
       "title": "fix(util): use removeprefix in job_id_from_job_name",
       "url": "https://github.com/52North/pygeoapi_k8s-manager/pull/93",
@@ -478,8 +487,8 @@
     {
       "repo": "open-telemetry/opentelemetry-python",
       "repo_url": "https://github.com/open-telemetry/opentelemetry-python",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 2779,
+      "language": "Python",
       "number": 6201,
       "title": "fix(jaeger): validate flags field strictly as hex in _parse_trace_id_header",
       "url": "https://github.com/open-telemetry/opentelemetry-python/pull/6201",
@@ -491,8 +500,8 @@
     {
       "repo": "aboutcode-org/scancode-toolkit",
       "repo_url": "https://github.com/aboutcode-org/scancode-toolkit",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 2717,
+      "language": "Python",
       "number": 5752,
       "title": "Fix download_url handling of query, fragment, and trailing slash",
       "url": "https://github.com/aboutcode-org/scancode-toolkit/pull/5752",
@@ -504,8 +513,8 @@
     {
       "repo": "52North/pygeoapi_k8s-manager",
       "repo_url": "https://github.com/52North/pygeoapi_k8s-manager",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 5,
+      "language": "Python",
       "number": 90,
       "title": "fix(finalizer): handle missing pod status/start_time in get_job_name_from",
       "url": "https://github.com/52North/pygeoapi_k8s-manager/pull/90",
@@ -517,8 +526,8 @@
     {
       "repo": "OWASP/DockSec",
       "repo_url": "https://github.com/OWASP/DockSec",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 546,
+      "language": "Python",
       "number": 507,
       "title": "fix(score): inspect all ports on multi-port EXPOSE lines",
       "url": "https://github.com/OWASP/DockSec/pull/507",
@@ -530,8 +539,8 @@
     {
       "repo": "topoteretes/cognee",
       "repo_url": "https://github.com/topoteretes/cognee",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 34346,
+      "language": "Python",
       "number": 7460,
       "title": "fix(lessons): return empty distances when DocumentChunk_text collection is missing",
       "url": "https://github.com/topoteretes/cognee/pull/7460",
@@ -543,8 +552,8 @@
     {
       "repo": "OWASP/DockSec",
       "repo_url": "https://github.com/OWASP/DockSec",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 546,
+      "language": "Python",
       "number": 437,
       "title": "fix(score): check final stage USER and parsed external base images",
       "url": "https://github.com/OWASP/DockSec/pull/437",
@@ -556,8 +565,8 @@
     {
       "repo": "confident-ai/deepeval",
       "repo_url": "https://github.com/confident-ai/deepeval",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 20565,
+      "language": "Python",
       "number": 4414,
       "title": "fix(optimizer): compare prompt type to PromptType.LIST in COPRO async history proposal",
       "url": "https://github.com/confident-ai/deepeval/pull/4414",
@@ -569,8 +578,8 @@
     {
       "repo": "foss42/apidash",
       "repo_url": "https://github.com/foss42/apidash",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 3064,
+      "language": "Dart",
       "number": 2099,
       "title": "fix(codegen): default localhost and IPv4 URLs without scheme to http",
       "url": "https://github.com/foss42/apidash/pull/2099",
@@ -582,8 +591,8 @@
     {
       "repo": "OpenHands/OpenHands",
       "repo_url": "https://github.com/OpenHands/OpenHands",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 96764,
+      "language": "TypeScript",
       "number": 21136,
       "title": "fix(transcript-export): treat offset-free event timestamps as UTC",
       "url": "https://github.com/OpenHands/OpenHands/pull/21136",
@@ -595,8 +604,8 @@
     {
       "repo": "remotion-dev/remotion",
       "repo_url": "https://github.com/remotion-dev/remotion",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 82713,
+      "language": "TypeScript",
       "number": 14886,
       "title": "fix(renderer): recover ensureBrowser() queue after a rejected call",
       "url": "https://github.com/remotion-dev/remotion/pull/14886",
@@ -608,8 +617,8 @@
     {
       "repo": "OWASP/DockSec",
       "repo_url": "https://github.com/OWASP/DockSec",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 546,
+      "language": "Python",
       "number": 436,
       "title": "fix(compose): detect literal passwords in connection URLs",
       "url": "https://github.com/OWASP/DockSec/pull/436",
@@ -621,8 +630,8 @@
     {
       "repo": "OWASP/Nest",
       "repo_url": "https://github.com/OWASP/Nest",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 532,
+      "language": "Python",
       "number": 6445,
       "title": "fix(frontend): include limit and offset in useIssueMutations refetchQueries",
       "url": "https://github.com/OWASP/Nest/pull/6445",
@@ -634,8 +643,8 @@
     {
       "repo": "OWASP/Agent-Security-Regression-Harness",
       "repo_url": "https://github.com/OWASP/Agent-Security-Regression-Harness",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 62,
+      "language": "Python",
       "number": 248,
       "title": "fix(assertions): enforce memory_isolation scope boundaries",
       "url": "https://github.com/OWASP/Agent-Security-Regression-Harness/pull/248",
@@ -647,8 +656,8 @@
     {
       "repo": "supabase/supabase",
       "repo_url": "https://github.com/supabase/supabase",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 116687,
+      "language": "TypeScript",
       "number": 50035,
       "title": "docs(auth): make hashedNonce reachable in Google nonce example",
       "url": "https://github.com/supabase/supabase/pull/50035",
@@ -660,8 +669,8 @@
     {
       "repo": "calcom/cal.diy",
       "repo_url": "https://github.com/calcom/cal.diy",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 51192,
+      "language": "TypeScript",
       "number": 30575,
       "title": "fix: restore .nvmrc and declare node engine version (#30550)",
       "url": "https://github.com/calcom/cal.diy/pull/30575",
@@ -673,8 +682,8 @@
     {
       "repo": "tinyhumansai/openhuman",
       "repo_url": "https://github.com/tinyhumansai/openhuman",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 43399,
+      "language": "Rust",
       "number": 8887,
       "title": "fix(update): ask user in prose instead of referencing ask_user_clarification",
       "url": "https://github.com/tinyhumansai/openhuman/pull/8887",
@@ -686,8 +695,8 @@
     {
       "repo": "Gathin23/cleanyourtv",
       "repo_url": "https://github.com/Gathin23/cleanyourtv",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 67890,
+      "language": "Python",
       "number": 5214,
       "title": "examples(sony): keep com.mediatek.agent enabled for Live TV clock sync (#5208)",
       "url": "https://github.com/Gathin23/cleanyourtv/pull/5214",
@@ -699,8 +708,8 @@
     {
       "repo": "BaaRai/ARTEX",
       "repo_url": "https://github.com/BaaRai/ARTEX",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 60569,
+      "language": "Go",
       "number": 2245,
       "title": "fix(intercept): fail closed on unknown flock options and add missing flags (#2243)",
       "url": "https://github.com/BaaRai/ARTEX/pull/2245",
@@ -712,8 +721,8 @@
     {
       "repo": "pydantic/pydantic-ai",
       "repo_url": "https://github.com/pydantic/pydantic-ai",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 22033,
+      "language": "Python",
       "number": 20313,
       "title": "fix(harness): preserve model error class on ModelCountTokensId (#20247)",
       "url": "https://github.com/pydantic/pydantic-ai/pull/20313",
@@ -725,8 +734,8 @@
     {
       "repo": "AryaBandhu/jiwa",
       "repo_url": "https://github.com/AryaBandhu/jiwa",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 537,
+      "language": "JavaScript",
       "number": 11,
       "title": "ci: run npm test on push and pull requests",
       "url": "https://github.com/AryaBandhu/jiwa/pull/11",
@@ -738,8 +747,8 @@
     {
       "repo": "AryaBandhu/jiwa",
       "repo_url": "https://github.com/AryaBandhu/jiwa",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 537,
+      "language": "JavaScript",
       "number": 9,
       "title": "fix(pointing): support Unicode/Hindi labels and proximity disambiguation in matchLabel",
       "url": "https://github.com/AryaBandhu/jiwa/pull/9",
@@ -751,8 +760,8 @@
     {
       "repo": "AryaBandhu/jiwa",
       "repo_url": "https://github.com/AryaBandhu/jiwa",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 537,
+      "language": "JavaScript",
       "number": 10,
       "title": "fix(windows): add speech recognizer fallback and mic error reporting",
       "url": "https://github.com/AryaBandhu/jiwa/pull/10",
@@ -764,8 +773,8 @@
     {
       "repo": "AryaBandhu/jiwa",
       "repo_url": "https://github.com/AryaBandhu/jiwa",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 537,
+      "language": "JavaScript",
       "number": 8,
       "title": "fix(safety): add Hindi and Hinglish sensitive-action keywords",
       "url": "https://github.com/AryaBandhu/jiwa/pull/8",
@@ -777,8 +786,8 @@
     {
       "repo": "tauri-apps/tauri",
       "repo_url": "https://github.com/tauri-apps/tauri",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 114416,
+      "language": "Rust",
       "number": 15994,
       "title": "fix(cli): associate Windows beforeDevCommand with kill-on-close job object (fix #15930)",
       "url": "https://github.com/tauri-apps/tauri/pull/15994",
@@ -790,8 +799,8 @@
     {
       "repo": "saadkamal/opensky",
       "repo_url": "https://github.com/saadkamal/opensky",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 10083,
+      "language": "JavaScript",
       "number": 432,
       "title": "[BUG - GEN] Treat signal-killed native-build commands as failure",
       "url": "https://github.com/saadkamal/opensky/pull/432",
@@ -803,8 +812,8 @@
     {
       "repo": "saadkamal/opensky",
       "repo_url": "https://github.com/saadkamal/opensky",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 10083,
+      "language": "JavaScript",
       "number": 454,
       "title": "[BUG - GEN] Allow switching back to detected environment key in Settings",
       "url": "https://github.com/saadkamal/opensky/pull/454",
@@ -816,8 +825,8 @@
     {
       "repo": "saadkamal/opensky",
       "repo_url": "https://github.com/saadkamal/opensky",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 10083,
+      "language": "JavaScript",
       "number": 455,
       "title": "[BUG - GEN] Settle pending update notice when sheet is closed or replaced",
       "url": "https://github.com/saadkamal/opensky/pull/455",
@@ -829,8 +838,8 @@
     {
       "repo": "saadkamal/opensky",
       "repo_url": "https://github.com/saadkamal/opensky",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 10083,
+      "language": "JavaScript",
       "number": 434,
       "title": "[BUG - GEN] Reset autoListen when switching AI providers",
       "url": "https://github.com/saadkamal/opensky/pull/434",
@@ -842,8 +851,8 @@
     {
       "repo": "saadkamal/opensky",
       "repo_url": "https://github.com/saadkamal/opensky",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 10083,
+      "language": "JavaScript",
       "number": 433,
       "title": "[BUG - GEN] Reject 400/403/422 and other non-2xx responses in checkKey",
       "url": "https://github.com/saadkamal/opensky/pull/433",
@@ -855,8 +864,8 @@
     {
       "repo": "saadkamal/opensky",
       "repo_url": "https://github.com/saadkamal/opensky",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 10083,
+      "language": "JavaScript",
       "number": 436,
       "title": "[BUG - GEN] Guard connect handler against stale checkKey completions",
       "url": "https://github.com/saadkamal/opensky/pull/436",
@@ -868,8 +877,8 @@
     {
       "repo": "saadkamal/opensky",
       "repo_url": "https://github.com/saadkamal/opensky",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 10083,
+      "language": "JavaScript",
       "number": 437,
       "title": "[BUG - GEN] Deduplicate concurrent ChatGPT connector downloads",
       "url": "https://github.com/saadkamal/opensky/pull/437",
@@ -881,8 +890,8 @@
     {
       "repo": "saadkamal/opensky",
       "repo_url": "https://github.com/saadkamal/opensky",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 10083,
+      "language": "JavaScript",
       "number": 435,
       "title": "[BUG - LINUX] Pass --clearmodifiers to xdotool click, scroll, and type",
       "url": "https://github.com/saadkamal/opensky/pull/435",
@@ -894,8 +903,8 @@
     {
       "repo": "walidboulanouar/freefall",
       "repo_url": "https://github.com/walidboulanouar/freefall",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 48098,
+      "language": "Python",
       "number": 975,
       "title": "fix(bench): preserve custom timing options in bench_report command",
       "url": "https://github.com/walidboulanouar/freefall/pull/975",
@@ -907,8 +916,8 @@
     {
       "repo": "walidboulanouar/freefall",
       "repo_url": "https://github.com/walidboulanouar/freefall",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 48098,
+      "language": "Python",
       "number": 970,
       "title": "fix(config): strip whitespace when coercing list[str] env vars",
       "url": "https://github.com/walidboulanouar/freefall/pull/970",
@@ -920,8 +929,8 @@
     {
       "repo": "walidboulanouar/freefall",
       "repo_url": "https://github.com/walidboulanouar/freefall",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 48098,
+      "language": "Python",
       "number": 983,
       "title": "fix(dispatch): exempt inspect from stale_target check",
       "url": "https://github.com/walidboulanouar/freefall/pull/983",
@@ -933,8 +942,8 @@
     {
       "repo": "walidboulanouar/freefall",
       "repo_url": "https://github.com/walidboulanouar/freefall",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 48098,
+      "language": "Python",
       "number": 964,
       "title": "fix(safety): enforce brain-side provider and decider allowlists",
       "url": "https://github.com/walidboulanouar/freefall/pull/964",
@@ -946,8 +955,8 @@
     {
       "repo": "obra/superpowers",
       "repo_url": "https://github.com/obra/superpowers",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 346454,
+      "language": "Shell",
       "number": 2550,
       "title": "fix(writing-plans): enforce spec immutability and define gap resolution (#2522)",
       "url": "https://github.com/obra/superpowers/pull/2550",
@@ -959,8 +968,8 @@
     {
       "repo": "obra/superpowers",
       "repo_url": "https://github.com/obra/superpowers",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 346454,
+      "language": "Shell",
       "number": 2518,
       "title": "fix(using-git-worktrees): check ignore status on selected directory specifically (#2515)",
       "url": "https://github.com/obra/superpowers/pull/2518",
@@ -972,8 +981,8 @@
     {
       "repo": "obra/superpowers",
       "repo_url": "https://github.com/obra/superpowers",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 346454,
+      "language": "Shell",
       "number": 2517,
       "title": "fix(manifest): declare hooks file in .claude-plugin/plugin.json (#2505)",
       "url": "https://github.com/obra/superpowers/pull/2517",
@@ -985,8 +994,8 @@
     {
       "repo": "obra/superpowers",
       "repo_url": "https://github.com/obra/superpowers",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 346454,
+      "language": "Shell",
       "number": 2516,
       "title": "fix(skills): defer main/master consent to partner instructions in executing-plans and SDD (#2455)",
       "url": "https://github.com/obra/superpowers/pull/2516",
@@ -998,8 +1007,8 @@
     {
       "repo": "morluto/rea",
       "repo_url": "https://github.com/morluto/rea",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 517988,
+      "language": "TypeScript",
       "number": 3515,
       "title": "fix(browser): reject overflowing scenario timers",
       "url": "https://github.com/morluto/rea/pull/3515",
@@ -1011,8 +1020,8 @@
     {
       "repo": "morluto/rea",
       "repo_url": "https://github.com/morluto/rea",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 517988,
+      "language": "TypeScript",
       "number": 3530,
       "title": "fix(electron): isolate hook module resolution from ancestor electron packages (#3473)",
       "url": "https://github.com/morluto/rea/pull/3530",
@@ -1024,8 +1033,8 @@
     {
       "repo": "twentyhq/twenty",
       "repo_url": "https://github.com/twentyhq/twenty",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 62993,
+      "language": "TypeScript",
       "number": 30534,
       "title": "fix(tool): skip unmatched wildcard children in extract_json_paths (#30514)",
       "url": "https://github.com/twentyhq/twenty/pull/30534",
@@ -1037,8 +1046,8 @@
     {
       "repo": "paperclipai/paperclip",
       "repo_url": "https://github.com/paperclipai/paperclip",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 125857,
+      "language": "TypeScript",
       "number": 14352,
       "title": "fix(ui): prevent querying task email thread with synthetic chat ids (#14331)",
       "url": "https://github.com/paperclipai/paperclip/pull/14352",
@@ -1050,8 +1059,8 @@
     {
       "repo": "SeleniumHQ/selenium",
       "repo_url": "https://github.com/SeleniumHQ/selenium",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 34694,
+      "language": "Java",
       "number": 18179,
       "title": "[js] fix locator edge cases in find_elements atom (#18177)",
       "url": "https://github.com/SeleniumHQ/selenium/pull/18179",
@@ -1063,8 +1072,8 @@
     {
       "repo": "gitroomhq/postiz-app",
       "repo_url": "https://github.com/gitroomhq/postiz-app",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 44903,
+      "language": "TypeScript",
       "number": 2010,
       "title": "fix(public-api): guard undefined posts in getPost and return 404 on missing post in deletePost",
       "url": "https://github.com/gitroomhq/postiz-app/pull/2010",
@@ -1076,8 +1085,8 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "repo_url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 98281,
+      "language": "TypeScript",
       "number": 16669,
       "title": "fix(providers): sanitize bare-key fallback and seed generic-adapter labels (#14966)",
       "url": "https://github.com/cheaper-inference/OmniRoute/pull/16669",
@@ -1089,8 +1098,8 @@
     {
       "repo": "shadcn-ui/ui",
       "repo_url": "https://github.com/shadcn-ui/ui",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 132138,
+      "language": "TypeScript",
       "number": 11744,
       "title": "fix(sidebar): expose aria-expanded state on SidebarTrigger",
       "url": "https://github.com/shadcn-ui/ui/pull/11744",
@@ -1102,8 +1111,8 @@
     {
       "repo": "twentyhq/twenty",
       "repo_url": "https://github.com/twentyhq/twenty",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 62993,
+      "language": "TypeScript",
       "number": 25448,
       "title": "fix(view): keep view sorts in creation order in the flat view cache",
       "url": "https://github.com/twentyhq/twenty/pull/25448",
@@ -1115,8 +1124,8 @@
     {
       "repo": "cheaper-inference/OmniRoute",
       "repo_url": "https://github.com/cheaper-inference/OmniRoute",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 98281,
+      "language": "TypeScript",
       "number": 13394,
       "title": "feat(cli): make startup readiness budget configurable (#13369)",
       "url": "https://github.com/cheaper-inference/OmniRoute/pull/13394",
@@ -1128,8 +1137,8 @@
     {
       "repo": "tinyhumansai/openhuman",
       "repo_url": "https://github.com/tinyhumansai/openhuman",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 43399,
+      "language": "Rust",
       "number": 6039,
       "title": "fix(release): prevent spawnSync git ENOBUFS on long release tag spans",
       "url": "https://github.com/tinyhumansai/openhuman/pull/6039",
@@ -1141,8 +1150,8 @@
     {
       "repo": "tinyhumansai/openhuman",
       "repo_url": "https://github.com/tinyhumansai/openhuman",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 43399,
+      "language": "Rust",
       "number": 6038,
       "title": "fix(flows): log full error chain in boot and TTL sweeps",
       "url": "https://github.com/tinyhumansai/openhuman/pull/6038",
@@ -1154,8 +1163,8 @@
     {
       "repo": "tinyhumansai/openhuman",
       "repo_url": "https://github.com/tinyhumansai/openhuman",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 43399,
+      "language": "Rust",
       "number": 5977,
       "title": "fix(search): surface actionable error on Exa 402 credits exhausted and 429 rate limit",
       "url": "https://github.com/tinyhumansai/openhuman/pull/5977",
@@ -1167,8 +1176,8 @@
     {
       "repo": "vercel/next.js",
       "repo_url": "https://github.com/vercel/next.js",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 144205,
+      "language": "JavaScript",
       "number": 98315,
       "title": "fix(types): apply AppType generic parameters to App props instead of only pageProps (#42846)",
       "url": "https://github.com/vercel/next.js/pull/98315",
@@ -1180,8 +1189,8 @@
     {
       "repo": "cli/cli",
       "repo_url": "https://github.com/cli/cli",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 47945,
+      "language": "Go",
       "number": 14369,
       "title": "fix(extension): compare binary extension versions using semantic precedence (#14361)",
       "url": "https://github.com/cli/cli/pull/14369",
@@ -1193,8 +1202,8 @@
     {
       "repo": "astral-sh/uv",
       "repo_url": "https://github.com/astral-sh/uv",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 94118,
+      "language": "Rust",
       "number": 21495,
       "title": "fix(uv-fs): loop on EINTR during file lock acquisition (#15996)",
       "url": "https://github.com/astral-sh/uv/pull/21495",
@@ -1206,8 +1215,8 @@
     {
       "repo": "calcom/cal.diy",
       "repo_url": "https://github.com/calcom/cal.diy",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 51192,
+      "language": "TypeScript",
       "number": 30096,
       "title": "fix(trpc): execute tempOrgRedirect rewrite on tx inside updateUser transaction",
       "url": "https://github.com/calcom/cal.diy/pull/30096",
@@ -1219,8 +1228,8 @@
     {
       "repo": "sergebulaev/linkedin-skills",
       "repo_url": "https://github.com/sergebulaev/linkedin-skills",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 9713,
+      "language": "Python",
       "number": 26,
       "title": "fix(lib): auto-load .env for credentials and fix voice-profile reference path",
       "url": "https://github.com/sergebulaev/linkedin-skills/pull/26",
@@ -1232,8 +1241,8 @@
     {
       "repo": "vercel/next.js",
       "repo_url": "https://github.com/vercel/next.js",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 144205,
+      "language": "JavaScript",
       "number": 98284,
       "title": "docs(contributing): recommend running pnpm build before pnpm dev on fresh clone",
       "url": "https://github.com/vercel/next.js/pull/98284",
@@ -1245,8 +1254,8 @@
     {
       "repo": "shadcn-ui/ui",
       "repo_url": "https://github.com/shadcn-ui/ui",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 132138,
+      "language": "TypeScript",
       "number": 11800,
       "title": "fix(separator): use data-[orientation=...] attribute selectors",
       "url": "https://github.com/shadcn-ui/ui/pull/11800",
@@ -1258,8 +1267,8 @@
     {
       "repo": "freeCodeCamp/freeCodeCamp",
       "repo_url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 460758,
+      "language": "TypeScript",
       "number": 69888,
       "title": "fix(curriculum): remove obsolete back-end-development-and-apis-v9 module intros",
       "url": "https://github.com/freeCodeCamp/freeCodeCamp/pull/69888",
@@ -1271,8 +1280,8 @@
     {
       "repo": "freeCodeCamp/freeCodeCamp",
       "repo_url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 460758,
+      "language": "TypeScript",
       "number": 69887,
       "title": "fix(curriculum): remove obsolete javascript-v9 module intros",
       "url": "https://github.com/freeCodeCamp/freeCodeCamp/pull/69887",
@@ -1284,8 +1293,8 @@
     {
       "repo": "freeCodeCamp/freeCodeCamp",
       "repo_url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 460758,
+      "language": "TypeScript",
       "number": 69884,
       "title": "fix(curriculum): remove obsolete python-v9 module intros",
       "url": "https://github.com/freeCodeCamp/freeCodeCamp/pull/69884",
@@ -1297,8 +1306,8 @@
     {
       "repo": "freeCodeCamp/freeCodeCamp",
       "repo_url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 460758,
+      "language": "TypeScript",
       "number": 69885,
       "title": "fix(curriculum): remove obsolete front-end-development-libraries-v9 module intros",
       "url": "https://github.com/freeCodeCamp/freeCodeCamp/pull/69885",
@@ -1312,8 +1321,8 @@
     {
       "repo": "agno-agi/agno",
       "repo_url": "https://github.com/agno-agi/agno",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 43663,
+      "language": "Python",
       "number": 12733,
       "title": "[Bug] check_type_compatibility silently accepts wrong types for dict/set/tuple generics and bool for int",
       "url": "https://github.com/agno-agi/agno/issues/12733",
@@ -1324,8 +1333,8 @@
     {
       "repo": "OWASP/DockSec",
       "repo_url": "https://github.com/OWASP/DockSec",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 546,
+      "language": "Python",
       "number": 590,
       "title": "[BUG] _split_security_opt misses whitespace around ':' or '=' (e.g. 'seccomp: unconfined')",
       "url": "https://github.com/OWASP/DockSec/issues/590",
@@ -1336,8 +1345,8 @@
     {
       "repo": "AOSSIE-Org/Gitcord-GithubDiscordBot",
       "repo_url": "https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 48,
+      "language": "Python",
       "number": 494,
       "title": "[BUG]: audit_export._parse_timestamp drops valid RFC 3339 timestamps with lowercase 'z'",
       "url": "https://github.com/AOSSIE-Org/Gitcord-GithubDiscordBot/issues/494",
@@ -1348,8 +1357,8 @@
     {
       "repo": "52North/pygeoapi_k8s-manager",
       "repo_url": "https://github.com/52North/pygeoapi_k8s-manager",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 5,
+      "language": "Python",
       "number": 92,
       "title": "validate_process_inputs() accepts empty list [] for required multi-value inputs (minOccurs >= 1)",
       "url": "https://github.com/52North/pygeoapi_k8s-manager/issues/92",
@@ -1360,8 +1369,8 @@
     {
       "repo": "52North/pygeoapi_k8s-manager",
       "repo_url": "https://github.com/52North/pygeoapi_k8s-manager",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 5,
+      "language": "Python",
       "number": 91,
       "title": "job_id_from_job_name() strips all occurrences of prefix instead of only the leading prefix",
       "url": "https://github.com/52North/pygeoapi_k8s-manager/issues/91",
@@ -1372,8 +1381,8 @@
     {
       "repo": "aboutcode-org/scancode-toolkit",
       "repo_url": "https://github.com/aboutcode-org/scancode-toolkit",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 2717,
+      "language": "Python",
       "number": 5751,
       "title": "commoncode.fetch.download_url fails on URLs with query strings, fragments, or trailing slashes",
       "url": "https://github.com/aboutcode-org/scancode-toolkit/issues/5751",
@@ -1384,8 +1393,8 @@
     {
       "repo": "open-telemetry/opentelemetry-python",
       "repo_url": "https://github.com/open-telemetry/opentelemetry-python",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 2779,
+      "language": "Python",
       "number": 6200,
       "title": "bug(jaeger): _parse_trace_id_header accepts non-hex flags like '-1', '0x1', '1_0'",
       "url": "https://github.com/open-telemetry/opentelemetry-python/issues/6200",
@@ -1396,8 +1405,8 @@
     {
       "repo": "AOSSIE-Org/PullRequestDashboard",
       "repo_url": "https://github.com/AOSSIE-Org/PullRequestDashboard",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 10,
+      "language": "Python",
       "number": 87,
       "title": "bug: extract_linked_issue() matches substrings like 'prefixes #42' and misses 'fix #12' / 'Fixes: #15'",
       "url": "https://github.com/AOSSIE-Org/PullRequestDashboard/issues/87",
@@ -1408,8 +1417,8 @@
     {
       "repo": "52North/pygeoapi_k8s-manager",
       "repo_url": "https://github.com/52North/pygeoapi_k8s-manager",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 5,
+      "language": "Python",
       "number": 89,
       "title": "get_job_name_from() raises AttributeError when pod.status.start_time is None",
       "url": "https://github.com/52North/pygeoapi_k8s-manager/issues/89",
@@ -1420,8 +1429,8 @@
     {
       "repo": "OWASP/Agent-Security-Regression-Harness",
       "repo_url": "https://github.com/OWASP/Agent-Security-Regression-Harness",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 62,
+      "language": "Python",
       "number": 258,
       "title": "[Bug] goal_integrity silently ignores malformed goal events alongside a valid expected goal",
       "url": "https://github.com/OWASP/Agent-Security-Regression-Harness/issues/258",
@@ -1432,8 +1441,8 @@
     {
       "repo": "OWASP/DockSec",
       "repo_url": "https://github.com/OWASP/DockSec",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 546,
+      "language": "Python",
       "number": 505,
       "title": "[BUG] Configuration score misses sensitive ports after the first port on multi-port EXPOSE lines",
       "url": "https://github.com/OWASP/DockSec/issues/505",
@@ -1444,8 +1453,8 @@
     {
       "repo": "promptfoo/promptfoo",
       "repo_url": "https://github.com/promptfoo/promptfoo",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 29087,
+      "language": "TypeScript",
       "number": 13649,
       "title": "bug: parseDataUrl() rejects uppercase/mixed-case ;BASE64 indicator",
       "url": "https://github.com/promptfoo/promptfoo/issues/13649",
@@ -1456,8 +1465,8 @@
     {
       "repo": "kubeflow/sdk",
       "repo_url": "https://github.com/kubeflow/sdk",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 180,
+      "language": "Python",
       "number": 1242,
       "title": "bug(trainer): localprocess get_dependencies_command raises IndexError when pip_index_urls is empty",
       "url": "https://github.com/kubeflow/sdk/issues/1242",
@@ -1468,8 +1477,8 @@
     {
       "repo": "FujiwaraChoki/supoclip",
       "repo_url": "https://github.com/FujiwaraChoki/supoclip",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 4673,
+      "language": "Python",
       "number": 506,
       "title": "fix(upload): active session admission count includes expired sessions and local cleanup is skipped",
       "url": "https://github.com/FujiwaraChoki/supoclip/issues/506",
@@ -1480,8 +1489,8 @@
     {
       "repo": "walidboulanouar/freefall",
       "repo_url": "https://github.com/walidboulanouar/freefall",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 48098,
+      "language": "Python",
       "number": 965,
       "title": "config: _coerce(list[str]) preserves leading/trailing whitespace around commas",
       "url": "https://github.com/walidboulanouar/freefall/issues/965",
@@ -1492,8 +1501,8 @@
     {
       "repo": "calcom/cal.diy",
       "repo_url": "https://github.com/calcom/cal.diy",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 51192,
+      "language": "TypeScript",
       "number": 30576,
       "title": "clean script in package.json uses Unix-specific find and xargs, failing on Windows",
       "url": "https://github.com/calcom/cal.diy/issues/30576",
@@ -1504,8 +1513,8 @@
     {
       "repo": "obra/superpowers",
       "repo_url": "https://github.com/obra/superpowers",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 346454,
+      "language": "Shell",
       "number": 2711,
       "title": "test-skill-registration emits MODULE_TYPELESS_PACKAGE_JSON warning in synthetic fixture root",
       "url": "https://github.com/obra/superpowers/issues/2711",
@@ -1516,8 +1525,8 @@
     {
       "repo": "twentyhq/twenty",
       "repo_url": "https://github.com/twentyhq/twenty",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 62993,
+      "language": "TypeScript",
       "number": 30539,
       "title": "Add control character validation to i18n catalog normalizer to prevent corrupted msgstr entries",
       "url": "https://github.com/twentyhq/twenty/issues/30539",
@@ -1528,8 +1537,8 @@
     {
       "repo": "tinyhumansai/openhuman",
       "repo_url": "https://github.com/tinyhumansai/openhuman",
-      "stars": 0,
-      "language": "Mixed",
+      "stars": 43399,
+      "language": "Rust",
       "number": 8750,
       "title": "scripts/run-embed-examples.mjs fails on Windows when spawning ci-cancel-aware.sh directly",
       "url": "https://github.com/tinyhumansai/openhuman/issues/8750",
